@@ -1,0 +1,11 @@
+TY  - COMP
+AU  - Pagès, H.
+AU  - Carlson, M.
+AU  - Aboyoun, P.
+TI  - txdbmaker: tools for making TxDb objects from genomic annotations
+ET  - 1.6.2
+PB  - Bioconductor
+DO  - 10.18129/B9.bioc.txdbmaker
+UR  - https://doi.org/10.18129/B9.bioc.txdbmaker
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 7.
+ER  - 

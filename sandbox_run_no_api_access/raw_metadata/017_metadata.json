@@ -1,0 +1,171 @@
+{
+  "complete": false,
+  "fingerprint": "f3a2a753ecef66e57ed8",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/database/bax039",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/database/bax039",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Challis",
+          "given": "R. J.",
+          "literal": ""
+        },
+        {
+          "family": "Kumar",
+          "given": "S.",
+          "literal": ""
+        },
+        {
+          "family": "Stevens",
+          "given": "L.",
+          "literal": ""
+        },
+        {
+          "family": "Blaxter",
+          "given": "M.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "Database",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/database/bax039",
+      "doi_url": "https://doi.org/10.1093/database/bax039",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "bax039",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 17,
+      "medium": "",
+      "number": 17,
+      "pages": "bax039",
+      "place": "",
+      "publisher": "",
+      "raw": "Challis RJ, Kumar S, Stevens L, Blaxter M. GenomeHubs: simple containerized setup of a custom Ensembl database and web server for any species. Database. 2017;2017:bax039. https://doi.org/10.1093/database/bax039.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "GenomeHubs: simple containerized setup of a custom Ensembl database and web server for any species",
+      "title_core": "GenomeHubs: simple containerized setup of a custom Ensembl database and web server for any species",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/database/bax039"
+      ],
+      "version": "",
+      "volume": "2017",
+      "warnings": [],
+      "year": 2017
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Challis",
+          "given": "R. J.",
+          "literal": ""
+        },
+        {
+          "family": "Kumar",
+          "given": "S.",
+          "literal": ""
+        },
+        {
+          "family": "Stevens",
+          "given": "L.",
+          "literal": ""
+        },
+        {
+          "family": "Blaxter",
+          "given": "M.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Database",
+      "container_abbrev": "Database",
+      "date": "",
+      "doi": "10.1093/database/bax039",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "bax039",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "GenomeHubs: simple containerized setup of a custom Ensembl database and web server for any species",
+      "url": "https://doi.org/10.1093/database/bax039",
+      "version": "",
+      "volume": "2017",
+      "year": 2017
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "017_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

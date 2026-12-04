@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "dfec5277596171f1d2fc",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.18129/B9.bioc.txdbmaker",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.18129/B9.bioc.txdbmaker",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Pagès",
+          "given": "H.",
+          "literal": ""
+        },
+        {
+          "family": "Carlson",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Aboyoun",
+          "given": "P.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.18129/B9.bioc.txdbmaker",
+      "doi_url": "https://doi.org/10.18129/B9.bioc.txdbmaker",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 7,
+      "medium": "R package",
+      "number": 7,
+      "pages": "",
+      "place": "",
+      "publisher": "Bioconductor",
+      "raw": "Pagès H, Carlson M, Aboyoun P, et al. txdbmaker: tools for making TxDb objects from genomic annotations. R package version 1.6.2. Bioconductor. https://doi.org/10.18129/B9.bioc.txdbmaker.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "txdbmaker: tools for making TxDb objects from genomic annotations",
+      "title_core": "txdbmaker: tools for making TxDb objects from genomic annotations",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.18129/B9.bioc.txdbmaker"
+      ],
+      "version": "1.6.2",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Pagès",
+          "given": "H.",
+          "literal": ""
+        },
+        {
+          "family": "Carlson",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Aboyoun",
+          "given": "P.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "10.18129/B9.bioc.txdbmaker",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "Bioconductor",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "txdbmaker: tools for making TxDb objects from genomic annotations",
+      "url": "https://doi.org/10.18129/B9.bioc.txdbmaker",
+      "version": "1.6.2",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "007_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

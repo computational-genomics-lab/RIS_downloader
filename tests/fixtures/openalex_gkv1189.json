@@ -1,0 +1,131 @@
+{
+ "id": "https://openalex.org/W2177003633",
+ "doi": "https://doi.org/10.1093/nar/gkv1189",
+ "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+ "display_name": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+ "publication_year": 2015,
+ "publication_date": "2015-11-08",
+ "ids": {
+  "openalex": "https://openalex.org/W2177003633",
+  "doi": "https://doi.org/10.1093/nar/gkv1189",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/26553804"
+ },
+ "language": "en",
+ "primary_location": {
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1093/nar/gkv1189",
+  "source": {
+   "id": "https://openalex.org/S86873079",
+   "display_name": "Nucleic Acids Research",
+   "issn_l": "0305-1048",
+   "issn": [
+    "0305-1048",
+    "1362-4962"
+   ],
+   "host_organization_name": "Oxford University Press",
+   "type": "journal"
+  }
+ },
+ "type": "article",
+ "type_crossref": "journal-article",
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A0",
+    "display_name": "Nuala A. O’Leary"
+   },
+   "raw_author_name": "Nuala A. O'Leary"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A1",
+    "display_name": "Mathew W. Wright"
+   },
+   "raw_author_name": "Mathew W. Wright"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A2",
+    "display_name": "J. Rodney Brister"
+   },
+   "raw_author_name": "J. Rodney Brister"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A3",
+    "display_name": "Stacy Ciufo"
+   },
+   "raw_author_name": "Stacy Ciufo"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A4",
+    "display_name": "Diana Haddad"
+   },
+   "raw_author_name": "Diana Haddad"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5",
+    "display_name": "Rich McVeigh"
+   },
+   "raw_author_name": "Rich McVeigh"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A6",
+    "display_name": "Bhanu Rajput"
+   },
+   "raw_author_name": "Bhanu Rajput"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A7",
+    "display_name": "Terence D. Murphy"
+   },
+   "raw_author_name": "Terence D. Murphy"
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A8",
+    "display_name": "Kim D. Pruitt"
+   },
+   "raw_author_name": "Kim D. Pruitt"
+  }
+ ],
+ "biblio": {
+  "volume": "44",
+  "issue": "D1",
+  "first_page": "D733",
+  "last_page": "D745"
+ },
+ "abstract_inverted_index": {
+  "The": [
+   0
+  ],
+  "RefSeq": [
+   1
+  ],
+  "project": [
+   2
+  ],
+  "maintains": [
+   3
+  ],
+  "curated": [
+   4
+  ],
+  "records.": [
+   5
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+  "complete": false,
+  "fingerprint": "024d41265415e18eecc5",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "repository",
+        "detail": "access refused; check GITHUB_TOKEN",
+        "http_status": 403,
+        "provider": "github",
+        "query": "daler/gffutils",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/10",
+      "access_text": "Accessed 10 Nov 2026",
+      "authors": [
+        {
+          "family": "Dale",
+          "given": "R.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": {
+        "kind": "repo",
+        "owner": "daler",
+        "path": "",
+        "ref": "",
+        "repo": "gffutils",
+        "url": "https://github.com/daler/gffutils"
+      },
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 3,
+      "medium": "",
+      "number": 3,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Dale R. gffutils: GFF and GTF file manipulation and interconversion. Version 0.14. https://github.com/daler/gffutils. Accessed 10 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "gffutils: GFF and GTF file manipulation and interconversion",
+      "title_core": "gffutils: GFF and GTF file manipulation and interconversion",
+      "updated_date": "",
+      "url": "https://github.com/daler/gffutils",
+      "urls": [
+        "https://github.com/daler/gffutils"
+      ],
+      "version": "0.14",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/10",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Dale",
+          "given": "R.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "gffutils: GFF and GTF file manipulation and interconversion",
+      "url": "https://github.com/daler/gffutils",
+      "version": "0.14",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (github); re-run with --resume to retry"
+    ],
+    "ris_file": "003_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

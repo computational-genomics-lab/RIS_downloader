@@ -1,0 +1,238 @@
+MANUAL REVIEW LIST
+==================
+
+53 references: 1 verified, 0 need review, 52 built from the citation text only (fallback), 0 unmatched.
+A RIS file exists for every reference. A RIS file is NOT evidence that its metadata was verified:
+only VERIFIED records were confirmed against a registry, repository or the live web page.
+Lines marked '!' are major differences; '-' are minor.
+
+1. UNMATCHED - evidence of a problem (DOI not registered, dead link, DOI points to another work)
+------------------------------------------------------------------------------------------------
+    (none)
+
+2. NEEDS REVIEW - a candidate was found but the match is doubtful
+-----------------------------------------------------------------
+    (none)
+
+3. FALLBACK - not verified; RIS built from your citation text
+-------------------------------------------------------------
+[2] O'Leary NA, Wright MW, Brister JR, et al. Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation. Nucleic Acids Res. 2016;44:D733–45. https://doi.org/10.1093/nar/gkv1189.
+    status: FALLBACK   RIS: 002_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite, europepmc); re-run with --resume to retry
+
+[3] Dale R. gffutils: GFF and GTF file manipulation and interconversion. Version 0.14. https://github.com/daler/gffutils. Accessed 10 Nov 2026.
+    status: FALLBACK   RIS: 003_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (github); re-run with --resume to retry
+
+[4] Mungall CJ, Emmert DB, The FlyBase Consortium. A Chado case study: an ontology-based modular schema for representing genome-associated biological information. Bioinformatics. 2007;23:i337–46. https://doi.org/10.1093/bioinformatics/btm189.
+    status: FALLBACK   RIS: 004_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite, europepmc); re-run with --resume to retry
+
+[5] Sanderson LA, Ficklin SP, Cheng CH, et al. Tripal v1.1: a standards-based toolkit for construction of online genetic and genomic databases. Database. 2013;2013:bat075. https://doi.org/10.1093/database/bat075.
+    status: FALLBACK   RIS: 005_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[6] Lawrence M, Huber W, Pagès H, et al. Software for computing and annotating genomic ranges. PLoS Comput Biol. 2013;9:e1003118. https://doi.org/10.1371/journal.pcbi.1003118.
+    status: FALLBACK   RIS: 006_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[7] Pagès H, Carlson M, Aboyoun P, et al. txdbmaker: tools for making TxDb objects from genomic annotations. R package version 1.6.2. Bioconductor. https://doi.org/10.18129/B9.bioc.txdbmaker.
+    status: FALLBACK   RIS: 007_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[8] Smith RN, Aleksic J, Butano D, et al. InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data. Bioinformatics. 2012;28:3163–5. https://doi.org/10.1093/bioinformatics/bts577.
+    status: FALLBACK   RIS: 008_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[9] Dyer SC, Austine-Orimoloye O, Azov AG, et al. Ensembl 2025. Nucleic Acids Res. 2025;53(D1):D948–57. https://doi.org/10.1093/nar/gkae1071.
+    status: FALLBACK   RIS: 009_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[10] InterMine. Acceptance tests. InterMine documentation. https://intermine.readthedocs.io/en/latest/database/data-integrity-checks/acceptance-tests/. Accessed 10 Nov 2026.
+    status: FALLBACK   RIS: 010_reference.ris (ELEC, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[11] Ensembl. ensembl-datacheck: code for checking Ensembl databases. https://github.com/Ensembl/ensembl-datacheck. Accessed 10 Nov 2026.
+    status: FALLBACK   RIS: 011_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (github); re-run with --resume to retry
+
+[12] Chao K-H. gffbase: a genomic-annotation engine for GFF3 and GTF. Version 0.3.0. 2026. https://github.com/Kuanhao-Chao/gffbase. Accessed 10 Nov 2026.
+    status: FALLBACK   RIS: 012_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (github); re-run with --resume to retry
+
+[13] Chen B, Wu D, Zhang G. GFFx: a Rust-based suite of utilities for ultra-fast genomic feature extraction. GigaScience. 2025;14:giaf124. https://doi.org/10.1093/gigascience/giaf124.
+    status: FALLBACK   RIS: 013_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[14] Gremme G, Steinbiss G, Kurtz S. GenomeTools: a comprehensive software library for efficient processing of structured genome annotations. IEEE/ACM Trans Comput Biol Bioinform. 2013;10:645–56. https://doi.org/10.1109/TCBB.2013.68.
+    status: FALLBACK   RIS: 014_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[15] Dainat J. AGAT: Another Gff Analysis Toolkit to handle annotations in any GTF/GFF format. Zenodo. https://doi.org/10.5281/zenodo.3552717.
+    status: FALLBACK   RIS: 015_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[16] Tripal. Tripal 4 documentation: requirements. https://tripaldoc.readthedocs.io/en/latest/install/requirements.html. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 016_reference.ris (ELEC, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[17] Challis RJ, Kumar S, Stevens L, Blaxter M. GenomeHubs: simple containerized setup of a custom Ensembl database and web server for any species. Database. 2017;2017:bax039. https://doi.org/10.1093/database/bax039.
+    status: FALLBACK   RIS: 017_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[18] Diesh C, Stevens GJ, Xie P, et al. JBrowse 2: a modular genome browser with views of synteny and structural variation. Genome Biol. 2023;24:74. https://doi.org/10.1186/s13059-023-02914-z.
+    status: FALLBACK   RIS: 018_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[19] Robinson JT, Thorvaldsdottir H, Turner D, Mesirov JP. igv.js: an embeddable JavaScript implementation of the Integrative Genomics Viewer (IGV). Bioinformatics. 2023;39:btac830. https://doi.org/10.1093/bioinformatics/btac830.
+    status: FALLBACK   RIS: 019_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[20] OWASP Foundation. OWASP Top 10:2025. https://owasp.org/Top10/2025/. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 020_reference.ris (ELEC, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[21] Tao T, Chen Y, Liu B, Jin X, Yan M, Ji S. Security analysis of bioinformatics web application. In: Yang CN, Peng SL, Jain LC, editors. Security with Intelligent Computing and Big-data Services. SICBS 2018. Advances in Intelligent Systems and Computing, vol 895. Cham: Springer; 2020. https://doi.org/10.1007/978-3-030-16946-6_30.
+    status: FALLBACK   RIS: 021_reference.ris (CHAP, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[22] Kern F, Fehlmann T, Keller A. On the lifetime of bioinformatics web services. Nucleic Acids Res. 2020;48:12523–33. https://doi.org/10.1093/nar/gkaa1125.
+    status: FALLBACK   RIS: 022_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[23] Pallets. Flask. Version 3.1. https://flask.palletsprojects.com. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 023_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[24] Pylons Project. Waitress. Version 3.0. https://docs.pylonsproject.org/projects/waitress/. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 024_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[25] Bonfield JK, Marshall J, Danecek P, et al. HTSlib: C library for reading/writing high-throughput sequencing data. GigaScience. 2021;10:giab007. https://doi.org/10.1093/gigascience/giab007.
+    status: FALLBACK   RIS: 025_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[26] Cantalapiedra CP, Hernández-Plaza A, Letunic I, et al. eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale. Mol Biol Evol. 2021;38:5825–9. https://doi.org/10.1093/molbev/msab293.
+    status: FALLBACK   RIS: 026_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[27] Jones P, Binns D, Chang H-Y, et al. InterProScan 5: genome-scale protein function classification. Bioinformatics. 2014;30:1236–40. https://doi.org/10.1093/bioinformatics/btu031.
+    status: FALLBACK   RIS: 027_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[28] Palmer JM, Stajich J. Funannotate v1.8.1: eukaryotic genome annotation. Zenodo. 2020. https://doi.org/10.5281/zenodo.1134477.
+    status: FALLBACK   RIS: 028_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[29] Stanke M, Morgenstern B. AUGUSTUS: a web server for gene prediction in eukaryotes that allows user-defined constraints. Nucleic Acids Res. 2005;33:W465–7. https://doi.org/10.1093/nar/gki458.
+    status: FALLBACK   RIS: 029_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[30] Li H. Tabix: fast retrieval of sequence features from generic TAB-delimited files. Bioinformatics. 2011;27:718–9. https://doi.org/10.1093/bioinformatics/btq671.
+    status: FALLBACK   RIS: 030_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[31] Grüning B, Dale R, Sjödin A, et al. Bioconda: sustainable and comprehensive software distribution for the life sciences. Nat Methods. 2018;15:475–6. https://doi.org/10.1038/s41592-018-0046-7.
+    status: FALLBACK   RIS: 031_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[32] Gene Ontology Consortium, Aleksander SA, Balhoff J, et al. The Gene Ontology knowledgebase in 2023. Genetics. 2023;224:iyad031. https://doi.org/10.1093/genetics/iyad031.
+    status: FALLBACK   RIS: 032_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[33] Brown GR, Hem V, Katz KS, et al. Gene: a gene-centered information resource at NCBI. Nucleic Acids Res. 2015;43:D36–42. https://doi.org/10.1093/nar/gku1055.
+    status: FALLBACK   RIS: 033_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[34] Elzanowski A, Ostell J. The genetic codes. National Center for Biotechnology Information. Updated 23 Sep 2024. https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 034_reference.ris (ELEC, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[35] Camacho C, Coulouris G, Avagyan V, et al. BLAST+: architecture and applications. BMC Bioinformatics. 2009;10:421. https://doi.org/10.1186/1471-2105-10-421.
+    status: FALLBACK   RIS: 035_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[36] National Center for Biotechnology Information. BLAST: Basic Local Alignment Search Tool. https://blast.ncbi.nlm.nih.gov. Accessed 26 Nov 2026.
+    status: FALLBACK   RIS: 036_reference.ris (ELEC, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[37] West M, Sartori A, editors. Content Security Policy Level 3. W3C Working Draft. https://www.w3.org/TR/CSP3/. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 037_reference.ris (RPRT, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[38] PyCQA. Bandit: a tool to find common security issues in Python code. Version 1.8.6. https://github.com/PyCQA/bandit. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 038_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (github); re-run with --resume to retry
+
+[39] Anthropic. Claude [large language model]. https://www.anthropic.com/claude. Used 20 Aug to 1 Dec 2026.
+    status: FALLBACK   RIS: 039_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[40] OpenAI. ChatGPT [large language model]. https://chatgpt.com. Accessed 19 Nov 2026.
+    status: FALLBACK   RIS: 040_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[41] Weber LM, Saelens W, Cannoodt R, et al. Essential guidelines for computational method benchmarking. Genome Biol. 2019;20:125. https://doi.org/10.1186/s13059-019-1738-8.
+    status: FALLBACK   RIS: 041_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[42] Buchka S, Hapfelmeier A, Gardner PP, et al. On the optimistic performance evaluation of newly introduced bioinformatic methods. Genome Biol. 2021;22:152. https://doi.org/10.1186/s13059-021-02365-4.
+    status: FALLBACK   RIS: 042_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[43] Upadhyay A, Tripathy S. Benchmark of cgload, three other GFF3 loaders, the cgload portal and BLAST on 30 RefSeq genomes: results. Version 2026-11-30. Zenodo. 2026. https://doi.org/10.5281/zenodo.24683721.
+    status: FALLBACK   RIS: 043_reference.ris (DATA, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[44] O'Leary NA, Cox E, Holmes JB, et al. Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets. Sci Data. 2024;11:732. https://doi.org/10.1038/s41597-024-03571-y.
+    status: FALLBACK   RIS: 044_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[45] Galaxy Genome Annotation. python-chado: a Python library for interacting with Chado. Version 2.3.9. https://github.com/galaxy-genome-annotation/python-chado. Accessed 10 Nov 2026.
+    status: FALLBACK   RIS: 045_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (github); re-run with --resume to retry
+
+[46] Cock PJA, Antao T, Chang JT, et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics. 2009;25:1422–3. https://doi.org/10.1093/bioinformatics/btp163.
+    status: FALLBACK   RIS: 046_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[47] Eilbeck K, Lewis SE, Mungall CJ, et al. The Sequence Ontology: a tool for the unification of genome annotations. Genome Biol. 2005;6:R44. https://doi.org/10.1186/gb-2005-6-5-r44.
+    status: FALLBACK   RIS: 047_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[48] Shirley MD, Ma Z, Pedersen BS, Wheelan SJ. Efficient "pythonic" access to FASTA files using pyfaidx. PeerJ PrePrints. 2015;3:e970v1. https://doi.org/10.7287/peerj.preprints.970v1.
+    status: FALLBACK   RIS: 048_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[49] R Core Team. R: a language and environment for statistical computing. Version 4.5.3. Vienna: R Foundation for Statistical Computing; 2026. https://www.R-project.org/.
+    status: FALLBACK   RIS: 049_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[50] Priyam A, Woodcroft BJ, Rai V, et al. Sequenceserver: a modern graphical user interface for custom BLAST databases. Mol Biol Evol. 2019;36:2922–4. https://doi.org/10.1093/molbev/msz185.
+    status: FALLBACK   RIS: 050_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[51] Drupal Security Team. Drupal core – highly critical – remote code execution – SA-CORE-2018-002. 28 Mar 2018. https://www.drupal.org/sa-core-2018-002. Accessed 25 Nov 2026.
+    status: FALLBACK   RIS: 051_reference.ris (ELEC, from Citation text (local fallback))
+    why: providers unavailable (website); re-run with --resume to retry
+
+[52] Stajich JE, Block D, Boulez K, Brenner SE, Chervitz SA, Dagdigian D, et al. The Bioperl toolkit: Perl modules for the life sciences. Genome Res. 2002;12:1611–8. https://doi.org/10.1101/gr.361602.
+    status: FALLBACK   RIS: 052_reference.ris (JOUR, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+[53] Upadhyay A, Tripathy S, Panda A. cgload 0.7.0. Zenodo. 2026. https://doi.org/10.5281/zenodo.24683469.
+    status: FALLBACK   RIS: 053_reference.ris (COMP, from Citation text (local fallback))
+    why: providers unavailable (crossref, datacite); re-run with --resume to retry
+
+
+4. VERIFIED, but your citation differs from the retrieved record in a major way
+-------------------------------------------------------------------------------
+    (none)
+
+5. Possible duplicates
+----------------------
+    (none)
+
+6. RIS validation problems
+--------------------------
+    (none)

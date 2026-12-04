@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "8af7ad532bcb738f0dd6",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/genetics/iyad031",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/genetics/iyad031",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Gene Ontology Consortium"
+        },
+        {
+          "family": "Aleksander",
+          "given": "S. A.",
+          "literal": ""
+        },
+        {
+          "family": "Balhoff",
+          "given": "J.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Genetics",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/genetics/iyad031",
+      "doi_url": "https://doi.org/10.1093/genetics/iyad031",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "iyad031",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 32,
+      "medium": "",
+      "number": 32,
+      "pages": "iyad031",
+      "place": "",
+      "publisher": "",
+      "raw": "Gene Ontology Consortium, Aleksander SA, Balhoff J, et al. The Gene Ontology knowledgebase in 2023. Genetics. 2023;224:iyad031. https://doi.org/10.1093/genetics/iyad031.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "The Gene Ontology knowledgebase in 2023",
+      "title_core": "The Gene Ontology knowledgebase in 2023",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/genetics/iyad031"
+      ],
+      "version": "",
+      "volume": "224",
+      "warnings": [],
+      "year": 2023
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Gene Ontology Consortium"
+        },
+        {
+          "family": "Aleksander",
+          "given": "S. A.",
+          "literal": ""
+        },
+        {
+          "family": "Balhoff",
+          "given": "J.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Genetics",
+      "container_abbrev": "Genetics",
+      "date": "",
+      "doi": "10.1093/genetics/iyad031",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "iyad031",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "The Gene Ontology knowledgebase in 2023",
+      "url": "https://doi.org/10.1093/genetics/iyad031",
+      "version": "",
+      "volume": "224",
+      "year": 2023
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "032_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

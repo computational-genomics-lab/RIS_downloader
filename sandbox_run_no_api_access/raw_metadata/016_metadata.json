@@ -1,0 +1,133 @@
+{
+  "complete": false,
+  "fingerprint": "02e0f2f0b7aeabd0f94b",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "robots.txt: website: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://tripaldoc.readthedocs.io/en/latest/install/requirements.html",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/25",
+      "access_text": "Accessed 25 Nov 2026",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Tripal"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "webpage",
+      "last_page": "",
+      "line_no": 16,
+      "medium": "",
+      "number": 16,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Tripal. Tripal 4 documentation: requirements. https://tripaldoc.readthedocs.io/en/latest/install/requirements.html. Accessed 25 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Tripal 4 documentation: requirements",
+      "title_core": "Tripal 4 documentation: requirements",
+      "updated_date": "",
+      "url": "https://tripaldoc.readthedocs.io/en/latest/install/requirements.html",
+      "urls": [
+        "https://tripaldoc.readthedocs.io/en/latest/install/requirements.html"
+      ],
+      "version": "",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/25",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Tripal"
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "ELEC",
+      "series": "",
+      "series_volume": "",
+      "source_type": "webpage",
+      "title": "Tripal 4 documentation: requirements",
+      "url": "https://tripaldoc.readthedocs.io/en/latest/install/requirements.html",
+      "version": "",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "016_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

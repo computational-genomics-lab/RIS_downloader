@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "b6cac61a7e21f4e6dac5",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/gigascience/giaf124",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/gigascience/giaf124",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "B.",
+          "literal": ""
+        },
+        {
+          "family": "Wu",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Zhang",
+          "given": "G.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "GigaScience",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/gigascience/giaf124",
+      "doi_url": "https://doi.org/10.1093/gigascience/giaf124",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "giaf124",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 13,
+      "medium": "",
+      "number": 13,
+      "pages": "giaf124",
+      "place": "",
+      "publisher": "",
+      "raw": "Chen B, Wu D, Zhang G. GFFx: a Rust-based suite of utilities for ultra-fast genomic feature extraction. GigaScience. 2025;14:giaf124. https://doi.org/10.1093/gigascience/giaf124.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "GFFx: a Rust-based suite of utilities for ultra-fast genomic feature extraction",
+      "title_core": "GFFx: a Rust-based suite of utilities for ultra-fast genomic feature extraction",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/gigascience/giaf124"
+      ],
+      "version": "",
+      "volume": "14",
+      "warnings": [],
+      "year": 2025
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Chen",
+          "given": "B.",
+          "literal": ""
+        },
+        {
+          "family": "Wu",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Zhang",
+          "given": "G.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "GigaScience",
+      "container_abbrev": "GigaScience",
+      "date": "",
+      "doi": "10.1093/gigascience/giaf124",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "giaf124",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "GFFx: a Rust-based suite of utilities for ultra-fast genomic feature extraction",
+      "url": "https://doi.org/10.1093/gigascience/giaf124",
+      "version": "",
+      "volume": "14",
+      "year": 2025
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "013_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

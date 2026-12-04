@@ -1,0 +1,171 @@
+{
+  "complete": false,
+  "fingerprint": "ac66a68134a827123c90",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/bioinformatics/btac830",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/bioinformatics/btac830",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Robinson",
+          "given": "J. T.",
+          "literal": ""
+        },
+        {
+          "family": "Thorvaldsdottir",
+          "given": "H.",
+          "literal": ""
+        },
+        {
+          "family": "Turner",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Mesirov",
+          "given": "J. P.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "Bioinformatics",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/bioinformatics/btac830",
+      "doi_url": "https://doi.org/10.1093/bioinformatics/btac830",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "btac830",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 19,
+      "medium": "",
+      "number": 19,
+      "pages": "btac830",
+      "place": "",
+      "publisher": "",
+      "raw": "Robinson JT, Thorvaldsdottir H, Turner D, Mesirov JP. igv.js: an embeddable JavaScript implementation of the Integrative Genomics Viewer (IGV). Bioinformatics. 2023;39:btac830. https://doi.org/10.1093/bioinformatics/btac830.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "igv.js: an embeddable JavaScript implementation of the Integrative Genomics Viewer (IGV)",
+      "title_core": "igv.js: an embeddable JavaScript implementation of the Integrative Genomics Viewer (IGV)",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/bioinformatics/btac830"
+      ],
+      "version": "",
+      "volume": "39",
+      "warnings": [],
+      "year": 2023
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Robinson",
+          "given": "J. T.",
+          "literal": ""
+        },
+        {
+          "family": "Thorvaldsdottir",
+          "given": "H.",
+          "literal": ""
+        },
+        {
+          "family": "Turner",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Mesirov",
+          "given": "J. P.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Bioinformatics",
+      "container_abbrev": "Bioinformatics",
+      "date": "",
+      "doi": "10.1093/bioinformatics/btac830",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "btac830",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "igv.js: an embeddable JavaScript implementation of the Integrative Genomics Viewer (IGV)",
+      "url": "https://doi.org/10.1093/bioinformatics/btac830",
+      "version": "",
+      "volume": "39",
+      "year": 2023
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "019_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

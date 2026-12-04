@@ -1,0 +1,145 @@
+{
+  "complete": false,
+  "fingerprint": "94984ea75e30cefba384",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/25",
+      "access_text": "Accessed 25 Nov 2026",
+      "authors": [
+        {
+          "family": "Elzanowski",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Ostell",
+          "given": "J.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "National Center for Biotechnology Information",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "webpage",
+      "last_page": "",
+      "line_no": 34,
+      "medium": "",
+      "number": 34,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Elzanowski A, Ostell J. The genetic codes. National Center for Biotechnology Information. Updated 23 Sep 2024. https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi. Accessed 25 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "The genetic codes",
+      "title_core": "The genetic codes",
+      "updated_date": "2024/09/23",
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+      "urls": [
+        "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi"
+      ],
+      "version": "",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/25",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Elzanowski",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Ostell",
+          "given": "J.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "National Center for Biotechnology Information",
+      "container_abbrev": "",
+      "date": "2024/09/23",
+      "doi": "",
+      "editors": [],
+      "extra": {
+        "updated_date": "2024/09/23"
+      },
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "ELEC",
+      "series": "",
+      "series_volume": "",
+      "source_type": "webpage",
+      "title": "The genetic codes",
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+      "version": "",
+      "volume": "",
+      "year": 2024
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "034_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

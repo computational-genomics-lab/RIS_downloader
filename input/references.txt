@@ -1,0 +1,179 @@
+Ashby MK, Houmard J. Cyanobacterial two-component proteins: structure, diversity, distribution, and evolution. Microbiol Mol Biol Rev 2006;70:472–509.
+Axmann IM, Dühring U, Seeliger L et al. Biochemical evidence for a timing mechanism in Prochlorococcus. J Bacteriol 2009;191:5342–7.
+Badger MR, Price GD. CO2 concentrating mechanisms in cyanobacteria: molecular components, their diversity and evolution. J Exp Bot 2003;54:609–22.
+Bailey TL, Boden M, Buske FA et al. MEME SUITE: tools for motif discovery and searching. Nucleic Acids Res 2009;37:W202–8.
+Bartlett A, O'Malley RC, Huang SC et al. Mapping genome-wide transcription-factor binding sites using DAP-seq. Nat Protoc 2017;12:1659–72.
+Beck C, Hertel S, Rediger A et al. Daily expression pattern of protein-encoding genes and small noncoding RNAs in Synechocystis sp. strain PCC 6803. Appl Environ Microbiol 2014;80:5195–206.
+Beck C, Knoop H, Axmann IM et al. The diversity of cyanobacterial metabolism: genome analysis of multiple phototrophic microorganisms. BMC Genomics 2012;13:56.
+Beck C, Knoop H, Steuer R. Modules of co-occurrence in the cyanobacterial pan-genome reveal functional associations between groups of ortholog genes. PLoS Genet 2018;14:e1007239.
+Bergmann S, Ihmels J, Barkai N. Similarities and differences in genome-wide expression data of six organisms. PLoS Biol 2004;2:e9.
+Biller SJ, Berube PM, Lindell D et al. Prochlorococcus: the structure and function of collective diversity. Nat Rev Microbiol 2015;13:13–27.
+Billis K, Billini M, Tripp HJ et al. Comparative transcriptomics between Synechococcus PCC 7942 and Synechocystis PCC 6803 provide insights into mechanisms of stress acclimation. PLoS One 2014;9:e109738.
+Blattman SB, Jiang W, Oikonomou P et al. Prokaryotic single-cell RNA sequencing by in situ combinatorial indexing. Nat Microbiol 2020;5:1192–201.
+Bray NL, Pimentel H, Melsted P et al. Near-optimal probabilistic RNA-seq quantification. Nat Biotechnol 2016;34:525–7.
+Broddrick JT, Rubin BE, Welkie DG et al. Unique attributes of cyanobacterial metabolism revealed by improved genome-scale metabolic modeling and essential gene analysis. Proc Natl Acad Sci USA 2016;113:E8344–53.
+Brunet J-P, Tamayo P, Golub TR et al. Metagenes and molecular pattern discovery using matrix factorization. Proc Natl Acad Sci USA 2004;101:4164–9.
+Burnap RL, Hagemann M, Kaplan A. Regulation of CO2 concentrating mechanism in cyanobacteria. Life 2015;5:348–71.
+Chen M-Y, Teng W-K, Zhao L et al. Comparative genomics reveals insights into cyanobacterial evolution and habitat adaptation. ISME J 2021;15:211–27.
+Cohen SE, Golden SS. Circadian rhythms in cyanobacteria. Microbiol Mol Biol Rev 2015;79:373–85.
+Collier JL, Grossman AR. A small polypeptide triggers complete degradation of light-harvesting phycobiliproteins in nutrient-deprived cyanobacteria. EMBO J 1994;13:1039–47.
+Dagan T, Roettger M, Stucken K et al. Genomes of Stigonematalean cyanobacteria (subsection V) and the evolution of oxygenic photosynthesis from prokaryotes to plastids. Genome Biol Evol 2013;5:31–44.
+Dandekar T, Snel B, Huynen M et al. Conservation of gene order: a fingerprint of proteins that physically interact. Trends Biochem Sci 1998;23:324–8.
+Ding W, Baumdicker F, Neher RA. panX: pan-genome analysis and exploration. Nucleic Acids Res 2018;46:e5.
+Domain F, Houot L, Chauvat F et al. Function and regulation of the cyanobacterial genes lexA, recA and ruvB: LexA is critical to the survival of cells facing inorganic carbon starvation. Mol Microbiol 2004;53:65–80.
+Dutta S, Kothari S, Singh D et al. Novel oceanic cyanobacterium isolated from Bangaram island with profound acid neutralizing ability is proposed as Leptolyngbya iicbica sp. nov. strain LK. Mol Phylogenet Evol 2024;197:108092.
+Ehira S, Ohmori M. NrrA, a nitrogen-responsive response regulator facilitates heterocyst development in the cyanobacterium Anabaena sp. strain PCC 7120. Mol Microbiol 2006;59:1692–703.
+El-Shehawy R, Lugomela C, Ernst A et al. Diurnal expression of hetR and diazocyte development in the filamentous non-heterocystous cyanobacterium Trichodesmium erythraeum. Microbiology 2003;149:1139–46.
+Elhai J, Khudyakov I. Ancient association of cyanobacterial multicellularity with the regulator HetR and an RGSGR pentapeptide-containing protein (PatX). Mol Microbiol 2018;110:931–54.
+Emms DM, Kelly S. OrthoFinder: phylogenetic orthology inference for comparative genomics. Genome Biol 2019;20:238.
+Espinosa J, Forchhammer K, Burillo S et al. Interaction network in cyanobacterial nitrogen regulation: PipX, a protein that interacts in a 2-oxoglutarate dependent manner with PII and NtcA. Mol Microbiol 2006;61:457–69.
+Fernández de Henestrosa AR, Ogi T, Aoyagi S et al. Identification of additional genes belonging to the LexA regulon in Escherichia coli. Mol Microbiol 2000;35:1560–72.
+Flaherty BL, Van Nieuwerburgh F, Head SR et al. Directional RNA deep sequencing sheds new light on the transcriptional response of Anabaena sp. strain PCC 7120 to combined-nitrogen deprivation. BMC Genomics 2011;12:332.
+Forchhammer K, Schwarz R. Nitrogen chlorosis in unicellular cyanobacteria – a developmental program for surviving nitrogen deprivation. Environ Microbiol 2019;21:1173–84.
+Forchhammer K, Selim KA, Huergo LF. New views on PII signaling: from nitrogen sensing to global metabolic control. Trends Microbiol 2022;30:722–35.
+Forchhammer K, Selim KA. Carbon/nitrogen homeostasis control in cyanobacteria. FEMS Microbiol Rev 2020;44:33–53.
+Garczarek L, Guyet U, Doré H et al. Cyanorak v2.1: a scalable information system dedicated to the visualization and expert curation of marine and brackish picocyanobacteria genomes. Nucleic Acids Res 2021;49:D667–76.
+Gaujoux R, Seoighe C. A flexible R package for nonnegative matrix factorization. BMC Bioinformatics 2010;11:367.
+Geeta A, Mukherjee M, Das B et al. Distinct genome trichotomy in members of Hapalosiphonaceae is guided by habitat adaptation with Mastigocladus laminosus UU774 as a case study. Algal Res 2024;82:103603.
+Georg J, Dienst D, Schürgers N et al. The small regulatory RNA SyR1/PsrR1 controls photosynthetic functions in cyanobacteria. Plant Cell 2014;26:3661–79.
+Georg J, Kostova G, Vuorijoki L et al. Acclimation of oxygenic photosynthesis to iron starvation is controlled by the sRNA IsaR1. Curr Biol 2017;27:1425–38.
+Giner-Lamia J, Robles-Rengel R, Hernández-Prieto MA et al. Identification of the direct regulon of NtcA during early acclimation to nitrogen starvation in the cyanobacterium Synechocystis sp. PCC 6803. Nucleic Acids Res 2017;45:11800–20.
+Golden JW, Robinson SJ, Haselkorn R. Rearrangement of nitrogen fixation genes during heterocyst differentiation in the cyanobacterium Anabaena. Nature 1985;314:419–23.
+González A, Angarica VE, Sancho J et al. The FurA regulon in Anabaena sp. PCC 7120: in silico prediction and experimental validation of novel target genes. Nucleic Acids Res 2014;42:4833–46.
+Gruber TM, Bryant DA. Molecular systematic studies of eubacteria, using σ70-type sigma factors of group 1 and group 2. J Bacteriol 1997;179:1734–47.
+Gutekunst K, Phunpruch S, Schwarz C et al. LexA regulates the bidirectional hydrogenase in the cyanobacterium Synechocystis sp. PCC 6803 as a transcription activator. Mol Microbiol 2005;58:810–23.
+Hanaoka M, Tanaka K. Dynamics of RpaB-promoter interaction during high light stress, revealed by chromatin immunoprecipitation (ChIP) analysis in Synechococcus elongatus PCC 7942. Plant J 2008;56:327–35.
+Hartwell LH, Hopfield JJ, Leibler S et al. From molecular to modular cell biology. Nature 1999;402:C47–52.
+Hernández-Prieto MA, Semeniuk TA, Giner-Lamia J et al. The transcriptional landscape of the photosynthetic model cyanobacterium Synechocystis sp. PCC6803. Sci Rep 2016;6:22168.
+Herrero A, Muro-Pastor AM, Flores E. Nitrogen control in cyanobacteria. J Bacteriol 2001;183:411–25.
+Herrero A, Stavans J, Flores E. The multicellular nature of filamentous heterocyst-forming cyanobacteria. FEMS Microbiol Rev 2016;40:831–54.
+Hihara Y, Kamei A, Kanehisa M et al. DNA microarray analysis of cyanobacterial gene expression during acclimation to high light. Plant Cell 2001;13:793–806.
+Hirose Y, Shimada T, Narikawa R et al. Cyanobacteriochrome CcaS is the green light receptor that induces the expression of phycobilisome linker protein. Proc Natl Acad Sci USA 2008;105:9528–33.
+Holtzendorff J, Partensky F, Mella D et al. Genome streamlining results in loss of robustness of the circadian clock in the marine cyanobacterium Prochlorococcus marinus PCC 9511. J Biol Rhythms 2008;23:187–99.
+Humbert J-F, Barbe V, Latifi A et al. A tribute to disorder in the genome of the bloom-forming freshwater cyanobacterium Microcystis aeruginosa. PLoS One 2013;8:e70747.
+Ihmels J, Bergmann S, Gerami-Nejad M et al. Rewiring of the yeast transcriptional network through the evolution of motif usage. Science 2005;309:938–40.
+Imamura S, Asayama M. Sigma factors for cyanobacterial transcription. Gene Regul Syst Bio 2009;3:65–87.
+Ishiura M, Kutsuna S, Aoki S et al. Expression of a gene cluster kaiABC as a circadian feedback process in cyanobacteria. Science 1998;281:1519–23.
+Ito H, Mutsuda M, Murayama Y et al. Cyanobacterial daily life with Kai-based circadian and diurnal genome-wide transcriptional control in Synechococcus elongatus. Proc Natl Acad Sci USA 2009;106:14168–73.
+Jaiswal D, Sengupta A, Sohoni S et al. Genome features and biochemical characteristics of a robust, fast growing and naturally transformable cyanobacterium Synechococcus elongatus PCC 11801 isolated from India. Sci Rep 2018;8:16632.
+Jiang Y-L, Wang X-P, Sun H et al. Coordinating carbon and nitrogen metabolic signaling through the cyanobacterial global repressor NdhR. Proc Natl Acad Sci USA 2018;115:403–8.
+Johnson WE, Li C, Rabinovic A. Adjusting batch effects in microarray expression data using empirical Bayes methods. Biostatistics 2007;8:118–27.
+Junier I, Rivoire O. Conserved units of co-expression in bacterial genomes: an evolutionary insight into transcriptional regulation. PLoS One 2016;11:e0155740.
+Kappell AD, van Waasbergen LG. The response regulator RpaB binds the high light regulatory 1 sequence upstream of the high-light-inducible hliB gene from the cyanobacterium Synechocystis PCC 6803. Arch Microbiol 2007;187:337–42.
+Kariyazono R, Osanai T. CyAbrB2 is a nucleoid-associated protein in Synechocystis controlling hydrogenase expression during fermentation. eLife 2024;13:RP94245.
+Kariyazono R, Osanai T. Identification of the genome-wide distribution of cyanobacterial group-2 sigma factor SigE accountable for its regulon. Plant J 2022;110:548–61.
+Kehoe DM, Gutu A. Responding to color: the regulation of complementary chromatic adaptation. Annu Rev Plant Biol 2006;57:127–50.
+Kettler GC, Martiny AC, Huang K et al. Patterns and implications of gene gain and loss in the evolution of Prochlorococcus. PLoS Genet 2007;3:e231.
+Kim K, Catoiu EA, Lee Y et al. The iModulon framework: how x-AI reveals microbial regulatory logic. mSystems 2026. https://doi.org/10.1128/msystems.00228-26. [volume and article number to be added]
+Kizawa A, Kawahara A, Takashima K et al. The LexA transcription factor regulates fatty acid biosynthetic genes in the cyanobacterium Synechocystis sp. PCC 6803. Plant J 2017;92:189–98.
+Kizawa A, Kawahara A, Takimura Y et al. RNA-seq profiling reveals novel target genes of LexA in the cyanobacterium Synechocystis sp. PCC 6803. Front Microbiol 2016;7:193.
+Klähn S, Orf I, Schwarz D et al. Integrated transcriptomic and metabolomic characterization of the low-carbon response using an ndhR mutant of Synechocystis sp. PCC 6803. Plant Physiol 2015a;169:1540–56.
+Klähn S, Schaal C, Georg J et al. The sRNA NsiR4 is involved in nitrogen assimilation control in cyanobacteria by targeting glutamine synthetase inactivating factor IF7. Proc Natl Acad Sci USA 2015b;112:E6243–52.
+Knoop H, Gründel M, Zilliges Y et al. Flux balance analysis of cyanobacterial metabolism: the metabolic network of Synechocystis sp. PCC 6803. PLoS Comput Biol 2013;9:e1003081.
+Kopf M, Hess WR. Regulatory RNAs in photosynthetic cyanobacteria. FEMS Microbiol Rev 2015;39:301–15.
+Kopf M, Klähn S, Scholz I et al. Comparative analysis of the primary transcriptome of Synechocystis sp. PCC 6803. DNA Res 2014;21:527–39.
+Kotliar D, Veres A, Nagy MA et al. Identifying gene expression programs of cell-type identity and cellular activity with single-cell RNA-Seq. eLife 2019;8:e43803.
+Kuchina A, Brettner LM, Paleologu L et al. Microbial single-cell RNA sequencing by split-pool barcoding. Science 2021;371:eaba5257.
+Kumar K, Mella-Herrera RA, Golden JW. Cyanobacterial heterocysts. Cold Spring Harb Perspect Biol 2010;2:a000315.
+Kushige H, Kugenuma H, Matsuoka M et al. Genome-wide and heterocyst-specific circadian gene expression in the filamentous cyanobacterium Anabaena sp. strain PCC 7120. J Bacteriol 2013;195:1276–84.
+Langfelder P, Horvath S. WGCNA: an R package for weighted correlation network analysis. BMC Bioinformatics 2008;9:559.
+Langfelder P, Luo R, Oldham MC et al. Is my network module preserved and reproducible? PLoS Comput Biol 2011;7:e1001057.
+Larsson J, Nylander JAA, Bergman B. Genome fluctuations in cyanobacteria reflect evolutionary, developmental and adaptive traits. BMC Evol Biol 2011;11:187.
+Latifi A, Ruiz M, Zhang C-C. Oxidative stress in cyanobacteria. FEMS Microbiol Rev 2009;33:258–78.
+Latysheva N, Junker VL, Palmer WJ et al. The evolution of nitrogen fixation in cyanobacteria. Bioinformatics 2012;28:603–6.
+Law CW, Chen Y, Shi W et al. voom: precision weights unlock linear model analysis tools for RNA-seq read counts. Genome Biol 2014;15:R29.
+Lee DD, Seung HS. Learning the parts of objects by non-negative matrix factorization. Nature 1999;401:788–91.
+Leek JT, Scharpf RB, Bravo HC et al. Tackling the widespread and critical impact of batch effects in high-throughput data. Nat Rev Genet 2010;11:733–9.
+Li H, Singh AK, McIntyre LM et al. Differential gene expression in response to hydrogen peroxide and the putative PerR regulon of Synechocystis sp. strain PCC 6803. J Bacteriol 2004;186:3331–45.
+Li S, Xu M, Su Z. Computational analysis of LexA regulons in cyanobacteria. BMC Genomics 2010;11:527.
+Liu D, Liberton M, Yu J et al. Engineering nitrogen fixation activity in an oxygenic phototroph. mBio 2018;9:e01029-18.
+Love MI, Huber W, Anders S. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biol 2014;15:550.
+Lozada-Chávez I, Janga SC, Collado-Vides J. Bacterial regulatory networks are extremely flexible in evolution. Nucleic Acids Res 2006;34:3434–45.
+Ludwig M, Bryant DA. Synechococcus sp. strain PCC 7002 transcriptome: acclimation to temperature, salinity, oxidative stress, and mixotrophic growth conditions. Front Microbiol 2012;3:354.
+Luque I, Flores E, Herrero A. Molecular mechanism for the operation of nitrogen control in cyanobacteria. EMBO J 1994;13:2862–9.
+Madan Babu M, Teichmann SA, Aravind L. Evolutionary dynamics of prokaryotic transcriptional regulatory networks. J Mol Biol 2006;358:614–33.
+Markson JS, Piechura JR, Puszynska AM et al. Circadian control of global gene expression by the cyanobacterial master regulator RpaA. Cell 2013;155:1396–408.
+Mazón G, Lucena JM, Campoy S et al. LexA-binding sequences in Gram-positive and cyanobacteria are closely related. Mol Genet Genomics 2004;271:40–9.
+McClure RS, Overall CC, McDermott JE et al. Network analysis of transcriptomics expands regulatory landscapes in Synechococcus sp. PCC 7002. Nucleic Acids Res 2016;44:8810–25.
+Mella-Herrera RA, Neunuebel MR, Kumar K et al. The sigE gene is required for normal expression of heterocyst-specific genes in Anabaena sp. strain PCC 7120. J Bacteriol 2011;193:1823–32.
+Memon D, Singh AK, Pakrasi HB et al. A global analysis of adaptive evolution of operons in cyanobacteria. Antonie van Leeuwenhoek 2013;103:331–46.
+Mitschke J, Georg J, Scholz I et al. An experimentally anchored map of transcriptional start sites in the model cyanobacterium Synechocystis sp. PCC6803. Proc Natl Acad Sci USA 2011a;108:2124–9.
+Mitschke J, Vioque A, Haas F et al. Dynamics of transcriptional start site selection during nitrogen stress-induced cell differentiation in Anabaena sp. PCC7120. Proc Natl Acad Sci USA 2011b;108:20130–5.
+Morris JJ, Lenski RE, Zinser ER. The Black Queen Hypothesis: evolution of dependencies through adaptive gene loss. mBio 2012;3:e00036-12.
+Mukherjee M, Geeta A, Ghosh S et al. Genome analysis coupled with transcriptomics reveals the reduced fitness of a hot spring cyanobacterium Mastigocladus laminosus UU774 under exogenous nitrogen supplement. Front Microbiol 2022;13:909289.
+Mulkidjanian AY, Koonin EV, Makarova KS et al. The cyanobacterial genome core and the origin of photosynthesis. Proc Natl Acad Sci USA 2006;103:13126–31.
+Muramatsu M, Hihara Y. Acclimation to high-light conditions in cyanobacteria: from gene expression to physiological responses. J Plant Res 2012;125:11–39.
+Nakamoto H, Suzuki M, Kojima K. Targeted inactivation of the hrcA repressor gene in cyanobacteria. FEBS Lett 2003;549:57–62.
+Novichkov PS, Kazakov AE, Ravcheev DA et al. RegPrecise 3.0 – a resource for genome-scale exploration of transcriptional regulation in bacteria. BMC Genomics 2013;14:745.
+Omata T, Gohta S, Takahashi Y et al. Involvement of a CbbR homolog in low CO2-induced activation of the bicarbonate transporter operon in cyanobacteria. J Bacteriol 2001;183:1891–8.
+Osanai T, Kanesaki Y, Nakano T et al. Positive regulation of sugar catabolic pathways in the cyanobacterium Synechocystis sp. PCC 6803 by the group 2 σ factor SigE. J Biol Chem 2005;280:30653–9.
+Ottesen EA, Young CR, Gifford SM et al. Multispecies diel transcriptional oscillations in open ocean heterotrophic bacterial assemblages. Science 2014;345:207–12.
+Overbeek R, Fonstein M, D'Souza M et al. The use of gene clusters to infer functional coupling. Proc Natl Acad Sci USA 1999;96:2896–901.
+Patro R, Duggal G, Love MI et al. Salmon provides fast and bias-aware quantification of transcript expression. Nat Methods 2017;14:417–9.
+Patterson-Fortin LM, Colvin KR, Owttrim GW. A LexA-related protein regulates redox-sensitive expression of the cyanobacterial RNA helicase, crhR. Nucleic Acids Res 2006;34:3446–54.
+Patterson-Fortin LM, Owttrim GW. A Synechocystis LexA-orthologue binds direct repeats in target genes. FEBS Lett 2008;582:2424–30.
+Perez JC, Groisman EA. Evolution of transcriptional regulatory circuits in bacteria. Cell 2009;138:233–44.
+Picossi S, Flores E, Herrero A. ChIP analysis unravels an exceptionally wide distribution of DNA binding sites for the NtcA transcription factor in a heterocyst-forming cyanobacterium. BMC Genomics 2014;15:22.
+Price MN, Arkin AP, Alm EJ. The life-cycle of operons. PLoS Genet 2006;2:e96.
+Price MN, Dehal PS, Arkin AP. Orthologous transcription factors in bacteria have different functions and regulate different genes. PLoS Comput Biol 2007;3:e175.
+Rae BD, Long BM, Badger MR et al. Functions, compositions, and evolution of the two types of carboxysomes: polyhedral microcompartments that facilitate CO2 fixation in cyanobacteria and some proteobacteria. Microbiol Mol Biol Rev 2013;77:357–79.
+Rajaram H, Chaurasia AK, Apte SK. Cyanobacterial heat-shock response: role and regulation of molecular chaperones. Microbiology 2014;160:647–58.
+Riediger M, Kadowaki T, Nagayama R et al. Biocomputational analyses and experimental validation identify the regulon controlled by the redox-responsive transcription factor RpaB. iScience 2019;15:316–31.
+Risso D, Ngai J, Speed TP et al. Normalization of RNA-seq data using factor analysis of control genes or samples. Nat Biotechnol 2014;32:896–902.
+Robinson MD, McCarthy DJ, Smyth GK. edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. Bioinformatics 2010;26:139–40.
+Rocha EPC. The organization of the bacterial genome. Annu Rev Genet 2008;42:211–33.
+Rubin BE, Wetmore KM, Price MN et al. The essential gene set of a photosynthetic organism. Proc Natl Acad Sci USA 2015;112:E6634–43.
+Rychel K, Decker K, Sastry AV et al. iModulonDB: a knowledgebase of microbial transcriptional regulation derived from machine learning. Nucleic Acids Res 2021;49:D112–20.
+Saelens W, Cannoodt R, Saeys Y. A comprehensive evaluation of module detection methods for gene expression data. Nat Commun 2018;9:1090.
+Saha R, Liu D, Hoynes-O'Connor A et al. Diurnal regulation of cellular processes in the cyanobacterium Synechocystis sp. strain PCC 6803: insights from transcriptomic, fluxomic, and physiological analyses. mBio 2016;7:e00464-16.
+Saha R, Verseput AT, Berla BM et al. Reconstruction and comparison of the metabolic potential of cyanobacteria Cyanothece sp. ATCC 51142 and Synechocystis sp. PCC 6803. PLoS One 2012;7:e48285.
+Sánchez-Baracaldo P, Bianchini G, Wilson JD et al. Cyanobacteria and biogeochemical cycles through Earth history. Trends Microbiol 2022;30:143–57.
+Sanfilippo JE, Garczarek L, Partensky F et al. Chromatic acclimation in cyanobacteria: a diverse and widespread process for optimizing photosynthesis. Annu Rev Microbiol 2019;73:407–33.
+Santos-Merino M, Singh AK, Ducat DC. New applications of synthetic biology tools for cyanobacterial metabolic engineering. Front Bioeng Biotechnol 2019;7:33.
+Sasaki NV, Sato N. Elucidating genome structure evolution by analysis of isoapostatic gene clusters using statistics of variance of gene distances. Genome Biol Evol 2010;2:1–12. [page range to be checked]
+Sastry AV, Gao Y, Szubin R et al. The Escherichia coli transcriptome mostly consists of independently regulated modules. Nat Commun 2019;10:5536.
+Schirrmeister BE, de Vos JM, Antonelli A et al. Evolution of multicellularity coincided with increased diversification of cyanobacteria and the Great Oxidation Event. Proc Natl Acad Sci USA 2013;110:1791–6.
+Schmelling NM, Lehmann R, Chaudhury P et al. Minimal tool set for a prokaryotic circadian clock. BMC Evol Biol 2017;17:169.
+Seino Y, Takahashi T, Hihara Y. The response regulator RpaB binds to the upstream element of photosystem I genes to work for positive regulation under low-light conditions in Synechocystis sp. strain PCC 6803. J Bacteriol 2009;191:1581–6.
+Shi T, Falkowski PG. Genome evolution in cyanobacteria: the stable core and the variable shell. Proc Natl Acad Sci USA 2008;105:2510–5.
+Shih PM, Wu D, Latifi A et al. Improving the coverage of the cyanobacterial phylum using diversity-driven genome sequencing. Proc Natl Acad Sci USA 2013;110:1053–8.
+Singh AK, Elvitigala T, Cameron JC et al. Integrative analysis of large scale expression profiles reveals core transcriptional response and coordination between multiple cellular processes in a cyanobacterium. BMC Syst Biol 2010;4:105.
+Singh AK, McIntyre LM, Sherman LA. Microarray analysis of the genome-wide response to iron deficiency and iron reconstitution in the cyanobacterium Synechocystis sp. PCC 6803. Plant Physiol 2003;132:1825–39.
+Singh AK, Summerfield TC, Li H et al. The heat shock response in the cyanobacterium Synechocystis sp. strain PCC 6803 and regulation of gene expression by HrcA and SigB. Arch Microbiol 2006;186:273–86.
+Sjöholm J, Oliveira P, Lindblad P. Transcription and regulation of the bidirectional hydrogenase in the cyanobacterium Nostoc sp. strain PCC 7120. Appl Environ Microbiol 2007;73:5435–46.
+Srivastava A, Summers ML, Sobotka R. Cyanobacterial sigma factors: current and future applications for biotechnological advances. Biotechnol Adv 2020;40:107517.
+Stein-O'Brien GL, Arora R, Culhane AC et al. Enter the matrix: factorization uncovers knowledge from omics. Trends Genet 2018;34:790–805.
+Stöckel J, Welsh EA, Liberton M et al. Global transcriptomic analysis of Cyanothece 51142 reveals robust diurnal oscillation of central metabolic processes. Proc Natl Acad Sci USA 2008;105:6156–61.
+Straub C, Quillardet P, Vergalli J et al. A day in the life of Microcystis aeruginosa strain PCC 7806 as revealed by a transcriptomic analysis. PLoS One 2011;6:e16208.
+Strunecký O, Ivanova AP, Mareš J. An updated classification of cyanobacterial orders and families based on phylogenomic and polyphasic analysis. J Phycol 2023;59:12–51.
+Stuart JM, Segal E, Koller D et al. A gene-coexpression network for global discovery of conserved genetic modules. Science 2003;302:249–55.
+Stucken K, John U, Cembella A et al. The smallest known genomes of multicellular and toxic cyanobacteria: comparison, minimal gene sets for linked traits and the evolutionary implications. PLoS One 2010;5:e9235.
+Su Z, Olman V, Mao F et al. Comparative genomics analysis of NtcA regulons in cyanobacteria: regulation of nitrogen assimilation and its coupling to photosynthesis. Nucleic Acids Res 2005;33:5156–71.
+Su Z, Olman V, Xu Y. Computational prediction of Pho regulons in cyanobacteria. BMC Genomics 2007;8:156.
+Suzuki I, Kanesaki Y, Hayashi H et al. The histidine kinase Hik34 is involved in thermotolerance by regulating the expression of heat shock genes in Synechocystis. Plant Physiol 2005;138:1409–21.
+Suzuki S, Ferjani A, Suzuki I et al. The SphS-SphR two component system is the exclusive sensor for the induction of gene expression in response to phosphate limitation in Synechocystis. J Biol Chem 2004;279:13234–40.
+Szklarczyk D, Gable AL, Lyon D et al. STRING v11: protein-protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets. Nucleic Acids Res 2019;47:D607–13.
+Takai N, Nakajima M, Oyama T et al. A KaiC-associating SasA-RpaA two-component regulatory system as a major circadian timing mediator in cyanobacteria. Proc Natl Acad Sci USA 2006;103:12109–14.
+Tamames J. Evolution of gene order conservation in prokaryotes. Genome Biol 2001;2:research0020.
+Tettelin H, Masignani V, Cieslewicz MJ et al. Genome analysis of multiple pathogenic isolates of Streptococcus agalactiae: implications for the microbial "pan-genome". Proc Natl Acad Sci USA 2005;102:13950–5.
+Tolonen AC, Aach J, Lindell D et al. Global gene expression of Prochlorococcus ecotypes in response to changes in nitrogen availability. Mol Syst Biol 2006;2:53.
+Tripp HJ, Bench SR, Turk KA et al. Metabolic streamlining in an open-ocean nitrogen-fixing cyanobacterium. Nature 2010;464:90–4.
+Tsujimoto R, Kamiya N, Fujita Y. Transcriptional regulators ChlR and CnfR are essential for diazotrophic growth in nonheterocystous cyanobacteria. Proc Natl Acad Sci USA 2014;111:6762–7.
+Vasudevan R, Gale GAR, Schiavon AA et al. CyanoGate: a modular cloning suite for engineering cyanobacteria based on the plant MoClo syntax. Plant Physiol 2019;180:39–55.
+Vega-Palas MA, Flores E, Herrero A. NtcA, a global nitrogen regulator from the cyanobacterium Synechococcus that belongs to the Crp family of bacterial regulators. Mol Microbiol 1992;6:1853–9.
+Vijayan V, Jain IH, O'Shea EK. A high resolution map of a cyanobacterial transcriptome. Genome Biol 2011;12:R47.
+Vijayan V, Zuzow R, O'Shea EK. Oscillations in supercoiling drive circadian gene expression in cyanobacteria. Proc Natl Acad Sci USA 2009;106:22564–8.
+Wang H-L, Postier BL, Burnap RL. Alterations in global patterns of gene expression in Synechocystis sp. PCC 6803 in response to inorganic carbon limitation and the inactivation of ndhR, a LysR family regulator. J Biol Chem 2004;279:5739–51.
+Wang J, Chen L, Chen Z et al. RNA-seq based transcriptomic analysis of single bacterial cells. Integr Biol 2015;7:1466–76.
+Wang J, Wu G, Chen L et al. Cross-species transcriptional network analysis reveals conservation and variation in response to metal stress in cyanobacteria. BMC Genomics 2013;14:112.
+Welkie DG, Rubin BE, Diamond S et al. A hard day's night: cyanobacteria in diel cycles. Trends Microbiol 2019;27:231–42.
+Wu J, Zhao F, Wang S et al. cTFbase: a database for comparative genomics of transcription factors in cyanobacteria. BMC Genomics 2007;8:104.
+Yao L, Shabestary K, Björk SM et al. Pooled CRISPRi screening of the cyanobacterium Synechocystis sp PCC 6803 for enhanced industrial phenotypes. Nat Commun 2020;11:1666.
+Yoon H-S, Golden JW. Heterocyst pattern formation controlled by a diffusible peptide. Science 1998;282:935–8.
+Yu J, Liberton M, Cliften PF et al. Synechococcus elongatus UTEX 2973, a fast growing cyanobacterial chassis for biosynthesis using light and CO2. Sci Rep 2015;5:8132.
+Yuan Y, Al Bulushi T, Sastry AV et al. Machine learning reveals the transcriptional regulatory network and circadian dynamics of Synechococcus elongatus PCC 7942. Proc Natl Acad Sci USA 2024;121:e2410492121.
+Zhang B, Horvath S. A general framework for weighted gene co-expression network analysis. Stat Appl Genet Mol Biol 2005;4:Article17.
+Zhang Y, Parmigiani G, Johnson WE. ComBat-seq: batch effect adjustment for RNA-seq count data. NAR Genom Bioinform 2020;2:lqaa078.
+Zhou P, Wang L, Liu H et al. CyanoOmicsDB: an integrated omics database for functional genomic analysis of cyanobacteria. Nucleic Acids Res 2022;50:D758–64.
+Zinser ER, Lindell D, Johnson ZI et al. Choreography of the transcriptome, photophysiology, and cell cycle of a minimal photoautotroph, Prochlorococcus. PLoS One 2009;4:e5135.
+

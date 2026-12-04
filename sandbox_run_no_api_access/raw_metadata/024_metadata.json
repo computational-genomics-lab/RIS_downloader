@@ -1,0 +1,133 @@
+{
+  "complete": false,
+  "fingerprint": "1018208cf008d0aa5f3a",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://docs.pylonsproject.org/projects/waitress/",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/25",
+      "access_text": "Accessed 25 Nov 2026",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Pylons Project"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 24,
+      "medium": "",
+      "number": 24,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Pylons Project. Waitress. Version 3.0. https://docs.pylonsproject.org/projects/waitress/. Accessed 25 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Waitress",
+      "title_core": "Waitress",
+      "updated_date": "",
+      "url": "https://docs.pylonsproject.org/projects/waitress/",
+      "urls": [
+        "https://docs.pylonsproject.org/projects/waitress/"
+      ],
+      "version": "3.0",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/25",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Pylons Project"
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "Waitress",
+      "url": "https://docs.pylonsproject.org/projects/waitress/",
+      "version": "3.0",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "024_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

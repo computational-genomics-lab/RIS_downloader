@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "f9106c0a43999700f058",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/bioinformatics/btp163",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/bioinformatics/btp163",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Cock",
+          "given": "P. J. A.",
+          "literal": ""
+        },
+        {
+          "family": "Antao",
+          "given": "T.",
+          "literal": ""
+        },
+        {
+          "family": "Chang",
+          "given": "J. T.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Bioinformatics",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/bioinformatics/btp163",
+      "doi_url": "https://doi.org/10.1093/bioinformatics/btp163",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "1422",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "1423",
+      "line_no": 46,
+      "medium": "",
+      "number": 46,
+      "pages": "1422-3",
+      "place": "",
+      "publisher": "",
+      "raw": "Cock PJA, Antao T, Chang JT, et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics. 2009;25:1422–3. https://doi.org/10.1093/bioinformatics/btp163.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Biopython: freely available Python tools for computational molecular biology and bioinformatics",
+      "title_core": "Biopython: freely available Python tools for computational molecular biology and bioinformatics",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/bioinformatics/btp163"
+      ],
+      "version": "",
+      "volume": "25",
+      "warnings": [],
+      "year": 2009
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Cock",
+          "given": "P. J. A.",
+          "literal": ""
+        },
+        {
+          "family": "Antao",
+          "given": "T.",
+          "literal": ""
+        },
+        {
+          "family": "Chang",
+          "given": "J. T.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Bioinformatics",
+      "container_abbrev": "Bioinformatics",
+      "date": "",
+      "doi": "10.1093/bioinformatics/btp163",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "1422",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "1423",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Biopython: freely available Python tools for computational molecular biology and bioinformatics",
+      "url": "https://doi.org/10.1093/bioinformatics/btp163",
+      "version": "",
+      "volume": "25",
+      "year": 2009
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "046_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

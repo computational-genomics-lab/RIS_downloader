@@ -1,0 +1,193 @@
+{
+  "complete": false,
+  "fingerprint": "9705b49d639229ade95a",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "crossref: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/nar/gkv1189",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "datacite: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/nar/gkv1189",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "europepmc: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "europepmc",
+        "query": "DOI:\"10.1093/nar/gkv1189\"",
+        "status": "unavailable"
+      },
+      {
+        "action": "search",
+        "detail": "crossref: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation O'Leary 2016 Nucleic Acids Res",
+        "status": "unavailable"
+      },
+      {
+        "action": "search",
+        "detail": "europepmc: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "europepmc",
+        "query": "TITLE:\"Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation\"",
+        "status": "unavailable"
+      },
+      {
+        "action": "search",
+        "detail": "0 candidate(s)",
+        "http_status": null,
+        "provider": "europepmc",
+        "query": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+        "status": "no_match"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "O'Leary",
+          "given": "N. A.",
+          "literal": ""
+        },
+        {
+          "family": "Wright",
+          "given": "M. W.",
+          "literal": ""
+        },
+        {
+          "family": "Brister",
+          "given": "J. R.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/nar/gkv1189",
+      "doi_url": "https://doi.org/10.1093/nar/gkv1189",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "D733",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "D745",
+      "line_no": 2,
+      "medium": "",
+      "number": 2,
+      "pages": "D733-45",
+      "place": "",
+      "publisher": "",
+      "raw": "O'Leary NA, Wright MW, Brister JR, et al. Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation. Nucleic Acids Res. 2016;44:D733–45. https://doi.org/10.1093/nar/gkv1189.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+      "title_core": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/nar/gkv1189"
+      ],
+      "version": "",
+      "volume": "44",
+      "warnings": [],
+      "year": 2016
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "O'Leary",
+          "given": "N. A.",
+          "literal": ""
+        },
+        {
+          "family": "Wright",
+          "given": "M. W.",
+          "literal": ""
+        },
+        {
+          "family": "Brister",
+          "given": "J. R.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "container_abbrev": "Nucleic Acids Res",
+      "date": "",
+      "doi": "10.1093/nar/gkv1189",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "D733",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "D745",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+      "url": "https://doi.org/10.1093/nar/gkv1189",
+      "version": "",
+      "volume": "44",
+      "year": 2016
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite, europepmc); re-run with --resume to retry"
+    ],
+    "ris_file": "002_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

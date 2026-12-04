@@ -1,0 +1,14 @@
+TY  - JOUR
+AU  - Bonfield, J. K.
+AU  - Marshall, J.
+AU  - Danecek, P.
+TI  - HTSlib: C library for reading/writing high-throughput sequencing data
+T2  - GigaScience
+JO  - GigaScience
+PY  - 2021
+VL  - 10
+SP  - giab007
+DO  - 10.1093/gigascience/giab007
+UR  - https://doi.org/10.1093/gigascience/giab007
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 25.
+ER  - 

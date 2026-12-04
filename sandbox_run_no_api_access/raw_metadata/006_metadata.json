@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "499497b6435190fd72a4",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1371/journal.pcbi.1003118",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1371/journal.pcbi.1003118",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Lawrence",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Huber",
+          "given": "W.",
+          "literal": ""
+        },
+        {
+          "family": "Pagès",
+          "given": "H.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "PLoS Comput Biol",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1371/journal.pcbi.1003118",
+      "doi_url": "https://doi.org/10.1371/journal.pcbi.1003118",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "e1003118",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 6,
+      "medium": "",
+      "number": 6,
+      "pages": "e1003118",
+      "place": "",
+      "publisher": "",
+      "raw": "Lawrence M, Huber W, Pagès H, et al. Software for computing and annotating genomic ranges. PLoS Comput Biol. 2013;9:e1003118. https://doi.org/10.1371/journal.pcbi.1003118.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Software for computing and annotating genomic ranges",
+      "title_core": "Software for computing and annotating genomic ranges",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1371/journal.pcbi.1003118"
+      ],
+      "version": "",
+      "volume": "9",
+      "warnings": [],
+      "year": 2013
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Lawrence",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Huber",
+          "given": "W.",
+          "literal": ""
+        },
+        {
+          "family": "Pagès",
+          "given": "H.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "PLoS Comput Biol",
+      "container_abbrev": "PLoS Comput Biol",
+      "date": "",
+      "doi": "10.1371/journal.pcbi.1003118",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "e1003118",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Software for computing and annotating genomic ranges",
+      "url": "https://doi.org/10.1371/journal.pcbi.1003118",
+      "version": "",
+      "volume": "9",
+      "year": 2013
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "006_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

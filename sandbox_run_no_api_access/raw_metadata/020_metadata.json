@@ -1,0 +1,133 @@
+{
+  "complete": false,
+  "fingerprint": "9566a67baae6b3994a28",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "robots.txt: website: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://owasp.org/Top10/2025/",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/25",
+      "access_text": "Accessed 25 Nov 2026",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "OWASP Foundation"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "webpage",
+      "last_page": "",
+      "line_no": 20,
+      "medium": "",
+      "number": 20,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "OWASP Foundation. OWASP Top 10:2025. https://owasp.org/Top10/2025/. Accessed 25 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "OWASP Top 10:2025",
+      "title_core": "OWASP Top 10:2025",
+      "updated_date": "",
+      "url": "https://owasp.org/Top10/2025/",
+      "urls": [
+        "https://owasp.org/Top10/2025/"
+      ],
+      "version": "",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/25",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "OWASP Foundation"
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "ELEC",
+      "series": "",
+      "series_volume": "",
+      "source_type": "webpage",
+      "title": "OWASP Top 10:2025",
+      "url": "https://owasp.org/Top10/2025/",
+      "version": "",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "020_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

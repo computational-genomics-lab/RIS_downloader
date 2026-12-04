@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "18f54c87bf329faef27c",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1186/s13059-021-02365-4",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1186/s13059-021-02365-4",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Buchka",
+          "given": "S.",
+          "literal": ""
+        },
+        {
+          "family": "Hapfelmeier",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Gardner",
+          "given": "P. P.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Genome Biol",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1186/s13059-021-02365-4",
+      "doi_url": "https://doi.org/10.1186/s13059-021-02365-4",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "152",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 42,
+      "medium": "",
+      "number": 42,
+      "pages": "152",
+      "place": "",
+      "publisher": "",
+      "raw": "Buchka S, Hapfelmeier A, Gardner PP, et al. On the optimistic performance evaluation of newly introduced bioinformatic methods. Genome Biol. 2021;22:152. https://doi.org/10.1186/s13059-021-02365-4.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "On the optimistic performance evaluation of newly introduced bioinformatic methods",
+      "title_core": "On the optimistic performance evaluation of newly introduced bioinformatic methods",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1186/s13059-021-02365-4"
+      ],
+      "version": "",
+      "volume": "22",
+      "warnings": [],
+      "year": 2021
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Buchka",
+          "given": "S.",
+          "literal": ""
+        },
+        {
+          "family": "Hapfelmeier",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Gardner",
+          "given": "P. P.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Genome Biol",
+      "container_abbrev": "Genome Biol",
+      "date": "",
+      "doi": "10.1186/s13059-021-02365-4",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "152",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "On the optimistic performance evaluation of newly introduced bioinformatic methods",
+      "url": "https://doi.org/10.1186/s13059-021-02365-4",
+      "version": "",
+      "volume": "22",
+      "year": 2021
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "042_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

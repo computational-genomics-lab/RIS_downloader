@@ -1,0 +1,191 @@
+{
+  "complete": false,
+  "fingerprint": "74cbfa2a91ce0e491ccb",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1101/gr.361602",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1101/gr.361602",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Stajich",
+          "given": "J. E.",
+          "literal": ""
+        },
+        {
+          "family": "Block",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Boulez",
+          "given": "K.",
+          "literal": ""
+        },
+        {
+          "family": "Brenner",
+          "given": "S. E.",
+          "literal": ""
+        },
+        {
+          "family": "Chervitz",
+          "given": "S. A.",
+          "literal": ""
+        },
+        {
+          "family": "Dagdigian",
+          "given": "D.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Genome Res",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1101/gr.361602",
+      "doi_url": "https://doi.org/10.1101/gr.361602",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "1611",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "1618",
+      "line_no": 52,
+      "medium": "",
+      "number": 52,
+      "pages": "1611-8",
+      "place": "",
+      "publisher": "",
+      "raw": "Stajich JE, Block D, Boulez K, Brenner SE, Chervitz SA, Dagdigian D, et al. The Bioperl toolkit: Perl modules for the life sciences. Genome Res. 2002;12:1611–8. https://doi.org/10.1101/gr.361602.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "The Bioperl toolkit: Perl modules for the life sciences",
+      "title_core": "The Bioperl toolkit: Perl modules for the life sciences",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1101/gr.361602"
+      ],
+      "version": "",
+      "volume": "12",
+      "warnings": [],
+      "year": 2002
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Stajich",
+          "given": "J. E.",
+          "literal": ""
+        },
+        {
+          "family": "Block",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Boulez",
+          "given": "K.",
+          "literal": ""
+        },
+        {
+          "family": "Brenner",
+          "given": "S. E.",
+          "literal": ""
+        },
+        {
+          "family": "Chervitz",
+          "given": "S. A.",
+          "literal": ""
+        },
+        {
+          "family": "Dagdigian",
+          "given": "D.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Genome Res",
+      "container_abbrev": "Genome Res",
+      "date": "",
+      "doi": "10.1101/gr.361602",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "1611",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "1618",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "The Bioperl toolkit: Perl modules for the life sciences",
+      "url": "https://doi.org/10.1101/gr.361602",
+      "version": "",
+      "volume": "12",
+      "year": 2002
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "052_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

@@ -1,0 +1,69 @@
+{
+ "data": {
+  "id": "10.5281/zenodo.1134477",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.5281/zenodo.1134477",
+   "creators": [
+    {
+     "name": "Palmer, Jonathan M.",
+     "nameType": "Personal",
+     "givenName": "Jonathan M.",
+     "familyName": "Palmer"
+    },
+    {
+     "name": "Stajich, Jason",
+     "nameType": "Personal",
+     "givenName": "Jason",
+     "familyName": "Stajich"
+    }
+   ],
+   "titles": [
+    {
+     "title": "nextgenusfs/funannotate: funannotate v1.8.17"
+    }
+   ],
+   "publisher": "Zenodo",
+   "publicationYear": 2024,
+   "version": "v1.8.17",
+   "dates": [
+    {
+     "date": "2024-07-11",
+     "dateType": "Issued"
+    }
+   ],
+   "types": {
+    "ris": "COMP",
+    "bibtex": "misc",
+    "citeproc": "article",
+    "schemaOrg": "SoftwareSourceCode",
+    "resourceTypeGeneral": "Software"
+   },
+   "relatedIdentifiers": [
+    {
+     "relationType": "HasVersion",
+     "relatedIdentifier": "10.5281/zenodo.9999901",
+     "relatedIdentifierType": "DOI"
+    },
+    {
+     "relationType": "HasVersion",
+     "relatedIdentifier": "10.5281/zenodo.4054262",
+     "relatedIdentifierType": "DOI"
+    },
+    {
+     "relationType": "HasVersion",
+     "relatedIdentifier": "10.5281/zenodo.9999903",
+     "relatedIdentifierType": "DOI"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "<p>Suite of tools to handle gene annotations in any GTF/GFF format.</p>",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "url": "https://zenodo.org/doi/10.5281/zenodo.1134477",
+   "state": "findable"
+  }
+ }
+}

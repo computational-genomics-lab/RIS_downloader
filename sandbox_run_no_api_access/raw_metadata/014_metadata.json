@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "67ac393030330e6af41b",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1109/TCBB.2013.68",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1109/TCBB.2013.68",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Gremme",
+          "given": "G.",
+          "literal": ""
+        },
+        {
+          "family": "Steinbiss",
+          "given": "G.",
+          "literal": ""
+        },
+        {
+          "family": "Kurtz",
+          "given": "S.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "IEEE/ACM Trans Comput Biol Bioinform",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1109/TCBB.2013.68",
+      "doi_url": "https://doi.org/10.1109/TCBB.2013.68",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "645",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "656",
+      "line_no": 14,
+      "medium": "",
+      "number": 14,
+      "pages": "645-56",
+      "place": "",
+      "publisher": "",
+      "raw": "Gremme G, Steinbiss G, Kurtz S. GenomeTools: a comprehensive software library for efficient processing of structured genome annotations. IEEE/ACM Trans Comput Biol Bioinform. 2013;10:645–56. https://doi.org/10.1109/TCBB.2013.68.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "GenomeTools: a comprehensive software library for efficient processing of structured genome annotations",
+      "title_core": "GenomeTools: a comprehensive software library for efficient processing of structured genome annotations",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1109/TCBB.2013.68"
+      ],
+      "version": "",
+      "volume": "10",
+      "warnings": [],
+      "year": 2013
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Gremme",
+          "given": "G.",
+          "literal": ""
+        },
+        {
+          "family": "Steinbiss",
+          "given": "G.",
+          "literal": ""
+        },
+        {
+          "family": "Kurtz",
+          "given": "S.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "IEEE/ACM Trans Comput Biol Bioinform",
+      "container_abbrev": "IEEE/ACM Trans Comput Biol Bioinform",
+      "date": "",
+      "doi": "10.1109/TCBB.2013.68",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "645",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "656",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "GenomeTools: a comprehensive software library for efficient processing of structured genome annotations",
+      "url": "https://doi.org/10.1109/TCBB.2013.68",
+      "version": "",
+      "volume": "10",
+      "year": 2013
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "014_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "f489d4303dee8822f22b",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1038/s41597-024-03571-y",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1038/s41597-024-03571-y",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "O'Leary",
+          "given": "N. A.",
+          "literal": ""
+        },
+        {
+          "family": "Cox",
+          "given": "E.",
+          "literal": ""
+        },
+        {
+          "family": "Holmes",
+          "given": "J. B.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Sci Data",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1038/s41597-024-03571-y",
+      "doi_url": "https://doi.org/10.1038/s41597-024-03571-y",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "732",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 44,
+      "medium": "",
+      "number": 44,
+      "pages": "732",
+      "place": "",
+      "publisher": "",
+      "raw": "O'Leary NA, Cox E, Holmes JB, et al. Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets. Sci Data. 2024;11:732. https://doi.org/10.1038/s41597-024-03571-y.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets",
+      "title_core": "Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1038/s41597-024-03571-y"
+      ],
+      "version": "",
+      "volume": "11",
+      "warnings": [],
+      "year": 2024
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "O'Leary",
+          "given": "N. A.",
+          "literal": ""
+        },
+        {
+          "family": "Cox",
+          "given": "E.",
+          "literal": ""
+        },
+        {
+          "family": "Holmes",
+          "given": "J. B.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Sci Data",
+      "container_abbrev": "Sci Data",
+      "date": "",
+      "doi": "10.1038/s41597-024-03571-y",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "732",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets",
+      "url": "https://doi.org/10.1038/s41597-024-03571-y",
+      "version": "",
+      "volume": "11",
+      "year": 2024
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "044_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

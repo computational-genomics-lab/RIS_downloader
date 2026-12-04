@@ -1,0 +1,56 @@
+{
+  "citation_discrepancies_major": 0,
+  "match_confidence": {
+    "GOOD_MATCH": 1,
+    "UNMATCHED": 52
+  },
+  "metadata_providers": {
+    "GitHub": 1
+  },
+  "provider_conflicts": 0,
+  "providers_disabled": {
+    "crossref": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)",
+    "datacite": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)",
+    "europepmc": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)",
+    "github": "HTTP 403 (access refused; check GITHUB_TOKEN)",
+    "openalex": "no API key configured; OpenAlex needs a free API key: set providers.openalex_api_key in config.yaml or OPENALEX_API_KEY",
+    "website": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
+  },
+  "record_origin": {
+    "citation": 52,
+    "merged": 1
+  },
+  "references": 53,
+  "references_with_provider_outages": 52,
+  "ris_types": {
+    "CHAP": 1,
+    "COMP": 14,
+    "DATA": 1,
+    "ELEC": 7,
+    "JOUR": 29,
+    "RPRT": 1
+  },
+  "ris_validation_failures": 0,
+  "run": {
+    "contact_email_set": false,
+    "input": "input/references.txt",
+    "interrupted": false,
+    "offline": false,
+    "providers": [
+      "crossref",
+      "datacite",
+      "europepmc",
+      "github",
+      "openalex",
+      "website"
+    ],
+    "tool": "cgload-RIS-downloader 1.0.0",
+    "web_pages": true
+  },
+  "verification_status": {
+    "FALLBACK": 52,
+    "NEEDS_REVIEW": 0,
+    "UNMATCHED": 0,
+    "VERIFIED": 1
+  }
+}

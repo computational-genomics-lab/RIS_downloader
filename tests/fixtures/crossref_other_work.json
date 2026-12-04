@@ -1,0 +1,49 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message": {
+  "DOI": "10.1093/nar/gkv1190",
+  "type": "journal-article",
+  "publisher": "Oxford University Press (OUP)",
+  "title": [
+   "Structural basis of RNA polymerase recycling by the Swi2/Snf2 ATPase RapA in Escherichia coli"
+  ],
+  "author": [
+   {
+    "given": "Zhuo",
+    "family": "Shi"
+   },
+   {
+    "given": "Wei",
+    "family": "Li"
+   }
+  ],
+  "container-title": [
+   "Nucleic Acids Research"
+  ],
+  "short-container-title": [
+   "Nucleic Acids Res"
+  ],
+  "volume": "44",
+  "issue": "D1",
+  "page": "D746-D752",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     1,
+     4
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     11,
+     8
+    ]
+   ]
+  }
+ }
+}

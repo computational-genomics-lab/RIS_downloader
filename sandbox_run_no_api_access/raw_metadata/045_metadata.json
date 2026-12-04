@@ -1,0 +1,140 @@
+{
+  "complete": false,
+  "fingerprint": "231e5c09432d1d1dba9c",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "repository",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "github",
+        "query": "https://github.com/galaxy-genome-annotation/python-chado",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/10",
+      "access_text": "Accessed 10 Nov 2026",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Galaxy Genome Annotation"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": {
+        "kind": "repo",
+        "owner": "galaxy-genome-annotation",
+        "path": "",
+        "ref": "",
+        "repo": "python-chado",
+        "url": "https://github.com/galaxy-genome-annotation/python-chado"
+      },
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 45,
+      "medium": "",
+      "number": 45,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Galaxy Genome Annotation. python-chado: a Python library for interacting with Chado. Version 2.3.9. https://github.com/galaxy-genome-annotation/python-chado. Accessed 10 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "python-chado: a Python library for interacting with Chado",
+      "title_core": "python-chado: a Python library for interacting with Chado",
+      "updated_date": "",
+      "url": "https://github.com/galaxy-genome-annotation/python-chado",
+      "urls": [
+        "https://github.com/galaxy-genome-annotation/python-chado"
+      ],
+      "version": "2.3.9",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/10",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Galaxy Genome Annotation"
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "python-chado: a Python library for interacting with Chado",
+      "url": "https://github.com/galaxy-genome-annotation/python-chado",
+      "version": "2.3.9",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (github); re-run with --resume to retry"
+    ],
+    "ris_file": "045_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

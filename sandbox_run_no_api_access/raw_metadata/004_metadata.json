@@ -1,0 +1,169 @@
+{
+  "complete": false,
+  "fingerprint": "1f29965114bce819d851",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "crossref: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/bioinformatics/btm189",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "datacite: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/bioinformatics/btm189",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "europepmc: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "europepmc",
+        "query": "DOI:\"10.1093/bioinformatics/btm189\"",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Mungall",
+          "given": "C. J.",
+          "literal": ""
+        },
+        {
+          "family": "Emmert",
+          "given": "D. B.",
+          "literal": ""
+        },
+        {
+          "family": "",
+          "given": "",
+          "literal": "The FlyBase Consortium"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "Bioinformatics",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/bioinformatics/btm189",
+      "doi_url": "https://doi.org/10.1093/bioinformatics/btm189",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "i337",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "i346",
+      "line_no": 4,
+      "medium": "",
+      "number": 4,
+      "pages": "i337-46",
+      "place": "",
+      "publisher": "",
+      "raw": "Mungall CJ, Emmert DB, The FlyBase Consortium. A Chado case study: an ontology-based modular schema for representing genome-associated biological information. Bioinformatics. 2007;23:i337–46. https://doi.org/10.1093/bioinformatics/btm189.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "A Chado case study: an ontology-based modular schema for representing genome-associated biological information",
+      "title_core": "A Chado case study: an ontology-based modular schema for representing genome-associated biological information",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/bioinformatics/btm189"
+      ],
+      "version": "",
+      "volume": "23",
+      "warnings": [],
+      "year": 2007
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Mungall",
+          "given": "C. J.",
+          "literal": ""
+        },
+        {
+          "family": "Emmert",
+          "given": "D. B.",
+          "literal": ""
+        },
+        {
+          "family": "",
+          "given": "",
+          "literal": "The FlyBase Consortium"
+        }
+      ],
+      "conference": "",
+      "container": "Bioinformatics",
+      "container_abbrev": "Bioinformatics",
+      "date": "",
+      "doi": "10.1093/bioinformatics/btm189",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "i337",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "i346",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "A Chado case study: an ontology-based modular schema for representing genome-associated biological information",
+      "url": "https://doi.org/10.1093/bioinformatics/btm189",
+      "version": "",
+      "volume": "23",
+      "year": 2007
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite, europepmc); re-run with --resume to retry"
+    ],
+    "ris_file": "004_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

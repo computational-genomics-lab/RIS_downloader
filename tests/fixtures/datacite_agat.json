@@ -1,0 +1,58 @@
+{
+ "data": {
+  "id": "10.5281/zenodo.3552717",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.5281/zenodo.3552717",
+   "creators": [
+    {
+     "name": "Dainat, Jacques",
+     "nameType": "Personal",
+     "givenName": "Jacques",
+     "familyName": "Dainat"
+    }
+   ],
+   "titles": [
+    {
+     "title": "NBISweden/AGAT: AGAT-v1.4.1"
+    }
+   ],
+   "publisher": "Zenodo",
+   "publicationYear": 2024,
+   "version": "v1.4.1",
+   "dates": [
+    {
+     "date": "2024-07-11",
+     "dateType": "Issued"
+    }
+   ],
+   "types": {
+    "ris": "COMP",
+    "bibtex": "misc",
+    "citeproc": "article",
+    "schemaOrg": "SoftwareSourceCode",
+    "resourceTypeGeneral": "Software"
+   },
+   "relatedIdentifiers": [
+    {
+     "relationType": "HasVersion",
+     "relatedIdentifier": "10.5281/zenodo.12729960",
+     "relatedIdentifierType": "DOI"
+    },
+    {
+     "relationType": "IsSupplementTo",
+     "relatedIdentifier": "https://github.com/NBISweden/AGAT/tree/v1.4.1",
+     "relatedIdentifierType": "URL"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "<p>Suite of tools to handle gene annotations in any GTF/GFF format.</p>",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "url": "https://zenodo.org/doi/10.5281/zenodo.3552717",
+   "state": "findable"
+  }
+ }
+}

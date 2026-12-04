@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "26f9c3e6bd741d45a98f",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/database/bat075",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "datacite: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/database/bat075",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Sanderson",
+          "given": "L. A.",
+          "literal": ""
+        },
+        {
+          "family": "Ficklin",
+          "given": "S. P.",
+          "literal": ""
+        },
+        {
+          "family": "Cheng",
+          "given": "C. H.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Database",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/database/bat075",
+      "doi_url": "https://doi.org/10.1093/database/bat075",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "bat075",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 5,
+      "medium": "",
+      "number": 5,
+      "pages": "bat075",
+      "place": "",
+      "publisher": "",
+      "raw": "Sanderson LA, Ficklin SP, Cheng CH, et al. Tripal v1.1: a standards-based toolkit for construction of online genetic and genomic databases. Database. 2013;2013:bat075. https://doi.org/10.1093/database/bat075.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Tripal v1.1: a standards-based toolkit for construction of online genetic and genomic databases",
+      "title_core": "Tripal v1.1: a standards-based toolkit for construction of online genetic and genomic databases",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/database/bat075"
+      ],
+      "version": "",
+      "volume": "2013",
+      "warnings": [],
+      "year": 2013
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Sanderson",
+          "given": "L. A.",
+          "literal": ""
+        },
+        {
+          "family": "Ficklin",
+          "given": "S. P.",
+          "literal": ""
+        },
+        {
+          "family": "Cheng",
+          "given": "C. H.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Database",
+      "container_abbrev": "Database",
+      "date": "",
+      "doi": "10.1093/database/bat075",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "bat075",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Tripal v1.1: a standards-based toolkit for construction of online genetic and genomic databases",
+      "url": "https://doi.org/10.1093/database/bat075",
+      "version": "",
+      "volume": "2013",
+      "year": 2013
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "005_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

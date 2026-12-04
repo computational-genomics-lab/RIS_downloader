@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "91df585c5f08edee2ba5",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/nar/gkaa1125",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/nar/gkaa1125",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Kern",
+          "given": "F.",
+          "literal": ""
+        },
+        {
+          "family": "Fehlmann",
+          "given": "T.",
+          "literal": ""
+        },
+        {
+          "family": "Keller",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/nar/gkaa1125",
+      "doi_url": "https://doi.org/10.1093/nar/gkaa1125",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "12523",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "12533",
+      "line_no": 22,
+      "medium": "",
+      "number": 22,
+      "pages": "12523-33",
+      "place": "",
+      "publisher": "",
+      "raw": "Kern F, Fehlmann T, Keller A. On the lifetime of bioinformatics web services. Nucleic Acids Res. 2020;48:12523–33. https://doi.org/10.1093/nar/gkaa1125.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "On the lifetime of bioinformatics web services",
+      "title_core": "On the lifetime of bioinformatics web services",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/nar/gkaa1125"
+      ],
+      "version": "",
+      "volume": "48",
+      "warnings": [],
+      "year": 2020
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Kern",
+          "given": "F.",
+          "literal": ""
+        },
+        {
+          "family": "Fehlmann",
+          "given": "T.",
+          "literal": ""
+        },
+        {
+          "family": "Keller",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "container_abbrev": "Nucleic Acids Res",
+      "date": "",
+      "doi": "10.1093/nar/gkaa1125",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "12523",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "12533",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "On the lifetime of bioinformatics web services",
+      "url": "https://doi.org/10.1093/nar/gkaa1125",
+      "version": "",
+      "volume": "48",
+      "year": 2020
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "022_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

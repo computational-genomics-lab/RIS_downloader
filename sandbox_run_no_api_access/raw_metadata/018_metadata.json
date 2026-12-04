@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "0fe77c97e69f512f8454",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1186/s13059-023-02914-z",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1186/s13059-023-02914-z",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Diesh",
+          "given": "C.",
+          "literal": ""
+        },
+        {
+          "family": "Stevens",
+          "given": "G. J.",
+          "literal": ""
+        },
+        {
+          "family": "Xie",
+          "given": "P.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Genome Biol",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1186/s13059-023-02914-z",
+      "doi_url": "https://doi.org/10.1186/s13059-023-02914-z",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "74",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 18,
+      "medium": "",
+      "number": 18,
+      "pages": "74",
+      "place": "",
+      "publisher": "",
+      "raw": "Diesh C, Stevens GJ, Xie P, et al. JBrowse 2: a modular genome browser with views of synteny and structural variation. Genome Biol. 2023;24:74. https://doi.org/10.1186/s13059-023-02914-z.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "JBrowse 2: a modular genome browser with views of synteny and structural variation",
+      "title_core": "JBrowse 2: a modular genome browser with views of synteny and structural variation",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1186/s13059-023-02914-z"
+      ],
+      "version": "",
+      "volume": "24",
+      "warnings": [],
+      "year": 2023
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Diesh",
+          "given": "C.",
+          "literal": ""
+        },
+        {
+          "family": "Stevens",
+          "given": "G. J.",
+          "literal": ""
+        },
+        {
+          "family": "Xie",
+          "given": "P.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Genome Biol",
+      "container_abbrev": "Genome Biol",
+      "date": "",
+      "doi": "10.1186/s13059-023-02914-z",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "74",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "JBrowse 2: a modular genome browser with views of synteny and structural variation",
+      "url": "https://doi.org/10.1186/s13059-023-02914-z",
+      "version": "",
+      "volume": "24",
+      "year": 2023
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "018_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

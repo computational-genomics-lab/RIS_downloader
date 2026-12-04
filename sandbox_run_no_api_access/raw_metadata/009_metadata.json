@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "b4295c579c84eece759e",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/nar/gkae1071",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/nar/gkae1071",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Dyer",
+          "given": "S. C.",
+          "literal": ""
+        },
+        {
+          "family": "Austine-Orimoloye",
+          "given": "O.",
+          "literal": ""
+        },
+        {
+          "family": "Azov",
+          "given": "A. G.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/nar/gkae1071",
+      "doi_url": "https://doi.org/10.1093/nar/gkae1071",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "D948",
+      "github": null,
+      "issue": "D1",
+      "kind": "journal-article",
+      "last_page": "D957",
+      "line_no": 9,
+      "medium": "",
+      "number": 9,
+      "pages": "D948-57",
+      "place": "",
+      "publisher": "",
+      "raw": "Dyer SC, Austine-Orimoloye O, Azov AG, et al. Ensembl 2025. Nucleic Acids Res. 2025;53(D1):D948–57. https://doi.org/10.1093/nar/gkae1071.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Ensembl 2025",
+      "title_core": "Ensembl 2025",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/nar/gkae1071"
+      ],
+      "version": "",
+      "volume": "53",
+      "warnings": [],
+      "year": 2025
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Dyer",
+          "given": "S. C.",
+          "literal": ""
+        },
+        {
+          "family": "Austine-Orimoloye",
+          "given": "O.",
+          "literal": ""
+        },
+        {
+          "family": "Azov",
+          "given": "A. G.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "container_abbrev": "Nucleic Acids Res",
+      "date": "",
+      "doi": "10.1093/nar/gkae1071",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "D948",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "D1",
+      "last_page": "D957",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Ensembl 2025",
+      "url": "https://doi.org/10.1093/nar/gkae1071",
+      "version": "",
+      "volume": "53",
+      "year": 2025
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "009_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

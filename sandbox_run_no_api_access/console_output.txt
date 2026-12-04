@@ -1,0 +1,79 @@
+WARNING: openalex disabled for the rest of this run: no API key configured; OpenAlex needs a free API key: set providers.openalex_api_key in config.yaml or OPENALEX_API_KEY
+WARNING: No contact e-mail configured: Crossref will use its slower public pool. Set contact_email in config.yaml or pass --email.
+cgload-RIS-downloader 1.0.0: 53 references, providers: crossref, datacite, openalex, europepmc, github, website
+[ 1/53] #1    VERIFIED     GOOD_MATCH       ELEC  GitHub + citation                  Generic Feature Format Version 3 (GFF3), version 1
+[ 2/53] #2    FALLBACK     -                JOUR  Citation text (local fallback)     Reference sequence (RefSeq) database at NCBI: curr
+WARNING: github disabled for the rest of this run: HTTP 403 (access refused; check GITHUB_TOKEN)
+[ 3/53] #3    FALLBACK     -                COMP  Citation text (local fallback)     gffutils: GFF and GTF file manipulation and interc
+WARNING: crossref disabled for the rest of this run: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+WARNING: europepmc disabled for the rest of this run: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+[ 4/53] #4    FALLBACK     -                JOUR  Citation text (local fallback)     A Chado case study: an ontology-based modular sche
+WARNING: datacite disabled for the rest of this run: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+[ 5/53] #5    FALLBACK     -                JOUR  Citation text (local fallback)     Tripal v1.1: a standards-based toolkit for constru
+[ 6/53] #6    FALLBACK     -                JOUR  Citation text (local fallback)     Software for computing and annotating genomic rang
+[ 7/53] #7    FALLBACK     -                COMP  Citation text (local fallback)     txdbmaker: tools for making TxDb objects from geno
+[ 8/53] #8    FALLBACK     -                JOUR  Citation text (local fallback)     InterMine: a flexible data warehouse system for th
+[ 9/53] #9    FALLBACK     -                JOUR  Citation text (local fallback)     Ensembl 2025
+[10/53] #10   FALLBACK     -                ELEC  Citation text (local fallback)     Acceptance tests
+[11/53] #11   FALLBACK     -                COMP  Citation text (local fallback)     ensembl-datacheck: code for checking Ensembl datab
+[12/53] #12   FALLBACK     -                COMP  Citation text (local fallback)     gffbase: a genomic-annotation engine for GFF3 and 
+[13/53] #13   FALLBACK     -                JOUR  Citation text (local fallback)     GFFx: a Rust-based suite of utilities for ultra-fa
+[14/53] #14   FALLBACK     -                JOUR  Citation text (local fallback)     GenomeTools: a comprehensive software library for 
+[15/53] #15   FALLBACK     -                COMP  Citation text (local fallback)     AGAT: Another Gff Analysis Toolkit to handle annot
+[16/53] #16   FALLBACK     -                ELEC  Citation text (local fallback)     Tripal 4 documentation: requirements
+[17/53] #17   FALLBACK     -                JOUR  Citation text (local fallback)     GenomeHubs: simple containerized setup of a custom
+[18/53] #18   FALLBACK     -                JOUR  Citation text (local fallback)     JBrowse 2: a modular genome browser with views of 
+[19/53] #19   FALLBACK     -                JOUR  Citation text (local fallback)     igv.js: an embeddable JavaScript implementation of
+WARNING: website disabled for the rest of this run: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+[20/53] #20   FALLBACK     -                ELEC  Citation text (local fallback)     OWASP Top 10:2025
+[21/53] #21   FALLBACK     -                CHAP  Citation text (local fallback)     Security analysis of bioinformatics web applicatio
+[22/53] #22   FALLBACK     -                JOUR  Citation text (local fallback)     On the lifetime of bioinformatics web services
+[23/53] #23   FALLBACK     -                COMP  Citation text (local fallback)     Flask
+[24/53] #24   FALLBACK     -                COMP  Citation text (local fallback)     Waitress
+[25/53] #25   FALLBACK     -                JOUR  Citation text (local fallback)     HTSlib: C library for reading/writing high-through
+[26/53] #26   FALLBACK     -                JOUR  Citation text (local fallback)     eggNOG-mapper v2: functional annotation, orthology
+[27/53] #27   FALLBACK     -                JOUR  Citation text (local fallback)     InterProScan 5: genome-scale protein function clas
+[28/53] #28   FALLBACK     -                COMP  Citation text (local fallback)     Funannotate v1.8.1: eukaryotic genome annotation
+[29/53] #29   FALLBACK     -                JOUR  Citation text (local fallback)     AUGUSTUS: a web server for gene prediction in euka
+[30/53] #30   FALLBACK     -                JOUR  Citation text (local fallback)     Tabix: fast retrieval of sequence features from ge
+[31/53] #31   FALLBACK     -                JOUR  Citation text (local fallback)     Bioconda: sustainable and comprehensive software d
+[32/53] #32   FALLBACK     -                JOUR  Citation text (local fallback)     The Gene Ontology knowledgebase in 2023
+[33/53] #33   FALLBACK     -                JOUR  Citation text (local fallback)     Gene: a gene-centered information resource at NCBI
+[34/53] #34   FALLBACK     -                ELEC  Citation text (local fallback)     The genetic codes
+[35/53] #35   FALLBACK     -                JOUR  Citation text (local fallback)     BLAST+: architecture and applications
+[36/53] #36   FALLBACK     -                ELEC  Citation text (local fallback)     BLAST: Basic Local Alignment Search Tool
+[37/53] #37   FALLBACK     -                RPRT  Citation text (local fallback)     Content Security Policy Level 3
+[38/53] #38   FALLBACK     -                COMP  Citation text (local fallback)     Bandit: a tool to find common security issues in P
+[39/53] #39   FALLBACK     -                COMP  Citation text (local fallback)     Claude [large language model]
+[40/53] #40   FALLBACK     -                COMP  Citation text (local fallback)     ChatGPT [large language model]
+[41/53] #41   FALLBACK     -                JOUR  Citation text (local fallback)     Essential guidelines for computational method benc
+[42/53] #42   FALLBACK     -                JOUR  Citation text (local fallback)     On the optimistic performance evaluation of newly 
+[43/53] #43   FALLBACK     -                DATA  Citation text (local fallback)     Benchmark of cgload, three other GFF3 loaders, the
+[44/53] #44   FALLBACK     -                JOUR  Citation text (local fallback)     Exploring and retrieving sequence and metadata for
+[45/53] #45   FALLBACK     -                COMP  Citation text (local fallback)     python-chado: a Python library for interacting wit
+[46/53] #46   FALLBACK     -                JOUR  Citation text (local fallback)     Biopython: freely available Python tools for compu
+[47/53] #47   FALLBACK     -                JOUR  Citation text (local fallback)     The Sequence Ontology: a tool for the unification 
+[48/53] #48   FALLBACK     -                JOUR  Citation text (local fallback)     Efficient "pythonic" access to FASTA files using p
+[49/53] #49   FALLBACK     -                COMP  Citation text (local fallback)     R: a language and environment for statistical comp
+[50/53] #50   FALLBACK     -                JOUR  Citation text (local fallback)     Sequenceserver: a modern graphical user interface 
+[51/53] #51   FALLBACK     -                ELEC  Citation text (local fallback)     Drupal core – highly critical – remote code execut
+[52/53] #52   FALLBACK     -                JOUR  Citation text (local fallback)     The Bioperl toolkit: Perl modules for the life sci
+[53/53] #53   FALLBACK     -                COMP  Citation text (local fallback)     cgload 0.7.0
+
+Summary
+  references            53
+  VERIFIED              1   (confirmed against a registry, repository or live page)
+  NEEDS_REVIEW          0
+  FALLBACK              52   (RIS built from your citation text; not verified)
+  UNMATCHED             0
+  confidence            {'GOOD_MATCH': 1, 'UNMATCHED': 52}
+  major citation differences  0;  provider conflicts 0;  RIS validation failures 0
+  crossref   requests    5, cache hits    0, failures   3  DISABLED: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+  datacite   requests    5, cache hits    0, failures   3  DISABLED: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+  europepmc  requests    5, cache hits    0, failures   3  DISABLED: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+  github     requests    2, cache hits    0, failures   0  DISABLED: HTTP 403 (access refused; check GITHUB_TOKEN)
+  openalex   requests    0, cache hits    0, failures   0  DISABLED: no API key configured; OpenAlex needs a free API key: set providers.openalex_api_key in config.yaml or OPENALEX_API_KEY
+  website    requests    5, cache hits    0, failures   3  DISABLED: 3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+
+RIS files:     /tmp/run53/RIS
+Reports:       /tmp/run53/reports (start with manual_review.txt)

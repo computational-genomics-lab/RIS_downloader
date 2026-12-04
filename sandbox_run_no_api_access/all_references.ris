@@ -1,0 +1,698 @@
+TY  - ELEC
+AU  - Stein, L. D.
+TI  - Generic Feature Format Version 3 (GFF3), version 1.26
+T2  - The Sequence Ontology Project
+PY  - 2020
+UR  - https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md
+Y2  - 2026/11/10
+ER  - 
+
+TY  - JOUR
+AU  - O'Leary, N. A.
+AU  - Wright, M. W.
+AU  - Brister, J. R.
+TI  - Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation
+T2  - Nucleic Acids Res
+JO  - Nucleic Acids Res
+PY  - 2016
+VL  - 44
+SP  - D733
+EP  - D745
+DO  - 10.1093/nar/gkv1189
+UR  - https://doi.org/10.1093/nar/gkv1189
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite, europepmc); re-run with --resume to retry. Reference 2.
+ER  - 
+
+TY  - COMP
+AU  - Dale, R.
+TI  - gffutils: GFF and GTF file manipulation and interconversion
+ET  - 0.14
+UR  - https://github.com/daler/gffutils
+Y2  - 2026/11/10
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (github); re-run with --resume to retry. Reference 3.
+ER  - 
+
+TY  - JOUR
+AU  - Mungall, C. J.
+AU  - Emmert, D. B.
+AU  - The FlyBase Consortium
+TI  - A Chado case study: an ontology-based modular schema for representing genome-associated biological information
+T2  - Bioinformatics
+JO  - Bioinformatics
+PY  - 2007
+VL  - 23
+SP  - i337
+EP  - i346
+DO  - 10.1093/bioinformatics/btm189
+UR  - https://doi.org/10.1093/bioinformatics/btm189
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite, europepmc); re-run with --resume to retry. Reference 4.
+ER  - 
+
+TY  - JOUR
+AU  - Sanderson, L. A.
+AU  - Ficklin, S. P.
+AU  - Cheng, C. H.
+TI  - Tripal v1.1: a standards-based toolkit for construction of online genetic and genomic databases
+T2  - Database
+JO  - Database
+PY  - 2013
+VL  - 2013
+SP  - bat075
+DO  - 10.1093/database/bat075
+UR  - https://doi.org/10.1093/database/bat075
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 5.
+ER  - 
+
+TY  - JOUR
+AU  - Lawrence, M.
+AU  - Huber, W.
+AU  - Pagès, H.
+TI  - Software for computing and annotating genomic ranges
+T2  - PLoS Comput Biol
+JO  - PLoS Comput Biol
+PY  - 2013
+VL  - 9
+SP  - e1003118
+DO  - 10.1371/journal.pcbi.1003118
+UR  - https://doi.org/10.1371/journal.pcbi.1003118
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 6.
+ER  - 
+
+TY  - COMP
+AU  - Pagès, H.
+AU  - Carlson, M.
+AU  - Aboyoun, P.
+TI  - txdbmaker: tools for making TxDb objects from genomic annotations
+ET  - 1.6.2
+PB  - Bioconductor
+DO  - 10.18129/B9.bioc.txdbmaker
+UR  - https://doi.org/10.18129/B9.bioc.txdbmaker
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 7.
+ER  - 
+
+TY  - JOUR
+AU  - Smith, R. N.
+AU  - Aleksic, J.
+AU  - Butano, D.
+TI  - InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data
+T2  - Bioinformatics
+JO  - Bioinformatics
+PY  - 2012
+VL  - 28
+SP  - 3163
+EP  - 3165
+DO  - 10.1093/bioinformatics/bts577
+UR  - https://doi.org/10.1093/bioinformatics/bts577
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 8.
+ER  - 
+
+TY  - JOUR
+AU  - Dyer, S. C.
+AU  - Austine-Orimoloye, O.
+AU  - Azov, A. G.
+TI  - Ensembl 2025
+T2  - Nucleic Acids Res
+JO  - Nucleic Acids Res
+PY  - 2025
+VL  - 53
+IS  - D1
+SP  - D948
+EP  - D957
+DO  - 10.1093/nar/gkae1071
+UR  - https://doi.org/10.1093/nar/gkae1071
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 9.
+ER  - 
+
+TY  - ELEC
+AU  - InterMine
+TI  - Acceptance tests
+T2  - InterMine documentation
+UR  - https://intermine.readthedocs.io/en/latest/database/data-integrity-checks/acceptance-tests/
+Y2  - 2026/11/10
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 10.
+ER  - 
+
+TY  - COMP
+AU  - Ensembl
+TI  - ensembl-datacheck: code for checking Ensembl databases
+UR  - https://github.com/Ensembl/ensembl-datacheck
+Y2  - 2026/11/10
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (github); re-run with --resume to retry. Reference 11.
+ER  - 
+
+TY  - COMP
+AU  - Chao, K.-H.
+TI  - gffbase: a genomic-annotation engine for GFF3 and GTF
+PY  - 2026
+ET  - 0.3.0
+UR  - https://github.com/Kuanhao-Chao/gffbase
+Y2  - 2026/11/10
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (github); re-run with --resume to retry. Reference 12.
+ER  - 
+
+TY  - JOUR
+AU  - Chen, B.
+AU  - Wu, D.
+AU  - Zhang, G.
+TI  - GFFx: a Rust-based suite of utilities for ultra-fast genomic feature extraction
+T2  - GigaScience
+JO  - GigaScience
+PY  - 2025
+VL  - 14
+SP  - giaf124
+DO  - 10.1093/gigascience/giaf124
+UR  - https://doi.org/10.1093/gigascience/giaf124
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 13.
+ER  - 
+
+TY  - JOUR
+AU  - Gremme, G.
+AU  - Steinbiss, G.
+AU  - Kurtz, S.
+TI  - GenomeTools: a comprehensive software library for efficient processing of structured genome annotations
+T2  - IEEE/ACM Trans Comput Biol Bioinform
+JO  - IEEE/ACM Trans Comput Biol Bioinform
+PY  - 2013
+VL  - 10
+SP  - 645
+EP  - 656
+DO  - 10.1109/TCBB.2013.68
+UR  - https://doi.org/10.1109/TCBB.2013.68
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 14.
+ER  - 
+
+TY  - COMP
+AU  - Dainat, J.
+TI  - AGAT: Another Gff Analysis Toolkit to handle annotations in any GTF/GFF format
+PB  - Zenodo
+DO  - 10.5281/zenodo.3552717
+UR  - https://doi.org/10.5281/zenodo.3552717
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 15.
+ER  - 
+
+TY  - ELEC
+AU  - Tripal
+TI  - Tripal 4 documentation: requirements
+UR  - https://tripaldoc.readthedocs.io/en/latest/install/requirements.html
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 16.
+ER  - 
+
+TY  - JOUR
+AU  - Challis, R. J.
+AU  - Kumar, S.
+AU  - Stevens, L.
+AU  - Blaxter, M.
+TI  - GenomeHubs: simple containerized setup of a custom Ensembl database and web server for any species
+T2  - Database
+JO  - Database
+PY  - 2017
+VL  - 2017
+SP  - bax039
+DO  - 10.1093/database/bax039
+UR  - https://doi.org/10.1093/database/bax039
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 17.
+ER  - 
+
+TY  - JOUR
+AU  - Diesh, C.
+AU  - Stevens, G. J.
+AU  - Xie, P.
+TI  - JBrowse 2: a modular genome browser with views of synteny and structural variation
+T2  - Genome Biol
+JO  - Genome Biol
+PY  - 2023
+VL  - 24
+SP  - 74
+DO  - 10.1186/s13059-023-02914-z
+UR  - https://doi.org/10.1186/s13059-023-02914-z
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 18.
+ER  - 
+
+TY  - JOUR
+AU  - Robinson, J. T.
+AU  - Thorvaldsdottir, H.
+AU  - Turner, D.
+AU  - Mesirov, J. P.
+TI  - igv.js: an embeddable JavaScript implementation of the Integrative Genomics Viewer (IGV)
+T2  - Bioinformatics
+JO  - Bioinformatics
+PY  - 2023
+VL  - 39
+SP  - btac830
+DO  - 10.1093/bioinformatics/btac830
+UR  - https://doi.org/10.1093/bioinformatics/btac830
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 19.
+ER  - 
+
+TY  - ELEC
+AU  - OWASP Foundation
+TI  - OWASP Top 10:2025
+UR  - https://owasp.org/Top10/2025/
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 20.
+ER  - 
+
+TY  - CHAP
+AU  - Tao, T.
+AU  - Chen, Y.
+AU  - Liu, B.
+AU  - Jin, X.
+AU  - Yan, M.
+AU  - Ji, S.
+A2  - Yang, C. N.
+A2  - Peng, S. L.
+A2  - Jain, L. C.
+TI  - Security analysis of bioinformatics web application
+T2  - Security with Intelligent Computing and Big-data Services
+T3  - Advances in Intelligent Systems and Computing
+SV  - 895
+PY  - 2020
+PB  - Springer
+CY  - Cham
+DO  - 10.1007/978-3-030-16946-6_30
+UR  - https://doi.org/10.1007/978-3-030-16946-6_30
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 21.
+ER  - 
+
+TY  - JOUR
+AU  - Kern, F.
+AU  - Fehlmann, T.
+AU  - Keller, A.
+TI  - On the lifetime of bioinformatics web services
+T2  - Nucleic Acids Res
+JO  - Nucleic Acids Res
+PY  - 2020
+VL  - 48
+SP  - 12523
+EP  - 12533
+DO  - 10.1093/nar/gkaa1125
+UR  - https://doi.org/10.1093/nar/gkaa1125
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 22.
+ER  - 
+
+TY  - COMP
+AU  - Pallets
+TI  - Flask
+ET  - 3.1
+UR  - https://flask.palletsprojects.com
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 23.
+ER  - 
+
+TY  - COMP
+AU  - Pylons Project
+TI  - Waitress
+ET  - 3.0
+UR  - https://docs.pylonsproject.org/projects/waitress/
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 24.
+ER  - 
+
+TY  - JOUR
+AU  - Bonfield, J. K.
+AU  - Marshall, J.
+AU  - Danecek, P.
+TI  - HTSlib: C library for reading/writing high-throughput sequencing data
+T2  - GigaScience
+JO  - GigaScience
+PY  - 2021
+VL  - 10
+SP  - giab007
+DO  - 10.1093/gigascience/giab007
+UR  - https://doi.org/10.1093/gigascience/giab007
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 25.
+ER  - 
+
+TY  - JOUR
+AU  - Cantalapiedra, C. P.
+AU  - Hernández-Plaza, A.
+AU  - Letunic, I.
+TI  - eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale
+T2  - Mol Biol Evol
+JO  - Mol Biol Evol
+PY  - 2021
+VL  - 38
+SP  - 5825
+EP  - 5829
+DO  - 10.1093/molbev/msab293
+UR  - https://doi.org/10.1093/molbev/msab293
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 26.
+ER  - 
+
+TY  - JOUR
+AU  - Jones, P.
+AU  - Binns, D.
+AU  - Chang, H.-Y.
+TI  - InterProScan 5: genome-scale protein function classification
+T2  - Bioinformatics
+JO  - Bioinformatics
+PY  - 2014
+VL  - 30
+SP  - 1236
+EP  - 1240
+DO  - 10.1093/bioinformatics/btu031
+UR  - https://doi.org/10.1093/bioinformatics/btu031
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 27.
+ER  - 
+
+TY  - COMP
+AU  - Palmer, J. M.
+AU  - Stajich, J.
+TI  - Funannotate v1.8.1: eukaryotic genome annotation
+PY  - 2020
+ET  - 1.8.1
+PB  - Zenodo
+DO  - 10.5281/zenodo.1134477
+UR  - https://doi.org/10.5281/zenodo.1134477
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 28.
+ER  - 
+
+TY  - JOUR
+AU  - Stanke, M.
+AU  - Morgenstern, B.
+TI  - AUGUSTUS: a web server for gene prediction in eukaryotes that allows user-defined constraints
+T2  - Nucleic Acids Res
+JO  - Nucleic Acids Res
+PY  - 2005
+VL  - 33
+SP  - W465
+EP  - W467
+DO  - 10.1093/nar/gki458
+UR  - https://doi.org/10.1093/nar/gki458
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 29.
+ER  - 
+
+TY  - JOUR
+AU  - Li, H.
+TI  - Tabix: fast retrieval of sequence features from generic TAB-delimited files
+T2  - Bioinformatics
+JO  - Bioinformatics
+PY  - 2011
+VL  - 27
+SP  - 718
+EP  - 719
+DO  - 10.1093/bioinformatics/btq671
+UR  - https://doi.org/10.1093/bioinformatics/btq671
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 30.
+ER  - 
+
+TY  - JOUR
+AU  - Grüning, B.
+AU  - Dale, R.
+AU  - Sjödin, A.
+TI  - Bioconda: sustainable and comprehensive software distribution for the life sciences
+T2  - Nat Methods
+JO  - Nat Methods
+PY  - 2018
+VL  - 15
+SP  - 475
+EP  - 476
+DO  - 10.1038/s41592-018-0046-7
+UR  - https://doi.org/10.1038/s41592-018-0046-7
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 31.
+ER  - 
+
+TY  - JOUR
+AU  - Gene Ontology Consortium
+AU  - Aleksander, S. A.
+AU  - Balhoff, J.
+TI  - The Gene Ontology knowledgebase in 2023
+T2  - Genetics
+JO  - Genetics
+PY  - 2023
+VL  - 224
+SP  - iyad031
+DO  - 10.1093/genetics/iyad031
+UR  - https://doi.org/10.1093/genetics/iyad031
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 32.
+ER  - 
+
+TY  - JOUR
+AU  - Brown, G. R.
+AU  - Hem, V.
+AU  - Katz, K. S.
+TI  - Gene: a gene-centered information resource at NCBI
+T2  - Nucleic Acids Res
+JO  - Nucleic Acids Res
+PY  - 2015
+VL  - 43
+SP  - D36
+EP  - D42
+DO  - 10.1093/nar/gku1055
+UR  - https://doi.org/10.1093/nar/gku1055
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 33.
+ER  - 
+
+TY  - ELEC
+AU  - Elzanowski, A.
+AU  - Ostell, J.
+TI  - The genetic codes
+T2  - National Center for Biotechnology Information
+PY  - 2024
+DA  - 2024/09/23
+UR  - https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 34.
+ER  - 
+
+TY  - JOUR
+AU  - Camacho, C.
+AU  - Coulouris, G.
+AU  - Avagyan, V.
+TI  - BLAST+: architecture and applications
+T2  - BMC Bioinformatics
+JO  - BMC Bioinformatics
+PY  - 2009
+VL  - 10
+SP  - 421
+DO  - 10.1186/1471-2105-10-421
+UR  - https://doi.org/10.1186/1471-2105-10-421
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 35.
+ER  - 
+
+TY  - ELEC
+AU  - National Center for Biotechnology Information
+TI  - BLAST: Basic Local Alignment Search Tool
+UR  - https://blast.ncbi.nlm.nih.gov
+Y2  - 2026/11/26
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 36.
+ER  - 
+
+TY  - RPRT
+AU  - West, M.
+AU  - Sartori, A.
+TI  - Content Security Policy Level 3
+M3  - W3C Working Draft
+UR  - https://www.w3.org/TR/CSP3/
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 37.
+ER  - 
+
+TY  - COMP
+AU  - PyCQA
+TI  - Bandit: a tool to find common security issues in Python code
+ET  - 1.8.6
+UR  - https://github.com/PyCQA/bandit
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (github); re-run with --resume to retry. Reference 38.
+ER  - 
+
+TY  - COMP
+AU  - Anthropic
+TI  - Claude [large language model]
+UR  - https://www.anthropic.com/claude
+Y2  - 2026/12/01
+N1  - As cited: Used 20 Aug to 1 Dec 2026
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 39.
+ER  - 
+
+TY  - COMP
+AU  - OpenAI
+TI  - ChatGPT [large language model]
+UR  - https://chatgpt.com
+Y2  - 2026/11/19
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 40.
+ER  - 
+
+TY  - JOUR
+AU  - Weber, L. M.
+AU  - Saelens, W.
+AU  - Cannoodt, R.
+TI  - Essential guidelines for computational method benchmarking
+T2  - Genome Biol
+JO  - Genome Biol
+PY  - 2019
+VL  - 20
+SP  - 125
+DO  - 10.1186/s13059-019-1738-8
+UR  - https://doi.org/10.1186/s13059-019-1738-8
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 41.
+ER  - 
+
+TY  - JOUR
+AU  - Buchka, S.
+AU  - Hapfelmeier, A.
+AU  - Gardner, P. P.
+TI  - On the optimistic performance evaluation of newly introduced bioinformatic methods
+T2  - Genome Biol
+JO  - Genome Biol
+PY  - 2021
+VL  - 22
+SP  - 152
+DO  - 10.1186/s13059-021-02365-4
+UR  - https://doi.org/10.1186/s13059-021-02365-4
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 42.
+ER  - 
+
+TY  - DATA
+AU  - Upadhyay, A.
+AU  - Tripathy, S.
+TI  - Benchmark of cgload, three other GFF3 loaders, the cgload portal and BLAST on 30 RefSeq genomes: results
+PY  - 2026
+ET  - 2026-11-30
+PB  - Zenodo
+DO  - 10.5281/zenodo.24683721
+UR  - https://doi.org/10.5281/zenodo.24683721
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 43.
+ER  - 
+
+TY  - JOUR
+AU  - O'Leary, N. A.
+AU  - Cox, E.
+AU  - Holmes, J. B.
+TI  - Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets
+T2  - Sci Data
+JO  - Sci Data
+PY  - 2024
+VL  - 11
+SP  - 732
+DO  - 10.1038/s41597-024-03571-y
+UR  - https://doi.org/10.1038/s41597-024-03571-y
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 44.
+ER  - 
+
+TY  - COMP
+AU  - Galaxy Genome Annotation
+TI  - python-chado: a Python library for interacting with Chado
+ET  - 2.3.9
+UR  - https://github.com/galaxy-genome-annotation/python-chado
+Y2  - 2026/11/10
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (github); re-run with --resume to retry. Reference 45.
+ER  - 
+
+TY  - JOUR
+AU  - Cock, P. J. A.
+AU  - Antao, T.
+AU  - Chang, J. T.
+TI  - Biopython: freely available Python tools for computational molecular biology and bioinformatics
+T2  - Bioinformatics
+JO  - Bioinformatics
+PY  - 2009
+VL  - 25
+SP  - 1422
+EP  - 1423
+DO  - 10.1093/bioinformatics/btp163
+UR  - https://doi.org/10.1093/bioinformatics/btp163
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 46.
+ER  - 
+
+TY  - JOUR
+AU  - Eilbeck, K.
+AU  - Lewis, S. E.
+AU  - Mungall, C. J.
+TI  - The Sequence Ontology: a tool for the unification of genome annotations
+T2  - Genome Biol
+JO  - Genome Biol
+PY  - 2005
+VL  - 6
+SP  - R44
+DO  - 10.1186/gb-2005-6-5-r44
+UR  - https://doi.org/10.1186/gb-2005-6-5-r44
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 47.
+ER  - 
+
+TY  - JOUR
+AU  - Shirley, M. D.
+AU  - Ma, Z.
+AU  - Pedersen, B. S.
+AU  - Wheelan, S. J.
+TI  - Efficient "pythonic" access to FASTA files using pyfaidx
+T2  - PeerJ PrePrints
+JO  - PeerJ PrePrints
+PY  - 2015
+VL  - 3
+SP  - e970v1
+DO  - 10.7287/peerj.preprints.970v1
+UR  - https://doi.org/10.7287/peerj.preprints.970v1
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 48.
+ER  - 
+
+TY  - COMP
+AU  - R Core Team
+TI  - R: a language and environment for statistical computing
+PY  - 2026
+ET  - 4.5.3
+PB  - R Foundation for Statistical Computing
+CY  - Vienna
+UR  - https://www.R-project.org/
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 49.
+ER  - 
+
+TY  - JOUR
+AU  - Priyam, A.
+AU  - Woodcroft, B. J.
+AU  - Rai, V.
+TI  - Sequenceserver: a modern graphical user interface for custom BLAST databases
+T2  - Mol Biol Evol
+JO  - Mol Biol Evol
+PY  - 2019
+VL  - 36
+SP  - 2922
+EP  - 2924
+DO  - 10.1093/molbev/msz185
+UR  - https://doi.org/10.1093/molbev/msz185
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 50.
+ER  - 
+
+TY  - ELEC
+AU  - Drupal Security Team
+TI  - Drupal core – highly critical – remote code execution – SA-CORE-2018-002
+PY  - 2018
+DA  - 2018/03/28
+UR  - https://www.drupal.org/sa-core-2018-002
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (website); re-run with --resume to retry. Reference 51.
+ER  - 
+
+TY  - JOUR
+AU  - Stajich, J. E.
+AU  - Block, D.
+AU  - Boulez, K.
+AU  - Brenner, S. E.
+AU  - Chervitz, S. A.
+AU  - Dagdigian, D.
+TI  - The Bioperl toolkit: Perl modules for the life sciences
+T2  - Genome Res
+JO  - Genome Res
+PY  - 2002
+VL  - 12
+SP  - 1611
+EP  - 1618
+DO  - 10.1101/gr.361602
+UR  - https://doi.org/10.1101/gr.361602
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 52.
+ER  - 
+
+TY  - COMP
+AU  - Upadhyay, A.
+AU  - Tripathy, S.
+AU  - Panda, A.
+TI  - cgload 0.7.0
+PY  - 2026
+ET  - 0.7.0
+PB  - Zenodo
+DO  - 10.5281/zenodo.24683469
+UR  - https://doi.org/10.5281/zenodo.24683469
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 53.
+ER  - 

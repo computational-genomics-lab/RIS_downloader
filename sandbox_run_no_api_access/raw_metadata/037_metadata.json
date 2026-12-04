@@ -1,0 +1,143 @@
+{
+  "complete": false,
+  "fingerprint": "5b879820e4f2edf23b77",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://www.w3.org/TR/CSP3/",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/25",
+      "access_text": "Accessed 25 Nov 2026",
+      "authors": [
+        {
+          "family": "West",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Sartori",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": true,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "report",
+      "last_page": "",
+      "line_no": 37,
+      "medium": "",
+      "number": 37,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "West M, Sartori A, editors. Content Security Policy Level 3. W3C Working Draft. https://www.w3.org/TR/CSP3/. Accessed 25 Nov 2026.",
+      "report_type": "W3C Working Draft",
+      "series": "",
+      "series_volume": "",
+      "title": "Content Security Policy Level 3",
+      "title_core": "Content Security Policy Level 3",
+      "updated_date": "",
+      "url": "https://www.w3.org/TR/CSP3/",
+      "urls": [
+        "https://www.w3.org/TR/CSP3/"
+      ],
+      "version": "",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/25",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "West",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Sartori",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "W3C Working Draft",
+      "ris_type": "RPRT",
+      "series": "",
+      "series_volume": "",
+      "source_type": "report",
+      "title": "Content Security Policy Level 3",
+      "url": "https://www.w3.org/TR/CSP3/",
+      "version": "",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "037_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

@@ -1,0 +1,71 @@
+# cgload RIS downloader configuration.
+# Command-line options override these values. Delete a key to use its built-in default.
+
+# Contact e-mail sent to Crossref (polite pool: higher rate limits) and OpenAlex.
+# Strongly recommended. Can also be given with --email or the RIS_DOWNLOADER_EMAIL variable.
+contact_email: ""
+
+providers:
+  # Order does not matter; the resolver chooses the order per reference type.
+  enabled: [crossref, datacite, openalex, europepmc, github, website]
+  # OpenAlex has required a free API key since February 2026 (https://openalex.org/settings/api).
+  # Without one, OpenAlex requests are refused and the provider is skipped for the run.
+  # Can also be set with the OPENALEX_API_KEY environment variable.
+  openalex_api_key: ""
+  # Optional. Raises the GitHub API limit from 60 to 5000 requests/hour. Or set GITHUB_TOKEN.
+  github_token: ""
+
+# Ask a second provider about the same DOI and report any disagreement.
+crosscheck:
+  openalex: true      # journal articles, chapters, books, conference papers
+  europepmc: true     # biomedical / life-science articles
+
+http:
+  timeout_seconds: 20
+  max_retries: 3                 # per request, with exponential backoff
+  backoff_base_seconds: 1.5
+  backoff_max_seconds: 60        # longer Retry-After values make the provider count as unavailable
+  circuit_breaker_failures: 3    # consecutive failed requests before a provider is skipped for the run
+  respect_robots_txt: true       # for ordinary web pages
+  max_page_bytes: 2000000
+  min_interval_seconds:          # minimum gap between requests (no requests are made in parallel)
+    crossref-lookup: 0.25        # Crossref public pool: 5 DOI lookups/s, 1 query/s (2025 limits)
+    crossref-search: 1.1
+    datacite: 0.25
+    openalex: 0.2
+    europepmc: 0.25
+    github: 1.0
+    raw.githubusercontent.com: 0.5
+    default: 1.0                 # any other host (web pages)
+
+cache:
+  enabled: true
+  directory: null                # null = <output>/cache
+  ttl_days: 30                   # successful responses
+  negative_ttl_hours: 24         # 404 answers (e.g. DOIs reserved but not yet published)
+
+# Title-similarity thresholds (0-100, RapidFuzz). Defaults shown; change with care.
+matching:
+  title_exact: 98
+  title_strong: 90
+  title_strong_loose: 95
+  title_partial: 70
+  title_partial_loose: 85
+
+search:
+  rows: 5                        # candidates requested per title search
+
+datacite:
+  max_version_lookups: 100       # versions examined when a Zenodo concept DOI is cited with a version
+
+github:
+  max_release_pages: 3           # 100 releases/tags per page
+
+ris:
+  line_ending: crlf              # crlf (RIS specification) or lf
+  utf8_bom: false                # set true if EndNote shows garbled accented names on import
+  include_abstracts: true
+  # N1 note inside RIS records: "unverified" (only NEEDS_REVIEW / FALLBACK / UNMATCHED),
+  # "all", or "none".
+  provenance_note: unverified
+  combined_file: all_references.ris   # all records in one file; set to "" to skip

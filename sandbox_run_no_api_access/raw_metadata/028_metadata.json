@@ -1,0 +1,151 @@
+{
+  "complete": false,
+  "fingerprint": "70a38fa4f0488b9180c8",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.5281/zenodo.1134477",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.5281/zenodo.1134477",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Palmer",
+          "given": "J. M.",
+          "literal": ""
+        },
+        {
+          "family": "Stajich",
+          "given": "J.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.5281/zenodo.1134477",
+      "doi_url": "https://doi.org/10.5281/zenodo.1134477",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 28,
+      "medium": "",
+      "number": 28,
+      "pages": "",
+      "place": "",
+      "publisher": "Zenodo",
+      "raw": "Palmer JM, Stajich J. Funannotate v1.8.1: eukaryotic genome annotation. Zenodo. 2020. https://doi.org/10.5281/zenodo.1134477.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Funannotate v1.8.1: eukaryotic genome annotation",
+      "title_core": "Funannotate v1.8.1: eukaryotic genome annotation",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.5281/zenodo.1134477"
+      ],
+      "version": "1.8.1",
+      "volume": "",
+      "warnings": [],
+      "year": 2020
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Palmer",
+          "given": "J. M.",
+          "literal": ""
+        },
+        {
+          "family": "Stajich",
+          "given": "J.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "10.5281/zenodo.1134477",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "Zenodo",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "Funannotate v1.8.1: eukaryotic genome annotation",
+      "url": "https://doi.org/10.5281/zenodo.1134477",
+      "version": "1.8.1",
+      "volume": "",
+      "year": 2020
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "028_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

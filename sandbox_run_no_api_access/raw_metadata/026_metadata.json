@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "f9183ae8d71e9ec79cce",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/molbev/msab293",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/molbev/msab293",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Cantalapiedra",
+          "given": "C. P.",
+          "literal": ""
+        },
+        {
+          "family": "Hernández-Plaza",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Letunic",
+          "given": "I.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Mol Biol Evol",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/molbev/msab293",
+      "doi_url": "https://doi.org/10.1093/molbev/msab293",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "5825",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "5829",
+      "line_no": 26,
+      "medium": "",
+      "number": 26,
+      "pages": "5825-9",
+      "place": "",
+      "publisher": "",
+      "raw": "Cantalapiedra CP, Hernández-Plaza A, Letunic I, et al. eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale. Mol Biol Evol. 2021;38:5825–9. https://doi.org/10.1093/molbev/msab293.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale",
+      "title_core": "eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/molbev/msab293"
+      ],
+      "version": "",
+      "volume": "38",
+      "warnings": [],
+      "year": 2021
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Cantalapiedra",
+          "given": "C. P.",
+          "literal": ""
+        },
+        {
+          "family": "Hernández-Plaza",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Letunic",
+          "given": "I.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Mol Biol Evol",
+      "container_abbrev": "Mol Biol Evol",
+      "date": "",
+      "doi": "10.1093/molbev/msab293",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "5825",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "5829",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale",
+      "url": "https://doi.org/10.1093/molbev/msab293",
+      "version": "",
+      "volume": "38",
+      "year": 2021
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "026_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

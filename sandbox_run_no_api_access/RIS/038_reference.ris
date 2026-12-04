@@ -1,0 +1,8 @@
+TY  - COMP
+AU  - PyCQA
+TI  - Bandit: a tool to find common security issues in Python code
+ET  - 1.8.6
+UR  - https://github.com/PyCQA/bandit
+Y2  - 2026/11/25
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (github); re-run with --resume to retry. Reference 38.
+ER  - 

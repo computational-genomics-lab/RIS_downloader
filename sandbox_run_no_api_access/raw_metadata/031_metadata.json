@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "d6ba2e077e7c6bca1214",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1038/s41592-018-0046-7",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1038/s41592-018-0046-7",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Grüning",
+          "given": "B.",
+          "literal": ""
+        },
+        {
+          "family": "Dale",
+          "given": "R.",
+          "literal": ""
+        },
+        {
+          "family": "Sjödin",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Nat Methods",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1038/s41592-018-0046-7",
+      "doi_url": "https://doi.org/10.1038/s41592-018-0046-7",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "475",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "476",
+      "line_no": 31,
+      "medium": "",
+      "number": 31,
+      "pages": "475-6",
+      "place": "",
+      "publisher": "",
+      "raw": "Grüning B, Dale R, Sjödin A, et al. Bioconda: sustainable and comprehensive software distribution for the life sciences. Nat Methods. 2018;15:475–6. https://doi.org/10.1038/s41592-018-0046-7.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Bioconda: sustainable and comprehensive software distribution for the life sciences",
+      "title_core": "Bioconda: sustainable and comprehensive software distribution for the life sciences",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1038/s41592-018-0046-7"
+      ],
+      "version": "",
+      "volume": "15",
+      "warnings": [],
+      "year": 2018
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Grüning",
+          "given": "B.",
+          "literal": ""
+        },
+        {
+          "family": "Dale",
+          "given": "R.",
+          "literal": ""
+        },
+        {
+          "family": "Sjödin",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Nat Methods",
+      "container_abbrev": "Nat Methods",
+      "date": "",
+      "doi": "10.1038/s41592-018-0046-7",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "475",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "476",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Bioconda: sustainable and comprehensive software distribution for the life sciences",
+      "url": "https://doi.org/10.1038/s41592-018-0046-7",
+      "version": "",
+      "volume": "15",
+      "year": 2018
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "031_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

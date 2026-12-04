@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "1daf36f299d2bf2f8ceb",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.5281/zenodo.24683469",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.5281/zenodo.24683469",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Upadhyay",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Tripathy",
+          "given": "S.",
+          "literal": ""
+        },
+        {
+          "family": "Panda",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.5281/zenodo.24683469",
+      "doi_url": "https://doi.org/10.5281/zenodo.24683469",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 53,
+      "medium": "",
+      "number": 53,
+      "pages": "",
+      "place": "",
+      "publisher": "Zenodo",
+      "raw": "Upadhyay A, Tripathy S, Panda A. cgload 0.7.0. Zenodo. 2026. https://doi.org/10.5281/zenodo.24683469.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "cgload 0.7.0",
+      "title_core": "cgload 0.7.0",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.5281/zenodo.24683469"
+      ],
+      "version": "0.7.0",
+      "volume": "",
+      "warnings": [],
+      "year": 2026
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Upadhyay",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Tripathy",
+          "given": "S.",
+          "literal": ""
+        },
+        {
+          "family": "Panda",
+          "given": "A.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "10.5281/zenodo.24683469",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "Zenodo",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "cgload 0.7.0",
+      "url": "https://doi.org/10.5281/zenodo.24683469",
+      "version": "0.7.0",
+      "volume": "",
+      "year": 2026
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "053_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

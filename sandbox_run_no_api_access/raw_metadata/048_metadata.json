@@ -1,0 +1,171 @@
+{
+  "complete": false,
+  "fingerprint": "9685662afbba57dc9e85",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.7287/peerj.preprints.970v1",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.7287/peerj.preprints.970v1",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Shirley",
+          "given": "M. D.",
+          "literal": ""
+        },
+        {
+          "family": "Ma",
+          "given": "Z.",
+          "literal": ""
+        },
+        {
+          "family": "Pedersen",
+          "given": "B. S.",
+          "literal": ""
+        },
+        {
+          "family": "Wheelan",
+          "given": "S. J.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "PeerJ PrePrints",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.7287/peerj.preprints.970v1",
+      "doi_url": "https://doi.org/10.7287/peerj.preprints.970v1",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "e970v1",
+      "github": null,
+      "issue": "",
+      "kind": "preprint",
+      "last_page": "",
+      "line_no": 48,
+      "medium": "",
+      "number": 48,
+      "pages": "e970v1",
+      "place": "",
+      "publisher": "",
+      "raw": "Shirley MD, Ma Z, Pedersen BS, Wheelan SJ. Efficient \"pythonic\" access to FASTA files using pyfaidx. PeerJ PrePrints. 2015;3:e970v1. https://doi.org/10.7287/peerj.preprints.970v1.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Efficient \"pythonic\" access to FASTA files using pyfaidx",
+      "title_core": "Efficient \"pythonic\" access to FASTA files using pyfaidx",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.7287/peerj.preprints.970v1"
+      ],
+      "version": "",
+      "volume": "3",
+      "warnings": [],
+      "year": 2015
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Shirley",
+          "given": "M. D.",
+          "literal": ""
+        },
+        {
+          "family": "Ma",
+          "given": "Z.",
+          "literal": ""
+        },
+        {
+          "family": "Pedersen",
+          "given": "B. S.",
+          "literal": ""
+        },
+        {
+          "family": "Wheelan",
+          "given": "S. J.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "PeerJ PrePrints",
+      "container_abbrev": "PeerJ PrePrints",
+      "date": "",
+      "doi": "10.7287/peerj.preprints.970v1",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "e970v1",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "preprint",
+      "title": "Efficient \"pythonic\" access to FASTA files using pyfaidx",
+      "url": "https://doi.org/10.7287/peerj.preprints.970v1",
+      "version": "",
+      "volume": "3",
+      "year": 2015
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "048_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

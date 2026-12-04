@@ -1,0 +1,141 @@
+{
+  "complete": false,
+  "fingerprint": "e773459fdaea528641d6",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/bioinformatics/btq671",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/bioinformatics/btq671",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Li",
+          "given": "H.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "Bioinformatics",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/bioinformatics/btq671",
+      "doi_url": "https://doi.org/10.1093/bioinformatics/btq671",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "718",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "719",
+      "line_no": 30,
+      "medium": "",
+      "number": 30,
+      "pages": "718-9",
+      "place": "",
+      "publisher": "",
+      "raw": "Li H. Tabix: fast retrieval of sequence features from generic TAB-delimited files. Bioinformatics. 2011;27:718–9. https://doi.org/10.1093/bioinformatics/btq671.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Tabix: fast retrieval of sequence features from generic TAB-delimited files",
+      "title_core": "Tabix: fast retrieval of sequence features from generic TAB-delimited files",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/bioinformatics/btq671"
+      ],
+      "version": "",
+      "volume": "27",
+      "warnings": [],
+      "year": 2011
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Li",
+          "given": "H.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Bioinformatics",
+      "container_abbrev": "Bioinformatics",
+      "date": "",
+      "doi": "10.1093/bioinformatics/btq671",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "718",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "719",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Tabix: fast retrieval of sequence features from generic TAB-delimited files",
+      "url": "https://doi.org/10.1093/bioinformatics/btq671",
+      "version": "",
+      "volume": "27",
+      "year": 2011
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "030_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

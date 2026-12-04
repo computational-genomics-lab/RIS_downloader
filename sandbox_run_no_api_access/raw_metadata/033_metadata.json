@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "c9af9e159b2a5cdbddbf",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/nar/gku1055",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/nar/gku1055",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Brown",
+          "given": "G. R.",
+          "literal": ""
+        },
+        {
+          "family": "Hem",
+          "given": "V.",
+          "literal": ""
+        },
+        {
+          "family": "Katz",
+          "given": "K. S.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/nar/gku1055",
+      "doi_url": "https://doi.org/10.1093/nar/gku1055",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "D36",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "D42",
+      "line_no": 33,
+      "medium": "",
+      "number": 33,
+      "pages": "D36-42",
+      "place": "",
+      "publisher": "",
+      "raw": "Brown GR, Hem V, Katz KS, et al. Gene: a gene-centered information resource at NCBI. Nucleic Acids Res. 2015;43:D36–42. https://doi.org/10.1093/nar/gku1055.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Gene: a gene-centered information resource at NCBI",
+      "title_core": "Gene: a gene-centered information resource at NCBI",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/nar/gku1055"
+      ],
+      "version": "",
+      "volume": "43",
+      "warnings": [],
+      "year": 2015
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Brown",
+          "given": "G. R.",
+          "literal": ""
+        },
+        {
+          "family": "Hem",
+          "given": "V.",
+          "literal": ""
+        },
+        {
+          "family": "Katz",
+          "given": "K. S.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "container_abbrev": "Nucleic Acids Res",
+      "date": "",
+      "doi": "10.1093/nar/gku1055",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "D36",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "D42",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Gene: a gene-centered information resource at NCBI",
+      "url": "https://doi.org/10.1093/nar/gku1055",
+      "version": "",
+      "volume": "43",
+      "year": 2015
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "033_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "2782dfbf601d5b4c8732",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/bioinformatics/btu031",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/bioinformatics/btu031",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Jones",
+          "given": "P.",
+          "literal": ""
+        },
+        {
+          "family": "Binns",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Chang",
+          "given": "H.-Y.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Bioinformatics",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/bioinformatics/btu031",
+      "doi_url": "https://doi.org/10.1093/bioinformatics/btu031",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "1236",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "1240",
+      "line_no": 27,
+      "medium": "",
+      "number": 27,
+      "pages": "1236-40",
+      "place": "",
+      "publisher": "",
+      "raw": "Jones P, Binns D, Chang H-Y, et al. InterProScan 5: genome-scale protein function classification. Bioinformatics. 2014;30:1236–40. https://doi.org/10.1093/bioinformatics/btu031.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "InterProScan 5: genome-scale protein function classification",
+      "title_core": "InterProScan 5: genome-scale protein function classification",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/bioinformatics/btu031"
+      ],
+      "version": "",
+      "volume": "30",
+      "warnings": [],
+      "year": 2014
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Jones",
+          "given": "P.",
+          "literal": ""
+        },
+        {
+          "family": "Binns",
+          "given": "D.",
+          "literal": ""
+        },
+        {
+          "family": "Chang",
+          "given": "H.-Y.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Bioinformatics",
+      "container_abbrev": "Bioinformatics",
+      "date": "",
+      "doi": "10.1093/bioinformatics/btu031",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "1236",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "1240",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "InterProScan 5: genome-scale protein function classification",
+      "url": "https://doi.org/10.1093/bioinformatics/btu031",
+      "version": "",
+      "volume": "30",
+      "year": 2014
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "027_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

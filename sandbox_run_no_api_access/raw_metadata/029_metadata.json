@@ -1,0 +1,151 @@
+{
+  "complete": false,
+  "fingerprint": "7d2a3310b2efea7cac76",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/nar/gki458",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/nar/gki458",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Stanke",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Morgenstern",
+          "given": "B.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/nar/gki458",
+      "doi_url": "https://doi.org/10.1093/nar/gki458",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "W465",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "W467",
+      "line_no": 29,
+      "medium": "",
+      "number": 29,
+      "pages": "W465-7",
+      "place": "",
+      "publisher": "",
+      "raw": "Stanke M, Morgenstern B. AUGUSTUS: a web server for gene prediction in eukaryotes that allows user-defined constraints. Nucleic Acids Res. 2005;33:W465–7. https://doi.org/10.1093/nar/gki458.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "AUGUSTUS: a web server for gene prediction in eukaryotes that allows user-defined constraints",
+      "title_core": "AUGUSTUS: a web server for gene prediction in eukaryotes that allows user-defined constraints",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/nar/gki458"
+      ],
+      "version": "",
+      "volume": "33",
+      "warnings": [],
+      "year": 2005
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Stanke",
+          "given": "M.",
+          "literal": ""
+        },
+        {
+          "family": "Morgenstern",
+          "given": "B.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Nucleic Acids Res",
+      "container_abbrev": "Nucleic Acids Res",
+      "date": "",
+      "doi": "10.1093/nar/gki458",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "W465",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "W467",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "AUGUSTUS: a web server for gene prediction in eukaryotes that allows user-defined constraints",
+      "url": "https://doi.org/10.1093/nar/gki458",
+      "version": "",
+      "volume": "33",
+      "year": 2005
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "029_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

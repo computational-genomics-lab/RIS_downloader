@@ -1,0 +1,91 @@
+{
+ "status": "ok",
+ "message": {
+  "DOI": "10.1007/978-3-030-16946-6_30",
+  "type": "book-chapter",
+  "publisher": "Springer International Publishing",
+  "publisher-location": "Cham",
+  "title": [
+   "Security Analysis of Bioinformatics Web Application"
+  ],
+  "author": [
+   {
+    "given": "Tian",
+    "family": "Tao"
+   },
+   {
+    "given": "Yuhong",
+    "family": "Chen"
+   },
+   {
+    "given": "Bin",
+    "family": "Liu"
+   },
+   {
+    "given": "Xiaoyu",
+    "family": "Jin"
+   },
+   {
+    "given": "Mengdi",
+    "family": "Yan"
+   },
+   {
+    "given": "Shufang",
+    "family": "Ji"
+   }
+  ],
+  "editor": [
+   {
+    "given": "Cheng-Nan",
+    "family": "Yang"
+   },
+   {
+    "given": "Sheng-Lung",
+    "family": "Peng"
+   },
+   {
+    "given": "Lakhmi C.",
+    "family": "Jain"
+   }
+  ],
+  "container-title": [
+   "Advances in Intelligent Systems and Computing",
+   "Security with Intelligent Computing and Big-data Services"
+  ],
+  "volume": "895",
+  "page": "383-391",
+  "ISBN": [
+   "9783030169459",
+   "9783030169466"
+  ],
+  "ISSN": [
+   "2194-5357",
+   "2194-5365"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     13
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     13
+    ]
+   ]
+  }
+ }
+}

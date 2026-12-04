@@ -1,0 +1,201 @@
+{
+  "complete": true,
+  "fingerprint": "baa751364e14501061f1",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "file",
+        "detail": "Generic Feature Format Version 3 (GFF3)",
+        "http_status": 200,
+        "provider": "github",
+        "query": "The-Sequence-Ontology/Specifications/master/gff3.md",
+        "status": "found"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/10",
+      "access_text": "Accessed 10 Nov 2026",
+      "authors": [
+        {
+          "family": "Stein",
+          "given": "L. D.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "The Sequence Ontology Project",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": {
+        "kind": "file",
+        "owner": "The-Sequence-Ontology",
+        "path": "gff3.md",
+        "ref": "master",
+        "repo": "Specifications",
+        "url": "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md"
+      },
+      "issue": "",
+      "kind": "webpage",
+      "last_page": "",
+      "line_no": 1,
+      "medium": "",
+      "number": 1,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Stein LD. Generic Feature Format Version 3 (GFF3), version 1.26. The Sequence Ontology Project. 2020. https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md. Accessed 10 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Generic Feature Format Version 3 (GFF3), version 1.26",
+      "title_core": "Generic Feature Format Version 3 (GFF3), version 1.26",
+      "updated_date": "",
+      "url": "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md",
+      "urls": [
+        "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md"
+      ],
+      "version": "1.26",
+      "volume": "",
+      "warnings": [],
+      "year": 2020
+    },
+    "confidence": "GOOD_MATCH",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [
+      {
+        "author_check": "n/a",
+        "confidence": "GOOD_MATCH",
+        "discrepancies": [],
+        "id_match": "file",
+        "identity": "confirmed",
+        "reasons": [],
+        "record": {
+          "abstract": "",
+          "access_date": "",
+          "article_number": "",
+          "authors": [],
+          "conference": "",
+          "container": "",
+          "container_abbrev": "",
+          "date": "",
+          "doi": "",
+          "editors": [],
+          "extra": {
+            "headings": [
+              "Generic Feature Format Version 3 (GFF3)"
+            ],
+            "http_status": 200,
+            "raw_url": "https://raw.githubusercontent.com/The-Sequence-Ontology/Specifications/master/gff3.md",
+            "title_token_coverage": 1.0,
+            "version_in_text": true
+          },
+          "field_sources": {},
+          "first_page": "",
+          "identifiers": {},
+          "isbn": [],
+          "issn": [],
+          "issue": "",
+          "last_page": "",
+          "method": "repository-file",
+          "other_years": [],
+          "place": "",
+          "provider": "github",
+          "publisher": "",
+          "report_type": "",
+          "ris_type": "ELEC",
+          "series": "",
+          "series_volume": "",
+          "source_type": "file",
+          "title": "Generic Feature Format Version 3 (GFF3)",
+          "url": "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md",
+          "version": "",
+          "volume": "",
+          "year": null
+        },
+        "title_level": "exact",
+        "title_score": 100.0,
+        "year_check": "n/a"
+      }
+    ],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/10",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Stein",
+          "given": "L. D.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "The Sequence Ontology Project",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {
+        "headings": [
+          "Generic Feature Format Version 3 (GFF3)"
+        ],
+        "http_status": 200,
+        "raw_url": "https://raw.githubusercontent.com/The-Sequence-Ontology/Specifications/master/gff3.md",
+        "title_token_coverage": 1.0,
+        "version_in_text": true
+      },
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "repository-file",
+      "other_years": [],
+      "place": "",
+      "provider": "github",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "ELEC",
+      "series": "",
+      "series_volume": "",
+      "source_type": "webpage",
+      "title": "Generic Feature Format Version 3 (GFF3), version 1.26",
+      "url": "https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md",
+      "version": "1.26",
+      "volume": "",
+      "year": 2020
+    },
+    "method": "repository file",
+    "origin": "merged",
+    "provider_label": "GitHub + citation",
+    "review_reasons": [],
+    "ris_file": "001_reference.ris",
+    "status": "VERIFIED",
+    "transient_failure": false,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

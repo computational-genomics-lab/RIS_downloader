@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "8402aa746ecb9c488718",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1186/s13059-019-1738-8",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1186/s13059-019-1738-8",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Weber",
+          "given": "L. M.",
+          "literal": ""
+        },
+        {
+          "family": "Saelens",
+          "given": "W.",
+          "literal": ""
+        },
+        {
+          "family": "Cannoodt",
+          "given": "R.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Genome Biol",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1186/s13059-019-1738-8",
+      "doi_url": "https://doi.org/10.1186/s13059-019-1738-8",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "125",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 41,
+      "medium": "",
+      "number": 41,
+      "pages": "125",
+      "place": "",
+      "publisher": "",
+      "raw": "Weber LM, Saelens W, Cannoodt R, et al. Essential guidelines for computational method benchmarking. Genome Biol. 2019;20:125. https://doi.org/10.1186/s13059-019-1738-8.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Essential guidelines for computational method benchmarking",
+      "title_core": "Essential guidelines for computational method benchmarking",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1186/s13059-019-1738-8"
+      ],
+      "version": "",
+      "volume": "20",
+      "warnings": [],
+      "year": 2019
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Weber",
+          "given": "L. M.",
+          "literal": ""
+        },
+        {
+          "family": "Saelens",
+          "given": "W.",
+          "literal": ""
+        },
+        {
+          "family": "Cannoodt",
+          "given": "R.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Genome Biol",
+      "container_abbrev": "Genome Biol",
+      "date": "",
+      "doi": "10.1186/s13059-019-1738-8",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "125",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Essential guidelines for computational method benchmarking",
+      "url": "https://doi.org/10.1186/s13059-019-1738-8",
+      "version": "",
+      "volume": "20",
+      "year": 2019
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "041_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

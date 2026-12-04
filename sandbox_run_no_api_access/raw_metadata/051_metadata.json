@@ -1,0 +1,133 @@
+{
+  "complete": false,
+  "fingerprint": "878b4d6d4e08f9d78e14",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://www.drupal.org/sa-core-2018-002",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/25",
+      "access_text": "Accessed 25 Nov 2026",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Drupal Security Team"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "2018/03/28",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "webpage",
+      "last_page": "",
+      "line_no": 51,
+      "medium": "",
+      "number": 51,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Drupal Security Team. Drupal core – highly critical – remote code execution – SA-CORE-2018-002. 28 Mar 2018. https://www.drupal.org/sa-core-2018-002. Accessed 25 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Drupal core – highly critical – remote code execution – SA-CORE-2018-002",
+      "title_core": "Drupal core – highly critical – remote code execution – SA-CORE-2018-002",
+      "updated_date": "",
+      "url": "https://www.drupal.org/sa-core-2018-002",
+      "urls": [
+        "https://www.drupal.org/sa-core-2018-002"
+      ],
+      "version": "",
+      "volume": "",
+      "warnings": [],
+      "year": 2018
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/25",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Drupal Security Team"
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "2018/03/28",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "ELEC",
+      "series": "",
+      "series_volume": "",
+      "source_type": "webpage",
+      "title": "Drupal core – highly critical – remote code execution – SA-CORE-2018-002",
+      "url": "https://www.drupal.org/sa-core-2018-002",
+      "version": "",
+      "volume": "",
+      "year": 2018
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "051_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

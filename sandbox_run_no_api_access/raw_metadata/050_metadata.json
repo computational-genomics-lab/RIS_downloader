@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "ffc39f18d48a82fad503",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/molbev/msz185",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/molbev/msz185",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Priyam",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Woodcroft",
+          "given": "B. J.",
+          "literal": ""
+        },
+        {
+          "family": "Rai",
+          "given": "V.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Mol Biol Evol",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/molbev/msz185",
+      "doi_url": "https://doi.org/10.1093/molbev/msz185",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "2922",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "2924",
+      "line_no": 50,
+      "medium": "",
+      "number": 50,
+      "pages": "2922-4",
+      "place": "",
+      "publisher": "",
+      "raw": "Priyam A, Woodcroft BJ, Rai V, et al. Sequenceserver: a modern graphical user interface for custom BLAST databases. Mol Biol Evol. 2019;36:2922–4. https://doi.org/10.1093/molbev/msz185.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Sequenceserver: a modern graphical user interface for custom BLAST databases",
+      "title_core": "Sequenceserver: a modern graphical user interface for custom BLAST databases",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/molbev/msz185"
+      ],
+      "version": "",
+      "volume": "36",
+      "warnings": [],
+      "year": 2019
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Priyam",
+          "given": "A.",
+          "literal": ""
+        },
+        {
+          "family": "Woodcroft",
+          "given": "B. J.",
+          "literal": ""
+        },
+        {
+          "family": "Rai",
+          "given": "V.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Mol Biol Evol",
+      "container_abbrev": "Mol Biol Evol",
+      "date": "",
+      "doi": "10.1093/molbev/msz185",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "2922",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "2924",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "Sequenceserver: a modern graphical user interface for custom BLAST databases",
+      "url": "https://doi.org/10.1093/molbev/msz185",
+      "version": "",
+      "volume": "36",
+      "year": 2019
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "050_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

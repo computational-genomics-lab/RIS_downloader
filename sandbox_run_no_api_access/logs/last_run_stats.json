@@ -1,0 +1,41 @@
+{
+  "seconds": 19.5,
+  "providers": {
+    "crossref": {
+      "requests": 5,
+      "cache_hits": 0,
+      "failures": 3,
+      "disabled": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
+    },
+    "datacite": {
+      "requests": 5,
+      "cache_hits": 0,
+      "failures": 3,
+      "disabled": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
+    },
+    "europepmc": {
+      "requests": 5,
+      "cache_hits": 0,
+      "failures": 3,
+      "disabled": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
+    },
+    "github": {
+      "requests": 2,
+      "cache_hits": 0,
+      "failures": 0,
+      "disabled": "HTTP 403 (access refused; check GITHUB_TOKEN)"
+    },
+    "openalex": {
+      "requests": 0,
+      "cache_hits": 0,
+      "failures": 0,
+      "disabled": "no API key configured; OpenAlex needs a free API key: set providers.openalex_api_key in config.yaml or OPENALEX_API_KEY"
+    },
+    "website": {
+      "requests": 5,
+      "cache_hits": 0,
+      "failures": 3,
+      "disabled": "3 consecutive failures (last: ProxyError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
+    }
+  }
+}

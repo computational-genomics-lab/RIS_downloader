@@ -1,0 +1,140 @@
+{
+  "complete": false,
+  "fingerprint": "1feab25160efc3890e0b",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "repository",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "github",
+        "query": "https://github.com/Kuanhao-Chao/gffbase",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/10",
+      "access_text": "Accessed 10 Nov 2026",
+      "authors": [
+        {
+          "family": "Chao",
+          "given": "K.-H.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": {
+        "kind": "repo",
+        "owner": "Kuanhao-Chao",
+        "path": "",
+        "ref": "",
+        "repo": "gffbase",
+        "url": "https://github.com/Kuanhao-Chao/gffbase"
+      },
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 12,
+      "medium": "",
+      "number": 12,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Chao K-H. gffbase: a genomic-annotation engine for GFF3 and GTF. Version 0.3.0. 2026. https://github.com/Kuanhao-Chao/gffbase. Accessed 10 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "gffbase: a genomic-annotation engine for GFF3 and GTF",
+      "title_core": "gffbase: a genomic-annotation engine for GFF3 and GTF",
+      "updated_date": "",
+      "url": "https://github.com/Kuanhao-Chao/gffbase",
+      "urls": [
+        "https://github.com/Kuanhao-Chao/gffbase"
+      ],
+      "version": "0.3.0",
+      "volume": "",
+      "warnings": [],
+      "year": 2026
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/10",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Chao",
+          "given": "K.-H.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "gffbase: a genomic-annotation engine for GFF3 and GTF",
+      "url": "https://github.com/Kuanhao-Chao/gffbase",
+      "version": "0.3.0",
+      "volume": "",
+      "year": 2026
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (github); re-run with --resume to retry"
+    ],
+    "ris_file": "012_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

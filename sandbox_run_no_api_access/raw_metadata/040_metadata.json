@@ -1,0 +1,133 @@
+{
+  "complete": false,
+  "fingerprint": "9bf4cc7fae1a768c1284",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://chatgpt.com",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/11/19",
+      "access_text": "Accessed 19 Nov 2026",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "OpenAI"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "large language model",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 40,
+      "medium": "",
+      "number": 40,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "OpenAI. ChatGPT [large language model]. https://chatgpt.com. Accessed 19 Nov 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "ChatGPT [large language model]",
+      "title_core": "ChatGPT",
+      "updated_date": "",
+      "url": "https://chatgpt.com",
+      "urls": [
+        "https://chatgpt.com"
+      ],
+      "version": "",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/11/19",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "OpenAI"
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "ChatGPT [large language model]",
+      "url": "https://chatgpt.com",
+      "version": "",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "040_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

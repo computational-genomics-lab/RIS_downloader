@@ -1,0 +1,105 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "DOI:\"10.1093/nar/gkv1189\"",
+  "resultType": "core"
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "26553804",
+    "source": "MED",
+    "pmid": "26553804",
+    "pmcid": "PMC4702849",
+    "doi": "10.1093/nar/gkv1189",
+    "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation.",
+    "authorString": "O'Leary NA, Wright MW, Brister JR, Ciufo S, Haddad D, McVeigh R, Rajput B, Murphy TD, Pruitt KD.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "O'Leary NA",
+       "firstName": "Nuala A",
+       "lastName": "O'Leary",
+       "initials": "NA"
+      },
+      {
+       "fullName": "Wright MW",
+       "firstName": "Mathew W",
+       "lastName": "Wright",
+       "initials": "MW"
+      },
+      {
+       "fullName": "Brister JR",
+       "firstName": "J Rodney",
+       "lastName": "Brister",
+       "initials": "JR"
+      },
+      {
+       "fullName": "Ciufo S",
+       "firstName": "Stacy",
+       "lastName": "Ciufo",
+       "initials": "S"
+      },
+      {
+       "fullName": "Haddad D",
+       "firstName": "Diana",
+       "lastName": "Haddad",
+       "initials": "D"
+      },
+      {
+       "fullName": "McVeigh R",
+       "firstName": "Rich",
+       "lastName": "McVeigh",
+       "initials": "R"
+      },
+      {
+       "fullName": "Rajput B",
+       "firstName": "Bhanu",
+       "lastName": "Rajput",
+       "initials": "B"
+      },
+      {
+       "fullName": "Murphy TD",
+       "firstName": "Terence D",
+       "lastName": "Murphy",
+       "initials": "TD"
+      },
+      {
+       "fullName": "Pruitt KD",
+       "firstName": "Kim D",
+       "lastName": "Pruitt",
+       "initials": "KD"
+      }
+     ]
+    },
+    "journalInfo": {
+     "issue": "D1",
+     "volume": "44",
+     "yearOfPublication": 2016,
+     "monthOfPublication": 1,
+     "printPublicationDate": "2016-01-01",
+     "dateOfPublication": "2016 Jan",
+     "journal": {
+      "title": "Nucleic acids research",
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "isoabbreviation": "Nucleic Acids Res",
+      "issn": "0305-1048",
+      "essn": "1362-4962"
+     }
+    },
+    "pubYear": "2016",
+    "pageInfo": "D733-45",
+    "abstractText": "The RefSeq project at the National Center for Biotechnology Information (NCBI) maintains and curates a publicly available database.",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, N.I.H., Intramural",
+      "Journal Article"
+     ]
+    },
+    "firstPublicationDate": "2015-11-08",
+    "electronicPublicationDate": "2015-11-08"
+   }
+  ]
+ }
+}

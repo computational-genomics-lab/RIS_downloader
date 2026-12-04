@@ -1,0 +1,14 @@
+TY  - JOUR
+AU  - Chen, B.
+AU  - Wu, D.
+AU  - Zhang, G.
+TI  - GFFx: a Rust-based suite of utilities for ultra-fast genomic feature extraction
+T2  - GigaScience
+JO  - GigaScience
+PY  - 2025
+VL  - 14
+SP  - giaf124
+DO  - 10.1093/gigascience/giaf124
+UR  - https://doi.org/10.1093/gigascience/giaf124
+N1  - NOT VERIFIED (built from the citation text): providers unavailable (crossref, datacite); re-run with --resume to retry. Reference 13.
+ER  - 

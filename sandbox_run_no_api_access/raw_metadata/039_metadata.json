@@ -1,0 +1,133 @@
+{
+  "complete": false,
+  "fingerprint": "9f345938bc82f824c9e1",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "page",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "website",
+        "query": "https://www.anthropic.com/claude",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "2026/12/01",
+      "access_text": "Used 20 Aug to 1 Dec 2026",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Anthropic"
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": false,
+      "book_title": "",
+      "conference": "",
+      "container": "",
+      "date": "",
+      "descriptor": "large language model",
+      "doi": "",
+      "doi_url": "",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "",
+      "github": null,
+      "issue": "",
+      "kind": "software",
+      "last_page": "",
+      "line_no": 39,
+      "medium": "",
+      "number": 39,
+      "pages": "",
+      "place": "",
+      "publisher": "",
+      "raw": "Anthropic. Claude [large language model]. https://www.anthropic.com/claude. Used 20 Aug to 1 Dec 2026.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "Claude [large language model]",
+      "title_core": "Claude",
+      "updated_date": "",
+      "url": "https://www.anthropic.com/claude",
+      "urls": [
+        "https://www.anthropic.com/claude"
+      ],
+      "version": "",
+      "volume": "",
+      "warnings": [],
+      "year": null
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "2026/12/01",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "",
+          "given": "",
+          "literal": "Anthropic"
+        }
+      ],
+      "conference": "",
+      "container": "",
+      "container_abbrev": "",
+      "date": "",
+      "doi": "",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "COMP",
+      "series": "",
+      "series_volume": "",
+      "source_type": "software",
+      "title": "Claude [large language model]",
+      "url": "https://www.anthropic.com/claude",
+      "version": "",
+      "volume": "",
+      "year": null
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (website); re-run with --resume to retry"
+    ],
+    "ris_file": "039_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

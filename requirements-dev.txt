@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=7.4
+rispy>=0.9   # independent RIS parser used by the round-trip tests (skipped if missing)

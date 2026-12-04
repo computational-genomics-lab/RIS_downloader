@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "5ea3417644ff388f2070",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1186/gb-2005-6-5-r44",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1186/gb-2005-6-5-r44",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Eilbeck",
+          "given": "K.",
+          "literal": ""
+        },
+        {
+          "family": "Lewis",
+          "given": "S. E.",
+          "literal": ""
+        },
+        {
+          "family": "Mungall",
+          "given": "C. J.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Genome Biol",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1186/gb-2005-6-5-r44",
+      "doi_url": "https://doi.org/10.1186/gb-2005-6-5-r44",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "R44",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "",
+      "line_no": 47,
+      "medium": "",
+      "number": 47,
+      "pages": "R44",
+      "place": "",
+      "publisher": "",
+      "raw": "Eilbeck K, Lewis SE, Mungall CJ, et al. The Sequence Ontology: a tool for the unification of genome annotations. Genome Biol. 2005;6:R44. https://doi.org/10.1186/gb-2005-6-5-r44.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "The Sequence Ontology: a tool for the unification of genome annotations",
+      "title_core": "The Sequence Ontology: a tool for the unification of genome annotations",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1186/gb-2005-6-5-r44"
+      ],
+      "version": "",
+      "volume": "6",
+      "warnings": [],
+      "year": 2005
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Eilbeck",
+          "given": "K.",
+          "literal": ""
+        },
+        {
+          "family": "Lewis",
+          "given": "S. E.",
+          "literal": ""
+        },
+        {
+          "family": "Mungall",
+          "given": "C. J.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Genome Biol",
+      "container_abbrev": "Genome Biol",
+      "date": "",
+      "doi": "10.1186/gb-2005-6-5-r44",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "R44",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "The Sequence Ontology: a tool for the unification of genome annotations",
+      "url": "https://doi.org/10.1186/gb-2005-6-5-r44",
+      "version": "",
+      "volume": "6",
+      "year": 2005
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "047_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}

@@ -1,0 +1,161 @@
+{
+  "complete": false,
+  "fingerprint": "7aa0ee7197a99f7592be",
+  "outcome": {
+    "attempts": [
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "crossref",
+        "query": "10.1093/bioinformatics/bts577",
+        "status": "unavailable"
+      },
+      {
+        "action": "doi-lookup",
+        "detail": "provider disabled for this run",
+        "http_status": null,
+        "provider": "datacite",
+        "query": "10.1093/bioinformatics/bts577",
+        "status": "unavailable"
+      }
+    ],
+    "citation": {
+      "access_date": "",
+      "access_text": "",
+      "authors": [
+        {
+          "family": "Smith",
+          "given": "R. N.",
+          "literal": ""
+        },
+        {
+          "family": "Aleksic",
+          "given": "J.",
+          "literal": ""
+        },
+        {
+          "family": "Butano",
+          "given": "D.",
+          "literal": ""
+        }
+      ],
+      "authors_are_editors": false,
+      "authors_truncated": true,
+      "book_title": "",
+      "conference": "",
+      "container": "Bioinformatics",
+      "date": "",
+      "descriptor": "",
+      "doi": "10.1093/bioinformatics/bts577",
+      "doi_url": "https://doi.org/10.1093/bioinformatics/bts577",
+      "editors": [],
+      "extra_segments": [],
+      "first_page": "3163",
+      "github": null,
+      "issue": "",
+      "kind": "journal-article",
+      "last_page": "3165",
+      "line_no": 8,
+      "medium": "",
+      "number": 8,
+      "pages": "3163-5",
+      "place": "",
+      "publisher": "",
+      "raw": "Smith RN, Aleksic J, Butano D, et al. InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data. Bioinformatics. 2012;28:3163–5. https://doi.org/10.1093/bioinformatics/bts577.",
+      "report_type": "",
+      "series": "",
+      "series_volume": "",
+      "title": "InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data",
+      "title_core": "InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data",
+      "updated_date": "",
+      "url": "",
+      "urls": [
+        "https://doi.org/10.1093/bioinformatics/bts577"
+      ],
+      "version": "",
+      "volume": "28",
+      "warnings": [],
+      "year": 2012
+    },
+    "confidence": "UNMATCHED",
+    "conflicts": [],
+    "discrepancies": [],
+    "duplicate_of": [],
+    "evaluations": [],
+    "final": {
+      "abstract": "",
+      "access_date": "",
+      "article_number": "",
+      "authors": [
+        {
+          "family": "Smith",
+          "given": "R. N.",
+          "literal": ""
+        },
+        {
+          "family": "Aleksic",
+          "given": "J.",
+          "literal": ""
+        },
+        {
+          "family": "Butano",
+          "given": "D.",
+          "literal": ""
+        }
+      ],
+      "conference": "",
+      "container": "Bioinformatics",
+      "container_abbrev": "Bioinformatics",
+      "date": "",
+      "doi": "10.1093/bioinformatics/bts577",
+      "editors": [],
+      "extra": {},
+      "field_sources": {
+        "authors": "citation",
+        "container": "citation",
+        "doi": "citation",
+        "issue": "citation",
+        "pages": "citation",
+        "publisher": "citation",
+        "title": "citation",
+        "url": "citation",
+        "version": "citation",
+        "volume": "citation",
+        "year": "citation"
+      },
+      "first_page": "3163",
+      "identifiers": {},
+      "isbn": [],
+      "issn": [],
+      "issue": "",
+      "last_page": "3165",
+      "method": "citation-text",
+      "other_years": [],
+      "place": "",
+      "provider": "citation",
+      "publisher": "",
+      "report_type": "",
+      "ris_type": "JOUR",
+      "series": "",
+      "series_volume": "",
+      "source_type": "journal-article",
+      "title": "InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data",
+      "url": "https://doi.org/10.1093/bioinformatics/bts577",
+      "version": "",
+      "volume": "28",
+      "year": 2012
+    },
+    "method": "parsed citation text",
+    "origin": "citation",
+    "provider_label": "Citation text (local fallback)",
+    "review_reasons": [
+      "providers unavailable (crossref, datacite); re-run with --resume to retry"
+    ],
+    "ris_file": "008_reference.ris",
+    "status": "FALLBACK",
+    "transient_failure": true,
+    "validation_errors": []
+  },
+  "tool": "cgload-RIS-downloader 1.0.0"
+}
