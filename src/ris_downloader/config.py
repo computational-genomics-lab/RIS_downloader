@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import copy
 import logging
+import os
+import sys
 from pathlib import Path
 
 import yaml
@@ -69,23 +71,52 @@ def _merge(base: dict, override: dict, path: str = "") -> dict:
     return out
 
 
+TEMPLATE = Path(__file__).with_name("config_template.yaml")
+APP_DIR = "ris-downloader"
+
+
+def user_config_dir() -> Path:
+    if sys.platform.startswith("win"):
+        return Path(os.environ.get("APPDATA") or Path.home() / "AppData" / "Roaming") / APP_DIR
+    return Path(os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config") / APP_DIR
+
+
 def find_config(explicit: str | None) -> Path | None:
-    if explicit:
-        p = Path(explicit)
-        if not p.is_file():
-            raise FileNotFoundError(f"Config file not found: {p}")
-        return p
-    for candidate in (Path.cwd() / "config.yaml", Path(__file__).resolve().parents[2] / "config.yaml"):
+    """--config, then $RIS_DOWNLOADER_CONFIG, then ./config.yaml, then the user config folder."""
+    for given, label in ((explicit, "Config file"), (os.environ.get("RIS_DOWNLOADER_CONFIG"),
+                                                     "RIS_DOWNLOADER_CONFIG points to a file that")):
+        if given:
+            p = Path(given).expanduser()
+            if not p.is_file():
+                raise FileNotFoundError(f"{label} not found: {p}" if label == "Config file"
+                                        else f"{label} does not exist: {p}")
+            return p
+    for candidate in (Path.cwd() / "config.yaml", user_config_dir() / "config.yaml"):
         if candidate.is_file():
             return candidate
     return None
+
+
+def write_template(target: str | Path) -> Path:
+    """Copy the commented configuration template to ``target`` (never overwrites)."""
+    p = Path(target).expanduser()
+    if p.is_dir():
+        p = p / "config.yaml"
+    if p.exists():
+        raise FileExistsError(str(p))
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
+    return p
 
 
 def load_config(explicit: str | None = None) -> tuple[dict, Path | None]:
     path = find_config(explicit)
     if path is None:
         return copy.deepcopy(DEFAULTS), None
-    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    try:
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as exc:
+        raise ValueError(f"{path} is not valid YAML: {exc}") from None
     if not isinstance(data, dict):
         raise ValueError(f"{path} must contain a YAML mapping")
     return _merge(DEFAULTS, data), path

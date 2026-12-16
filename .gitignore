@@ -1,5 +1,27 @@
+# Python
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Run output (default output folder is <input name>_ris/)
 output/
+*_ris/
+cache/
+
+# Your own reference lists and configuration (config.yaml can hold API keys)
+input/
+config.yaml
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

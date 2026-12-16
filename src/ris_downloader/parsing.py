@@ -1,7 +1,7 @@
 """Read reference lists (.txt / .csv) and parse each citation into structured fields.
 
-The parser is tuned for Vancouver/NLM-style references (the cgload bibliography) but
-degrades gracefully for other styles: DOI/URL extraction is style-independent, and the
+The parser is tuned for Vancouver/NLM-style references ("Journal. 2016;44:D733-45" and
+"Journal 2016;44:D733-45") but degrades gracefully for other styles: DOI/URL extraction is style-independent, and the
 matcher can fall back to comparing retrieved titles against the raw citation text.
 """
 from __future__ import annotations
@@ -28,6 +28,8 @@ class InputError(ValueError):
 # =========================================================================== loading
 
 _NUMBER_RE = re.compile(r"^\s*(?:\[(\d{1,5})\]|(\d{1,5})[.)])\s+(?=\S)")
+_HEADING_RE = re.compile(r"^(?:#+\s*)?(?:references?(?:\s+cited)?|bibliography|literature(?:\s+cited)?|"
+                         r"works\s+cited|citations?|sources)\s*:?$", re.I)
 _NUM_HEADERS = {"number", "no", "no.", "num", "#", "ref", "ref_no", "ref no", "refno", "reference_number",
                 "reference number", "id", "n"}
 _TEXT_HEADERS = {"reference", "citation", "text", "ref_text", "reference_text", "original_reference",
@@ -44,14 +46,22 @@ def _read_text(path: Path) -> str:
 
 
 def load_references(path: str | Path) -> list[Citation]:
-    """Load and parse a reference list. Raises InputError for unusable input."""
-    p = Path(path)
-    if not p.is_file():
-        raise InputError(f"Input file not found: {p}")
-    suffix = p.suffix.lower()
-    if suffix in {".bib", ".bibtex", ".ris", ".nbib", ".enw"}:
-        raise InputError(f"{suffix} input is not supported; supply a numbered .txt list or a .csv file.")
-    text = _read_text(p)
+    """Load and parse a reference list ("-" reads standard input). Raises InputError for unusable input."""
+    if str(path) == "-":
+        import sys
+        p, suffix = Path("<stdin>"), ".txt"
+        text = sys.stdin.read()
+    else:
+        p = Path(path)
+        if p.is_dir():
+            raise InputError(f"{p} is a folder; give the reference-list file inside it (.txt, .csv or .tsv).")
+        if not p.is_file():
+            raise InputError(f"Input file not found: {p}")
+        suffix = p.suffix.lower()
+        if suffix in {".bib", ".bibtex", ".ris", ".nbib", ".enw"}:
+            raise InputError(f"{suffix} input is not supported: if you already have {suffix} records you do not "
+                             "need this tool. Supply a plain-text reference list (.txt) or a .csv/.tsv file.")
+        text = _read_text(p)
     entries = _entries_from_csv(text, suffix) if suffix in {".csv", ".tsv"} else _entries_from_text(text)
     if not entries:
         raise InputError(f"No references found in {p}.")
@@ -86,10 +96,14 @@ def _entries_from_text(text: str) -> list[tuple[int, str, int]]:
             leading.append((line.strip(), line_no))
     if not entries:
         # No numbering at all: one reference per non-empty line, numbered in order.
-        log.warning("No numbered references found; numbering the %d non-empty lines sequentially.", len(leading))
+        if leading and _HEADING_RE.match(leading[0][0]):
+            leading = leading[1:]
+        log.warning("No numbered references found; treating each of the %d non-empty line(s) as one reference, "
+                    "numbered from 1.", len(leading))
         return [(i, raw, ln) for i, (raw, ln) in enumerate(leading, 1)]
-    if leading:
-        log.warning("Ignored %d line(s) before the first numbered reference (e.g. a heading).", len(leading))
+    other = [ln for ln, _ in leading if not _HEADING_RE.match(ln)]
+    if other:
+        log.warning("Ignored %d line(s) before the first numbered reference: %r", len(other), other[0][:60])
     return [(n, raw, ln) for n, raw, ln in entries]
 
 
@@ -145,6 +159,10 @@ _BRACKET_DATE_RE = re.compile(r"\[\s*(?P<kw>cited|accessed|updated|modified)\s+(
 _JOURNAL_DETAIL_RE = re.compile(
     r"^(?P<year>(?:1[5-9]|20)\d{2})[a-z]?(?:\s+(?P<mon>[A-Za-z]{3,9})\.?(?:\s+(?P<day>\d{1,2}))?)?"
     r"\s*;\s*(?P<vol>[^:(;]*?)\s*(?:\((?P<iss>[^)]*)\))?\s*(?::\s*(?P<pages>.+))?$")
+# "Nat Microbiol 2020;5:1192-201" -- journal and details in one segment (no period before the year).
+_JOURNAL_WITH_DETAIL_RE = re.compile(
+    r"^(?P<journal>[^\W\d_][^;:]*?[^\W\d_.,])\.?,?\s+(?P<detail>(?:1[5-9]|20)\d{2}[a-z]?"
+    r"(?:\s+[A-Za-z]{3,9}\.?(?:\s+\d{1,2})?)?\s*;.+)$")
 _VERSION_SEG_RE = re.compile(
     r"^(?:(?P<medium>(?:R|Python|Perl|Julia|Bioconductor|Java|Ruby|Rust|Node|npm)\s+package|software|"
     r"computer\s+program)\s*,?\s*)?(?:version|ver\.?|v\.?)\s*(?P<ver>\d[\w.\-+]*)$", re.I)
@@ -167,7 +185,7 @@ _DESCRIPTOR_RE = re.compile(r"\s*\[(?P<d>[^\[\]]{2,60})\]\s*$")
 _EMBEDDED_VERSION_RES = [
     re.compile(r"(?:,\s*|\s+)(?:version|ver\.?)\s+(?P<ver>\d[\w.\-]*)\s*$", re.I),   # "..., version 1.26"
     re.compile(r"\bv(?P<ver>\d+(?:\.\d+)+[\w\-]*)\b"),                               # "Funannotate v1.8.1"
-    re.compile(r"^[\w.\-]+\s+(?P<ver>\d+\.\d+(?:\.\d+)*(?:[-.]?\w+)?)$"),            # "cgload 0.7.0"
+    re.compile(r"^[\w.\-]+\s+(?P<ver>\d+\.\d+(?:\.\d+)*(?:[-.]?\w+)?)$"),            # "mytool 0.7.0"
 ]
 
 REPOSITORY_NAMES = {"zenodo", "figshare", "bioconductor", "cran", "pypi", "github", "gitlab", "dryad", "osf",
@@ -276,6 +294,19 @@ def _parse_journal_detail(seg: str) -> dict | None:
     return d
 
 
+def _split_joined_journal(rest: list[str]) -> list[str]:
+    """Split "Journal 2020;5:1-9" into ["Journal", "2020;5:1-9"] when no segment is already a detail."""
+    if any(i >= 2 and _parse_journal_detail(s) for i, s in enumerate(rest)):
+        return rest
+    for i, seg in enumerate(rest):
+        if i < 1:
+            continue
+        m = _JOURNAL_WITH_DETAIL_RE.match(normalize_dashes(seg).strip())
+        if m and _parse_journal_detail(m.group("detail")) and len(m.group("journal").split()) <= 12:
+            return rest[:i] + [m.group("journal").strip(), m.group("detail").strip()] + rest[i + 1:]
+    return rest
+
+
 def _detect_github(urls: list[str]) -> dict | None:
     for u in urls:
         m = _GITHUB_RE.match(u)
@@ -368,6 +399,7 @@ def parse_citation(number: int, raw: str, line_no: int = 0) -> Citation:
     else:
         rest = segs
 
+    rest = _split_joined_journal(rest)
     detail_idx = next((i for i, s in enumerate(rest) if i >= 2 and _parse_journal_detail(s)), None)
     if detail_idx is not None:
         c.title = ". ".join(rest[:detail_idx - 1])
@@ -456,6 +488,11 @@ def parse_citation(number: int, raw: str, line_no: int = 0) -> Citation:
         if m and len(m.group("place").split()) <= 3:
             c.place, c.publisher = m.group("place").strip(), m.group("pub").strip()
             continue
+        m = re.match(r"^(?P<name>[^\W\d_][^;:]*?[^\W\d_.,])\.?,?\s+(?P<year>(?:1[5-9]|20)\d{2})[a-z]?$", seg_n)
+        if m and not c.container and c.year is None and len(m.group("name").split()) <= 12:
+            c.container = m.group("name")          # online-first: "mSystems 2026"
+            _set_year(c, int(m.group("year")))
+            continue
         unassigned.append(seg_n)
     if unassigned:
         if not c.container:
@@ -530,6 +567,8 @@ def classify(c: Citation, journal: bool, embedded_version: str = "") -> str:
         if c.version or c.medium or embedded_version or _SOFTWARE_WORDS.search(c.title_core):
             return "software"
         return "repository-item"
+    if c.doi and c.container and c.year and c.authors and not c.url:
+        return "preprint" if _is_preprint_venue(c.container) else "journal-article"
     if c.url:
         return "webpage"
     return "unknown"

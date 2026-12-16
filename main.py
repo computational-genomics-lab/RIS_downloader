@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Launcher, so the tool runs without installation:
+"""Run the tool from a source checkout without installing it:
 
-    python main.py --input input/references.txt --output output
+    python main.py my_references.txt --email you@example.org
+
+After `pip install .` the same options work with the `ris-downloader` command.
 """
 import sys
 from pathlib import Path

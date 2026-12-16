@@ -3,21 +3,39 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cgload-ris-downloader"
-version = "1.0.0"
-description = "Multi-source bibliographic metadata retrieval with verification and RIS export"
+name = "ris-downloader"
+version = "1.1.0"
+description = "Turn a reference list into verified RIS records (Crossref, DataCite, OpenAlex, Europe PMC, GitHub, web pages)"
 readme = "README.md"
 requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["RIS", "bibliography", "references", "citations", "Crossref", "DataCite", "OpenAlex", "Zotero", "EndNote"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Text Processing :: Markup",
+    "Operating System :: OS Independent",
+]
 dependencies = ["requests>=2.31", "beautifulsoup4>=4.12", "rapidfuzz>=3.0", "PyYAML>=6.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=7.4", "rispy>=0.9"]
+
+[project.urls]
+Homepage = "https://github.com/computational-genomics-lab/RIS_downloader"
+Issues = "https://github.com/computational-genomics-lab/RIS_downloader/issues"
 
 [project.scripts]
 ris-downloader = "ris_downloader.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+ris_downloader = ["config_template.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

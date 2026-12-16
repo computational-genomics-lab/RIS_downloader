@@ -160,3 +160,45 @@ def test_bom_and_lf_options(tmp_path, fake_network):
     _, out = run(tmp_path, "--only", "2")
     data = (out / "RIS" / "002_reference.ris").read_bytes()
     assert data.startswith(b"\xef\xbb\xbfTY  - COMP\n") and b"\r\n" not in data
+
+
+def test_positional_input_and_default_output_folder(tmp_path, monkeypatch, fake_network):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "my_refs.txt").write_text(REFS, encoding="utf-8")
+    code = cli.main(["my_refs.txt", "--config", "cfg.yaml", "--only", "2", "--quiet"])
+    assert code == 0 and (tmp_path / "my_refs_ris" / "RIS" / "002_reference.ris").is_file()
+
+
+def test_missing_input_prints_help(capsys):
+    with pytest.raises(SystemExit) as exc:
+        cli.main([])
+    assert exc.value.code == 2 and "no reference list given" in capsys.readouterr().err
+
+
+def test_stdin_input(tmp_path, monkeypatch, capsys):
+    import io
+    monkeypatch.setattr("sys.stdin", io.StringIO(REFS))
+    code = cli.main(["-", "-o", str(tmp_path / "o"), "--config", str(tmp_path / "cfg.yaml"), "--parse-only"])
+    assert code == 0 and "Parsed 4 references" in capsys.readouterr().out
+
+
+def test_init_config_writes_template_once(tmp_path, capsys):
+    target = tmp_path / "conf" / "config.yaml"
+    assert cli.main(["--init-config", str(target)]) == 0
+    from ris_downloader.config import load_config
+    cfg, path = load_config(str(target))
+    assert path == target and cfg["ris"]["line_ending"] == "crlf"
+    assert cli.main(["--init-config", str(target)]) == 2          # never overwrites
+    assert "already exists" in capsys.readouterr().err
+
+
+def test_template_has_no_unknown_keys(tmp_path, caplog):
+    from ris_downloader.config import TEMPLATE, load_config
+    with caplog.at_level("WARNING"):
+        load_config(str(TEMPLATE))
+    assert "Unknown configuration key" not in caplog.text
+
+
+def test_bad_only_spec_is_an_input_error(tmp_path, capsys):
+    code, _ = run(tmp_path, "--only", "3-x", "--parse-only")
+    assert code == 2 and "--only" in capsys.readouterr().err
