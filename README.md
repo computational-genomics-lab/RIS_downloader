@@ -267,3 +267,7 @@ responses shaped like the real APIs (`tests/fixtures`).
   text.
 * OpenAlex and Europe PMC are cross-checks. Their disagreements with Crossref are reported, and
   only title or first-author disagreements lower the confidence.
+
+## 12. License
+
+MIT. See [LICENSE](LICENSE).
