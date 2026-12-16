@@ -1,5 +1,16 @@
-# cgload RIS downloader configuration.
-# Command-line options override these values. Delete a key to use its built-in default.
+# ris-downloader configuration.
+#
+# Created with `ris-downloader --init-config`. Every value below is the built-in default, so you
+# only need to keep the keys you change. Command-line options override this file.
+#
+# Where the tool looks for this file (first found wins):
+#   1. --config FILE
+#   2. the RIS_DOWNLOADER_CONFIG environment variable
+#   3. ./config.yaml in the folder you run the command from
+#   4. your user config folder: ~/.config/ris-downloader/config.yaml (Linux/macOS, or
+#      $XDG_CONFIG_HOME/ris-downloader/), %APPDATA%\ris-downloader\config.yaml (Windows)
+#
+# This file can hold API keys: do not commit it to a public repository.
 
 # Contact e-mail sent to Crossref (polite pool: higher rate limits) and OpenAlex.
 # Strongly recommended. Can also be given with --email or the RIS_DOWNLOADER_EMAIL variable.

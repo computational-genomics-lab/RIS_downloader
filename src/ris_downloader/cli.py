@@ -13,8 +13,8 @@ from pathlib import Path
 
 from rapidfuzz import fuzz
 
-from . import TOOL_NAME, __version__
-from .config import load_config
+from . import PROJECT_URL, TOOL_NAME, __version__
+from .config import load_config, write_template
 from .http import HttpClient, ResponseCache
 from .matching import Thresholds
 from .models import FALLBACK, NEEDS_REVIEW, STATUS_UNMATCHED, VERIFIED, Citation, Outcome
@@ -33,32 +33,86 @@ STATE_VERSION = "1"
 
 # =========================================================================== arguments
 
+EXAMPLES = """\
+examples:
+  ris-downloader refs.txt                       look up every reference, write RIS to ./refs_ris/
+  ris-downloader refs.txt --email me@uni.edu    same, with Crossref's faster "polite pool" (recommended)
+  ris-downloader refs.txt --parse-only          check how the list is read before going online
+  ris-downloader refs.csv -o out --only 3,10-12 only some references, into ./out/
+  ris-downloader refs.txt --resume              continue an interrupted run
+  pbpaste | ris-downloader - -o out             read the list from standard input
+  ris-downloader --init-config                  write a commented config.yaml to edit
+
+input: a plain-text list (numbered "1." / "1)" / "[1]", or one reference per line), or a .csv/.tsv
+with a 'reference' column. Results: <output>/all_references.ris to import into Zotero, Mendeley or
+EndNote; <output>/reports/manual_review.txt lists what still needs a human check.
+
+environment: RIS_DOWNLOADER_EMAIL, OPENALEX_API_KEY, GITHUB_TOKEN, RIS_DOWNLOADER_CONFIG
+"""
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(
         prog="ris-downloader",
-        description="Retrieve bibliographic metadata for a numbered reference list from Crossref, DataCite, "
-                    "OpenAlex, Europe PMC, GitHub and web pages, and write one verified-or-flagged RIS file "
-                    "per reference.")
-    ap.add_argument("-i", "--input", default="input/references.txt",
-                    help="numbered reference list (.txt) or .csv (default: input/references.txt)")
-    ap.add_argument("-o", "--output", default="output", help="output directory (default: output)")
-    ap.add_argument("-c", "--config", help="YAML configuration file (default: ./config.yaml if present)")
-    ap.add_argument("-v", "--verbose", action="store_true", help="log every request to the console")
-    mode = ap.add_mutually_exclusive_group()
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        description="Turn a reference list into verified RIS records.\n\n"
+                    "Each reference is looked up in Crossref, DataCite, OpenAlex, Europe PMC, GitHub or the\n"
+                    "cited web page, checked against the citation, and written as RIS marked VERIFIED,\n"
+                    "NEEDS_REVIEW, FALLBACK or UNMATCHED.",
+        epilog=EXAMPLES)
+    io = ap.add_argument_group("input and output")
+    io.add_argument("input_file", nargs="?", metavar="INPUT",
+                    help="reference list: .txt, .csv or .tsv ('-' reads standard input)")
+    io.add_argument("-i", "--input", help=argparse.SUPPRESS)          # kept for older scripts
+    io.add_argument("-o", "--output", metavar="DIR",
+                    help="output folder (default: <input name>_ris in the current folder)")
+    io.add_argument("-c", "--config", metavar="FILE",
+                    help="YAML configuration file (default: ./config.yaml, then the user config folder)")
+    io.add_argument("--init-config", nargs="?", const="config.yaml", metavar="FILE",
+                    help="write a commented configuration template (default: ./config.yaml) and exit")
+
+    look = ap.add_argument_group("lookup")
+    look.add_argument("-e", "--email", metavar="ADDRESS",
+                      help="your contact e-mail, sent to Crossref and OpenAlex: faster, politer access (recommended)")
+    look.add_argument("--provider", action="append", choices=ALL_PROVIDERS, metavar="NAME",
+                      help=f"use only this source; repeatable ({', '.join(ALL_PROVIDERS)})")
+    look.add_argument("--no-web", action="store_true",
+                      help="do not fetch ordinary web pages (APIs, including GitHub, are still used)")
+    look.add_argument("--no-crosscheck", action="store_true",
+                      help="skip the second-opinion lookups in OpenAlex / Europe PMC (faster, less checking)")
+    look.add_argument("--offline", action="store_true",
+                      help="use cached responses only, e.g. to rebuild RIS files and reports without network")
+
+    runc = ap.add_argument_group("run control")
+    runc.add_argument("--parse-only", action="store_true",
+                      help="only parse the list and show the extracted fields; no network access")
+    runc.add_argument("--only", metavar="LIST", help="process only these reference numbers, e.g. 3,12,40-45")
+    mode = runc.add_mutually_exclusive_group()
     mode.add_argument("--resume", action="store_true",
-                      help="skip references already completed in a previous run (incomplete ones are retried)")
+                      help="skip references finished in an earlier run (ones hit by outages are retried)")
     mode.add_argument("--force", action="store_true",
-                      help="re-query every provider, ignoring cached responses and previous results")
-    ap.add_argument("--no-web", action="store_true", help="do not fetch ordinary web pages (APIs are still used)")
-    ap.add_argument("--provider", action="append", choices=ALL_PROVIDERS, metavar="NAME",
-                    help=f"use only these providers; repeatable ({', '.join(ALL_PROVIDERS)})")
-    ap.add_argument("--offline", action="store_true", help="use cached responses only; no network access")
-    ap.add_argument("--only", metavar="LIST", help="process only these reference numbers, e.g. 3,12,40-45")
-    ap.add_argument("--email", help="contact e-mail for the Crossref polite pool and OpenAlex (recommended)")
-    ap.add_argument("--parse-only", action="store_true",
-                    help="parse the reference list and report the extracted fields; no network access")
-    ap.add_argument("--version", action="version", version=f"{TOOL_NAME} {__version__}")
+                      help="ignore cached responses and earlier results; query everything again")
+    talk = runc.add_mutually_exclusive_group()
+    talk.add_argument("-v", "--verbose", action="store_true", help="log every request to the console")
+    talk.add_argument("-q", "--quiet", action="store_true", help="print only warnings and the final summary")
+    ap.add_argument("-V", "--version", action="version", version=f"{TOOL_NAME} {__version__}")
     return ap
+
+
+def resolve_paths(args: argparse.Namespace, ap: argparse.ArgumentParser) -> None:
+    """Fill in args.input / args.output, with a helpful message when the input is missing."""
+    if args.input_file and args.input and args.input_file != args.input:
+        ap.error("give the input file once (either as INPUT or with --input)")
+    args.input = args.input_file or args.input
+    if not args.input:
+        ap.print_usage(sys.stderr)
+        print("\nerror: no reference list given.\n\n"
+              "  ris-downloader my_references.txt --email you@example.org\n\n"
+              "Run 'ris-downloader --help' for all options and examples.", file=sys.stderr)
+        raise SystemExit(2)
+    if not args.output:
+        stem = "stdin" if args.input == "-" else Path(args.input).stem or "references"
+        args.output = f"{stem}_ris"
 
 
 def parse_only_spec(spec: str) -> set[int]:
@@ -66,17 +120,23 @@ def parse_only_spec(spec: str) -> set[int]:
     for part in spec.replace(" ", "").split(","):
         if not part:
             continue
-        if "-" in part:
-            a, b = part.split("-", 1)
-            out.update(range(int(a), int(b) + 1))
-        else:
-            out.add(int(part))
+        try:
+            if "-" in part:
+                a, b = part.split("-", 1)
+                lo, hi = int(a), int(b)
+                if lo > hi:
+                    raise ValueError
+                out.update(range(lo, hi + 1))
+            else:
+                out.add(int(part))
+        except ValueError:
+            raise InputError(f"--only: cannot read '{part}'; use numbers and ranges such as 3,12,40-45") from None
     return out
 
 
 # =========================================================================== helpers
 
-def setup_logging(log_file: Path, verbose: bool) -> None:
+def setup_logging(log_file: Path, verbose: bool, quiet: bool = False) -> None:
     root = logging.getLogger()
     root.setLevel(logging.DEBUG)
     for h in list(root.handlers):
@@ -86,7 +146,7 @@ def setup_logging(log_file: Path, verbose: bool) -> None:
     fh.setLevel(logging.DEBUG)
     fh.setFormatter(logging.Formatter("%(asctime)s %(levelname)-7s %(name)s: %(message)s"))
     ch = logging.StreamHandler(sys.stderr)
-    ch.setLevel(logging.DEBUG if verbose else logging.WARNING)
+    ch.setLevel(logging.DEBUG if verbose else (logging.ERROR if quiet else logging.WARNING))
     ch.setFormatter(logging.Formatter("%(levelname)s: %(message)s"))
     root.addHandler(fh)
     root.addHandler(ch)
@@ -96,7 +156,7 @@ def setup_logging(log_file: Path, verbose: bool) -> None:
 
 def user_agent(email: str) -> str:
     contact = f"; mailto:{email}" if email else ""
-    return f"{TOOL_NAME}/{__version__} (bibliographic metadata retrieval{contact})"
+    return f"{TOOL_NAME}/{__version__} (+{PROJECT_URL}{contact})"
 
 
 def build_providers(names, client: HttpClient, cfg: dict, email: str, web: bool) -> dict:
@@ -208,7 +268,8 @@ def run(args: argparse.Namespace) -> int:
     dirs = {k: out / k for k in ("RIS", "reports", "raw_metadata", "logs")}
     for d in dirs.values():
         d.mkdir(parents=True, exist_ok=True)
-    setup_logging(dirs["logs"] / "retrieval.log", args.verbose)
+    setup_logging(dirs["logs"] / "retrieval.log", args.verbose, getattr(args, "quiet", False))
+    say = (lambda *a, **k: None) if getattr(args, "quiet", False) else print
     cfg, cfg_path = load_config(args.config)
     log.info("==== %s %s run started (config: %s)", TOOL_NAME, __version__, cfg_path or "built-in defaults")
 
@@ -224,8 +285,15 @@ def run(args: argparse.Namespace) -> int:
     if args.parse_only:
         write_parse_report(citations, dirs["reports"] / "parsed_references.csv")
         print(f"Parsed {len(citations)} references -> {dirs['reports'] / 'parsed_references.csv'}")
+        print(f"  {'no.':>4}  {'kind':<16} {'DOI / URL':<45}  title")
         for c in citations:
-            print(f"  {c.number:>4}  {c.kind:<16} {c.doi or c.url or '-':<60.60}  {c.title[:60]}")
+            print(f"  {c.number:>4}  {c.kind:<16} {c.doi or c.url or '-':<45.45}  {c.title[:60]}")
+        flagged = [c.number for c in citations if c.warnings or c.kind == "unknown"]
+        if flagged:
+            print(f"\n{len(flagged)} reference(s) parsed with warnings or an unknown kind: "
+                  f"{', '.join(map(str, flagged[:30]))}{' ...' if len(flagged) > 30 else ''}. "
+                  "They are still looked up (by DOI, URL or title), but check them in the CSV.")
+        print("\nLooks right? Run the same command without --parse-only to retrieve the records.")
         return 0
 
     enabled = args.provider or [p for p in cfg["providers"]["enabled"] if p in ALL_PROVIDERS]
@@ -237,17 +305,21 @@ def run(args: argparse.Namespace) -> int:
     client = HttpClient(cfg["http"], cache, user_agent(email), offline=args.offline)
     web = not args.no_web
     providers = build_providers(enabled, client, cfg, email, web)
-    resolver = Resolver(providers, Thresholds.from_config(cfg["matching"]), web=web, crosscheck=cfg["crosscheck"],
+    crosscheck = {k: False for k in cfg["crosscheck"]} if getattr(args, "no_crosscheck", False) else cfg["crosscheck"]
+    resolver = Resolver(providers, Thresholds.from_config(cfg["matching"]), web=web, crosscheck=crosscheck,
                         max_version_lookups=int(cfg["datacite"]["max_version_lookups"]),
                         search_rows=int(cfg["search"]["rows"]))
     if not email:
-        log.warning("No contact e-mail configured: Crossref will use its slower public pool. "
-                    "Set contact_email in config.yaml or pass --email.")
+        log.warning("No contact e-mail given: Crossref will use its slower public pool. "
+                    "Pass --email you@example.org (or set contact_email in config.yaml) for faster lookups.")
+    if "openalex" in providers and not (cfg["providers"].get("openalex_api_key") or os.environ.get("OPENALEX_API_KEY")):
+        log.info("No OpenAlex API key: OpenAlex may refuse requests and will then be skipped.")
     ris_cfg = cfg["ris"]
     newline = "\r\n" if str(ris_cfg.get("line_ending", "crlf")).lower() == "crlf" else "\n"
     width = max(3, len(str(max(c.number for c in citations))))
-    print(f"{TOOL_NAME} {__version__}: {len(citations)} references, providers: {', '.join(providers) or 'none'}"
-          f"{' (offline)' if args.offline else ''}")
+    say(f"{TOOL_NAME} {__version__}: {len(citations)} references from {args.input}, "
+        f"sources: {', '.join(providers) or 'none'}{' (offline)' if args.offline else ''}")
+    say(f"Writing to {out}/   (Ctrl-C stops safely; continue later with --resume)\n")
 
     outcomes: list[Outcome] = []
     texts: dict[int, str] = {}
@@ -273,9 +345,9 @@ def run(args: argparse.Namespace) -> int:
             save_state(state_path, fp, outcome)
             outcomes.append(outcome)
             confidence = outcome.confidence if outcome.origin != "citation" else "-"
-            print(f"[{i:>{len(str(len(citations)))}}/{len(citations)}] #{c.number:<4} {outcome.status:<12} "
-                  f"{confidence:<16} {outcome.final.ris_type:<5} {outcome.provider_label[:34]:<34} "
-                  f"{(outcome.final.title or c.raw)[:50]}{'  (resumed)' if resumed else ''}", flush=True)
+            say(f"[{i:>{len(str(len(citations)))}}/{len(citations)}] #{c.number:<4} {outcome.status:<12} "
+                f"{confidence:<16} {outcome.final.ris_type:<5} {outcome.provider_label[:34]:<34} "
+                f"{(outcome.final.title or c.raw)[:50]}{'  (resumed)' if resumed else ''}", flush=True)
     except KeyboardInterrupt:
         interrupted = True
         print("\nInterrupted. Progress is saved; run again with --resume to continue.", file=sys.stderr)
@@ -295,29 +367,38 @@ def run(args: argparse.Namespace) -> int:
         json.dumps({"seconds": round(time.time() - started, 1), "providers": stats}, indent=2) + "\n",
         encoding="utf-8")
     log.info("Run finished in %.1f s", time.time() - started)
-    print_summary(summary, stats, out)
+    print_summary(summary, stats, out, combined if combined and outcomes else "", bool(args.offline))
     if interrupted:
         return 130
     return 3 if summary["ris_validation_failures"] else 0
 
 
-def print_summary(summary: dict, stats: dict, out: Path) -> None:
+def print_summary(summary: dict, stats: dict, out: Path, combined: str = "", offline: bool = False) -> None:
     s = summary["verification_status"]
+    total = summary["references"]
     print("\nSummary")
-    print(f"  references            {summary['references']}")
-    print(f"  VERIFIED              {s[VERIFIED]}   (confirmed against a registry, repository or live page)")
-    print(f"  NEEDS_REVIEW          {s[NEEDS_REVIEW]}")
-    print(f"  FALLBACK              {s[FALLBACK]}   (RIS built from your citation text; not verified)")
-    print(f"  UNMATCHED             {s[STATUS_UNMATCHED]}")
-    print(f"  confidence            {summary['match_confidence']}")
-    print(f"  major citation differences  {summary['citation_discrepancies_major']};  "
-          f"provider conflicts {summary['provider_conflicts']};  RIS validation failures "
-          f"{summary['ris_validation_failures']}")
+    print(f"  references      {total}")
+    print(f"  VERIFIED        {s[VERIFIED]:>4}   confirmed against a registry, repository or live page")
+    print(f"  NEEDS_REVIEW    {s[NEEDS_REVIEW]:>4}   a candidate was found, but the match is doubtful")
+    print(f"  FALLBACK        {s[FALLBACK]:>4}   nothing to check against; RIS built from your citation text")
+    print(f"  UNMATCHED       {s[STATUS_UNMATCHED]:>4}   evidence of a problem (bad DOI, dead link, wrong work)")
+    conf = summary["match_confidence"]
+    print(f"  confidence      {', '.join(f'{k} {v}' for k, v in conf.items() if v) or '-'}")
+    print(f"  major citation differences {summary['citation_discrepancies_major']}, provider conflicts "
+          f"{summary['provider_conflicts']}, RIS validation failures {summary['ris_validation_failures']}")
     for name, st in stats.items():
+        if not (st["requests"] or st["cache_hits"] or st["disabled"]):
+            continue
         flag = f"  DISABLED: {st['disabled']}" if st["disabled"] else ""
         print(f"  {name:<10} requests {st['requests']:>4}, cache hits {st['cache_hits']:>4}, "
               f"failures {st['failures']:>3}{flag}")
-    print(f"\nRIS files:     {out / 'RIS'}\nReports:       {out / 'reports'} (start with manual_review.txt)")
+    print()
+    if combined:
+        print(f"Import into your reference manager:  {out / combined}")
+    print(f"One file per reference:              {out / 'RIS'}")
+    print(f"What to check by hand:               {out / 'reports' / 'manual_review.txt'}")
+    if not offline and s[VERIFIED] < total and any(st["failures"] for st in stats.values()):
+        print("\nSome sources were unavailable. Run again later with --resume to retry the affected references.")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -326,11 +407,25 @@ def main(argv: list[str] | None = None) -> int:
             stream.reconfigure(errors="replace")
         except (AttributeError, ValueError):
             pass
-    args = build_parser().parse_args(argv)
+    ap = build_parser()
+    args = ap.parse_args(argv)
+    if args.init_config:
+        try:
+            path = write_template(args.init_config)
+        except FileExistsError as exc:
+            print(f"error: {exc} already exists; not overwriting it.", file=sys.stderr)
+            return 2
+        print(f"Wrote {path}. Edit it, then run:  ris-downloader my_references.txt --config {path}")
+        return 0
+    resolve_paths(args, ap)
     try:
         return run(args)
     except (InputError, FileNotFoundError, ValueError) as exc:
         print(f"error: {exc}", file=sys.stderr)
+        return 2
+    except PermissionError as exc:
+        print(f"error: cannot write {exc.filename}: permission denied. Choose another folder with --output.",
+              file=sys.stderr)
         return 2
     except BrokenPipeError:          # output piped into e.g. `head`
         try:

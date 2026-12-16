@@ -5,7 +5,7 @@ import pytest
 
 from ris_downloader.parsing import InputError, citation_to_record, load_references, parse_citation
 
-REFS = Path(__file__).resolve().parents[1] / "input" / "references.txt"
+REFS = Path(__file__).resolve().parent / "fixtures" / "vancouver_references.txt"
 
 
 @pytest.fixture(scope="module")
@@ -138,3 +138,20 @@ def test_apa_style_authors_still_parse():
     c = parse_citation(1, "Smith, J. A., & Doe, B. (2020). A study of things. Journal of Stuff, 1(2), 3–4.")
     assert [p.ris() for p in c.authors] == ["Smith, J. A.", "Doe, B."]
     assert c.title == "A study of things"
+
+
+def test_journal_and_year_in_one_segment():
+    c = parse_citation(1, "Bray NL, Pimentel H, Melsted P et al. Near-optimal probabilistic RNA-seq quantification. "
+                          "Nat Biotechnol 2016;34:525–7.")
+    assert (c.kind, c.container, c.year, c.volume, c.first_page, c.last_page) == \
+        ("journal-article", "Nat Biotechnol", 2016, "34", "525", "527")
+    assert c.title == "Near-optimal probabilistic RNA-seq quantification" and c.authors_truncated
+    online_first = parse_citation(2, "Kim K, Lee Y. A framework. mSystems 2026. https://doi.org/10.1128/msystems.00228-26.")
+    assert (online_first.kind, online_first.container, online_first.year) == ("journal-article", "mSystems", 2026)
+
+
+def test_unnumbered_list_skips_heading(tmp_path):
+    p = tmp_path / "r.txt"
+    p.write_text("References\nSmith J. A title here. Nature 2020;1:1-2.\nDoe A. Another. Cell 2021;2:3-4.\n",
+                 encoding="utf-8")
+    assert [c.container for c in load_references(p)] == ["Nature", "Cell"]
